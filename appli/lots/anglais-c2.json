@@ -1,0 +1,1395 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "anglais",
+ "id": "anglais-c2",
+ "titre": "Anglais C2",
+ "elements": [
+  {
+   "id": "en-c2-0001",
+   "niveau": "C2",
+   "theme": "Nuances et registre soutenu",
+   "en": "albeit",
+   "fr": "bien que / quoique"
+  },
+  {
+   "id": "en-c2-0002",
+   "niveau": "C2",
+   "theme": "Nuances et registre soutenu",
+   "en": "notwithstanding",
+   "fr": "nonobstant / malgré"
+  },
+  {
+   "id": "en-c2-0003",
+   "niveau": "C2",
+   "theme": "Nuances et registre soutenu",
+   "en": "heretofore",
+   "fr": "jusqu'à présent"
+  },
+  {
+   "id": "en-c2-0004",
+   "niveau": "C2",
+   "theme": "Nuances et registre soutenu",
+   "en": "henceforth",
+   "fr": "désormais / dorénavant"
+  },
+  {
+   "id": "en-c2-0005",
+   "niveau": "C2",
+   "theme": "Nuances et registre soutenu",
+   "en": "inasmuch as",
+   "fr": "dans la mesure où"
+  },
+  {
+   "id": "en-c2-0006",
+   "niveau": "C2",
+   "theme": "Nuances et registre soutenu",
+   "en": "insofar as",
+   "fr": "dans la mesure où"
+  },
+  {
+   "id": "en-c2-0007",
+   "niveau": "C2",
+   "theme": "Nuances et registre soutenu",
+   "en": "whereby",
+   "fr": "par lequel / grâce auquel"
+  },
+  {
+   "id": "en-c2-0008",
+   "niveau": "C2",
+   "theme": "Nuances et registre soutenu",
+   "en": "wherein",
+   "fr": "où / dans lequel"
+  },
+  {
+   "id": "en-c2-0009",
+   "niveau": "C2",
+   "theme": "Nuances et registre soutenu",
+   "en": "thereof",
+   "fr": "de cela / en"
+  },
+  {
+   "id": "en-c2-0010",
+   "niveau": "C2",
+   "theme": "Nuances et registre soutenu",
+   "en": "nonetheless",
+   "fr": "néanmoins"
+  },
+  {
+   "id": "en-c2-0011",
+   "niveau": "C2",
+   "theme": "Nuances et registre soutenu",
+   "en": "to wit",
+   "fr": "à savoir"
+  },
+  {
+   "id": "en-c2-0012",
+   "niveau": "C2",
+   "theme": "Nuances et registre soutenu",
+   "en": "vis-à-vis",
+   "fr": "vis-à-vis de / par rapport à"
+  },
+  {
+   "id": "en-c2-0013",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to alleviate",
+   "fr": "soulager / atténuer"
+  },
+  {
+   "id": "en-c2-0014",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to ameliorate",
+   "fr": "améliorer"
+  },
+  {
+   "id": "en-c2-0015",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to augment",
+   "fr": "augmenter / accroître"
+  },
+  {
+   "id": "en-c2-0016",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to bolster",
+   "fr": "renforcer / consolider"
+  },
+  {
+   "id": "en-c2-0017",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to circumvent",
+   "fr": "contourner"
+  },
+  {
+   "id": "en-c2-0018",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to corroborate",
+   "fr": "corroborer"
+  },
+  {
+   "id": "en-c2-0019",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to debunk",
+   "fr": "démystifier / démentir"
+  },
+  {
+   "id": "en-c2-0020",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to delineate",
+   "fr": "délimiter / décrire précisément"
+  },
+  {
+   "id": "en-c2-0021",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to discern",
+   "fr": "discerner"
+  },
+  {
+   "id": "en-c2-0022",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to disseminate",
+   "fr": "diffuser / propager"
+  },
+  {
+   "id": "en-c2-0023",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to elicit",
+   "fr": "susciter / obtenir"
+  },
+  {
+   "id": "en-c2-0024",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to elucidate",
+   "fr": "élucider / éclaircir"
+  },
+  {
+   "id": "en-c2-0025",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to encompass",
+   "fr": "englober"
+  },
+  {
+   "id": "en-c2-0026",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to engender",
+   "fr": "engendrer"
+  },
+  {
+   "id": "en-c2-0027",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to entail",
+   "fr": "entraîner / impliquer"
+  },
+  {
+   "id": "en-c2-0028",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to eradicate",
+   "fr": "éradiquer"
+  },
+  {
+   "id": "en-c2-0029",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to exacerbate",
+   "fr": "exacerber / aggraver"
+  },
+  {
+   "id": "en-c2-0030",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to expedite",
+   "fr": "accélérer / hâter"
+  },
+  {
+   "id": "en-c2-0031",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to extrapolate",
+   "fr": "extrapoler"
+  },
+  {
+   "id": "en-c2-0032",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to forgo",
+   "fr": "renoncer à"
+  },
+  {
+   "id": "en-c2-0033",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to galvanise",
+   "fr": "galvaniser / stimuler"
+  },
+  {
+   "id": "en-c2-0034",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to instigate",
+   "fr": "provoquer / être à l'origine de"
+  },
+  {
+   "id": "en-c2-0035",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to jeopardise",
+   "fr": "compromettre / mettre en péril"
+  },
+  {
+   "id": "en-c2-0036",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to juxtapose",
+   "fr": "juxtaposer"
+  },
+  {
+   "id": "en-c2-0037",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to obfuscate",
+   "fr": "obscurcir / embrouiller"
+  },
+  {
+   "id": "en-c2-0038",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to placate",
+   "fr": "apaiser"
+  },
+  {
+   "id": "en-c2-0039",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to preclude",
+   "fr": "empêcher / exclure"
+  },
+  {
+   "id": "en-c2-0040",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to procrastinate",
+   "fr": "procrastiner / remettre à plus tard"
+  },
+  {
+   "id": "en-c2-0041",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to proliferate",
+   "fr": "proliférer"
+  },
+  {
+   "id": "en-c2-0042",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to reconcile",
+   "fr": "réconcilier / concilier"
+  },
+  {
+   "id": "en-c2-0043",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to relinquish",
+   "fr": "renoncer à / abandonner"
+  },
+  {
+   "id": "en-c2-0044",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to reiterate",
+   "fr": "réitérer / répéter"
+  },
+  {
+   "id": "en-c2-0045",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to rescind",
+   "fr": "annuler / abroger"
+  },
+  {
+   "id": "en-c2-0046",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to stifle",
+   "fr": "étouffer"
+  },
+  {
+   "id": "en-c2-0047",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to supersede",
+   "fr": "remplacer / supplanter"
+  },
+  {
+   "id": "en-c2-0048",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to surmise",
+   "fr": "conjecturer / supposer"
+  },
+  {
+   "id": "en-c2-0049",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to underpin",
+   "fr": "sous-tendre / étayer"
+  },
+  {
+   "id": "en-c2-0050",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to vindicate",
+   "fr": "justifier / donner raison à"
+  },
+  {
+   "id": "en-c2-0051",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to waive",
+   "fr": "renoncer à / exempter"
+  },
+  {
+   "id": "en-c2-0052",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to wane",
+   "fr": "décliner / s'affaiblir"
+  },
+  {
+   "id": "en-c2-0053",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to wield",
+   "fr": "manier / exercer (un pouvoir)"
+  },
+  {
+   "id": "en-c2-0054",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to belittle",
+   "fr": "rabaisser / dénigrer"
+  },
+  {
+   "id": "en-c2-0055",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to bewilder",
+   "fr": "déconcerter / dérouter"
+  },
+  {
+   "id": "en-c2-0056",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to cajole",
+   "fr": "cajoler / enjôler"
+  },
+  {
+   "id": "en-c2-0057",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to condone",
+   "fr": "tolérer / fermer les yeux sur"
+  },
+  {
+   "id": "en-c2-0058",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to deter",
+   "fr": "dissuader"
+  },
+  {
+   "id": "en-c2-0059",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to dwindle",
+   "fr": "diminuer / s'amenuiser"
+  },
+  {
+   "id": "en-c2-0060",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to flout",
+   "fr": "bafouer"
+  },
+  {
+   "id": "en-c2-0061",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to hoard",
+   "fr": "amasser / stocker"
+  },
+  {
+   "id": "en-c2-0062",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to linger",
+   "fr": "s'attarder / persister"
+  },
+  {
+   "id": "en-c2-0063",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to loathe",
+   "fr": "détester / exécrer"
+  },
+  {
+   "id": "en-c2-0064",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to meander",
+   "fr": "serpenter / divaguer"
+  },
+  {
+   "id": "en-c2-0065",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to ostracise",
+   "fr": "ostraciser / exclure"
+  },
+  {
+   "id": "en-c2-0066",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to quell",
+   "fr": "réprimer / apaiser"
+  },
+  {
+   "id": "en-c2-0067",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to relish",
+   "fr": "savourer / se délecter de"
+  },
+  {
+   "id": "en-c2-0068",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to retaliate",
+   "fr": "riposter / se venger"
+  },
+  {
+   "id": "en-c2-0069",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to scoff",
+   "fr": "se moquer"
+  },
+  {
+   "id": "en-c2-0070",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to squander",
+   "fr": "gaspiller / dilapider"
+  },
+  {
+   "id": "en-c2-0071",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to thwart",
+   "fr": "contrecarrer / déjouer"
+  },
+  {
+   "id": "en-c2-0072",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to tout",
+   "fr": "vanter / racoler"
+  },
+  {
+   "id": "en-c2-0073",
+   "niveau": "C2",
+   "theme": "Verbes précis",
+   "en": "to unravel",
+   "fr": "démêler / se défaire"
+  },
+  {
+   "id": "en-c2-0074",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "ambiguous",
+   "fr": "ambigu"
+  },
+  {
+   "id": "en-c2-0075",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "ambivalent",
+   "fr": "ambivalent"
+  },
+  {
+   "id": "en-c2-0076",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "anecdotal",
+   "fr": "anecdotique"
+  },
+  {
+   "id": "en-c2-0077",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "austere",
+   "fr": "austère"
+  },
+  {
+   "id": "en-c2-0078",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "benevolent",
+   "fr": "bienveillant"
+  },
+  {
+   "id": "en-c2-0079",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "candid",
+   "fr": "franc / sincère"
+  },
+  {
+   "id": "en-c2-0080",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "cogent",
+   "fr": "convaincant / percutant"
+  },
+  {
+   "id": "en-c2-0081",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "conducive",
+   "fr": "propice / favorable"
+  },
+  {
+   "id": "en-c2-0082",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "contentious",
+   "fr": "litigieux / controversé"
+  },
+  {
+   "id": "en-c2-0083",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "cursory",
+   "fr": "superficiel / rapide"
+  },
+  {
+   "id": "en-c2-0084",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "daunting",
+   "fr": "intimidant / décourageant"
+  },
+  {
+   "id": "en-c2-0085",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "discerning",
+   "fr": "perspicace / averti"
+  },
+  {
+   "id": "en-c2-0086",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "eloquent",
+   "fr": "éloquent"
+  },
+  {
+   "id": "en-c2-0087",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "elusive",
+   "fr": "insaisissable / difficile à cerner"
+  },
+  {
+   "id": "en-c2-0088",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "ephemeral",
+   "fr": "éphémère"
+  },
+  {
+   "id": "en-c2-0089",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "erratic",
+   "fr": "irrégulier / imprévisible"
+  },
+  {
+   "id": "en-c2-0090",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "exorbitant",
+   "fr": "exorbitant"
+  },
+  {
+   "id": "en-c2-0091",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "fastidious",
+   "fr": "pointilleux / méticuleux"
+  },
+  {
+   "id": "en-c2-0092",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "frugal",
+   "fr": "frugal / économe"
+  },
+  {
+   "id": "en-c2-0093",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "gratuitous",
+   "fr": "gratuit (sans raison)"
+  },
+  {
+   "id": "en-c2-0094",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "hackneyed",
+   "fr": "rebattu / banal"
+  },
+  {
+   "id": "en-c2-0095",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "idiosyncratic",
+   "fr": "particulier / singulier"
+  },
+  {
+   "id": "en-c2-0096",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "impeccable",
+   "fr": "impeccable"
+  },
+  {
+   "id": "en-c2-0097",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "incessant",
+   "fr": "incessant"
+  },
+  {
+   "id": "en-c2-0098",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "incongruous",
+   "fr": "incongru / déplacé"
+  },
+  {
+   "id": "en-c2-0099",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "indispensable",
+   "fr": "indispensable"
+  },
+  {
+   "id": "en-c2-0100",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "innocuous",
+   "fr": "inoffensif"
+  },
+  {
+   "id": "en-c2-0101",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "insidious",
+   "fr": "insidieux / sournois"
+  },
+  {
+   "id": "en-c2-0102",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "intricate",
+   "fr": "complexe / compliqué"
+  },
+  {
+   "id": "en-c2-0103",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "intrinsic",
+   "fr": "intrinsèque"
+  },
+  {
+   "id": "en-c2-0104",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "lucid",
+   "fr": "lucide / clair"
+  },
+  {
+   "id": "en-c2-0105",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "meagre",
+   "fr": "maigre / insuffisant"
+  },
+  {
+   "id": "en-c2-0106",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "mundane",
+   "fr": "banal / ordinaire"
+  },
+  {
+   "id": "en-c2-0107",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "nebulous",
+   "fr": "nébuleux / flou"
+  },
+  {
+   "id": "en-c2-0108",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "negligible",
+   "fr": "négligeable"
+  },
+  {
+   "id": "en-c2-0109",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "obsolete",
+   "fr": "obsolète"
+  },
+  {
+   "id": "en-c2-0110",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "ostensible",
+   "fr": "apparent / prétendu"
+  },
+  {
+   "id": "en-c2-0111",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "painstaking",
+   "fr": "minutieux / soigné"
+  },
+  {
+   "id": "en-c2-0112",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "perfunctory",
+   "fr": "superficiel / fait par routine"
+  },
+  {
+   "id": "en-c2-0113",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "pertinent",
+   "fr": "pertinent"
+  },
+  {
+   "id": "en-c2-0114",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "pervasive",
+   "fr": "omniprésent / envahissant"
+  },
+  {
+   "id": "en-c2-0115",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "pragmatic",
+   "fr": "pragmatique"
+  },
+  {
+   "id": "en-c2-0116",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "precarious",
+   "fr": "précaire"
+  },
+  {
+   "id": "en-c2-0117",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "prolific",
+   "fr": "prolifique"
+  },
+  {
+   "id": "en-c2-0118",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "prudent",
+   "fr": "prudent / sage"
+  },
+  {
+   "id": "en-c2-0119",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "quintessential",
+   "fr": "par excellence / typique"
+  },
+  {
+   "id": "en-c2-0120",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "rampant",
+   "fr": "endémique / galopant"
+  },
+  {
+   "id": "en-c2-0121",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "salient",
+   "fr": "saillant / marquant"
+  },
+  {
+   "id": "en-c2-0122",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "scrupulous",
+   "fr": "scrupuleux"
+  },
+  {
+   "id": "en-c2-0123",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "spurious",
+   "fr": "faux / fallacieux"
+  },
+  {
+   "id": "en-c2-0124",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "stringent",
+   "fr": "strict / rigoureux"
+  },
+  {
+   "id": "en-c2-0125",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "succinct",
+   "fr": "succinct / concis"
+  },
+  {
+   "id": "en-c2-0126",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "superfluous",
+   "fr": "superflu"
+  },
+  {
+   "id": "en-c2-0127",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "tangible",
+   "fr": "tangible / concret"
+  },
+  {
+   "id": "en-c2-0128",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "tenuous",
+   "fr": "ténu / fragile"
+  },
+  {
+   "id": "en-c2-0129",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "ubiquitous",
+   "fr": "omniprésent"
+  },
+  {
+   "id": "en-c2-0130",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "unwieldy",
+   "fr": "encombrant / peu maniable"
+  },
+  {
+   "id": "en-c2-0131",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "verbose",
+   "fr": "verbeux / prolixe"
+  },
+  {
+   "id": "en-c2-0132",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "volatile",
+   "fr": "volatil / instable"
+  },
+  {
+   "id": "en-c2-0133",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "wary",
+   "fr": "méfiant / prudent"
+  },
+  {
+   "id": "en-c2-0134",
+   "niveau": "C2",
+   "theme": "Adjectifs précis",
+   "en": "whimsical",
+   "fr": "fantaisiste / capricieux"
+  },
+  {
+   "id": "en-c2-0135",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "acumen",
+   "fr": "perspicacité / sens (des affaires)"
+  },
+  {
+   "id": "en-c2-0136",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "aftermath",
+   "fr": "suites / lendemain (d'un événement)"
+  },
+  {
+   "id": "en-c2-0137",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "backlash",
+   "fr": "réaction violente / contrecoup"
+  },
+  {
+   "id": "en-c2-0138",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "caveat",
+   "fr": "mise en garde / réserve"
+  },
+  {
+   "id": "en-c2-0139",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "conundrum",
+   "fr": "casse-tête / énigme"
+  },
+  {
+   "id": "en-c2-0140",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "discrepancy",
+   "fr": "écart / divergence"
+  },
+  {
+   "id": "en-c2-0141",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "dichotomy",
+   "fr": "dichotomie"
+  },
+  {
+   "id": "en-c2-0142",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "epitome",
+   "fr": "incarnation / modèle parfait"
+  },
+  {
+   "id": "en-c2-0143",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "fallacy",
+   "fr": "sophisme / idée fausse"
+  },
+  {
+   "id": "en-c2-0144",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "foible",
+   "fr": "petit travers / faiblesse"
+  },
+  {
+   "id": "en-c2-0145",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "gist",
+   "fr": "essentiel / idée générale"
+  },
+  {
+   "id": "en-c2-0146",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "hallmark",
+   "fr": "marque distinctive"
+  },
+  {
+   "id": "en-c2-0147",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "impetus",
+   "fr": "élan / impulsion"
+  },
+  {
+   "id": "en-c2-0148",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "inkling",
+   "fr": "soupçon / petite idée"
+  },
+  {
+   "id": "en-c2-0149",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "loophole",
+   "fr": "faille (juridique) / échappatoire"
+  },
+  {
+   "id": "en-c2-0150",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "misnomer",
+   "fr": "terme impropre"
+  },
+  {
+   "id": "en-c2-0151",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "nuisance",
+   "fr": "nuisance / embêtement"
+  },
+  {
+   "id": "en-c2-0152",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "onus",
+   "fr": "charge / responsabilité"
+  },
+  {
+   "id": "en-c2-0153",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "paradigm",
+   "fr": "paradigme"
+  },
+  {
+   "id": "en-c2-0154",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "pitfall",
+   "fr": "écueil / piège"
+  },
+  {
+   "id": "en-c2-0155",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "plethora",
+   "fr": "pléthore / profusion"
+  },
+  {
+   "id": "en-c2-0156",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "precedent",
+   "fr": "précédent"
+  },
+  {
+   "id": "en-c2-0157",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "predicament",
+   "fr": "situation difficile"
+  },
+  {
+   "id": "en-c2-0158",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "propensity",
+   "fr": "propension / tendance"
+  },
+  {
+   "id": "en-c2-0159",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "quandary",
+   "fr": "dilemme / embarras"
+  },
+  {
+   "id": "en-c2-0160",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "rapport",
+   "fr": "bonne entente / relation"
+  },
+  {
+   "id": "en-c2-0161",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "repercussion",
+   "fr": "répercussion"
+  },
+  {
+   "id": "en-c2-0162",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "scrutiny",
+   "fr": "examen minutieux"
+  },
+  {
+   "id": "en-c2-0163",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "stalemate",
+   "fr": "impasse"
+  },
+  {
+   "id": "en-c2-0164",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "tenet",
+   "fr": "principe / dogme"
+  },
+  {
+   "id": "en-c2-0165",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "upheaval",
+   "fr": "bouleversement"
+  },
+  {
+   "id": "en-c2-0166",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "vantage point",
+   "fr": "point de vue / position avantageuse"
+  },
+  {
+   "id": "en-c2-0167",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "whereabouts",
+   "fr": "localisation / où se trouve"
+  },
+  {
+   "id": "en-c2-0168",
+   "niveau": "C2",
+   "theme": "Noms précis",
+   "en": "zeal",
+   "fr": "zèle / ferveur"
+  },
+  {
+   "id": "en-c2-0169",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "a blessing in disguise",
+   "fr": "un mal pour un bien"
+  },
+  {
+   "id": "en-c2-0170",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "a piece of cake",
+   "fr": "du gâteau / très facile"
+  },
+  {
+   "id": "en-c2-0171",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "the last straw",
+   "fr": "la goutte d'eau qui fait déborder le vase"
+  },
+  {
+   "id": "en-c2-0172",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to beat around the bush",
+   "fr": "tourner autour du pot"
+  },
+  {
+   "id": "en-c2-0173",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to break the ice",
+   "fr": "briser la glace"
+  },
+  {
+   "id": "en-c2-0174",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to bite the bullet",
+   "fr": "serrer les dents / prendre son courage à deux mains"
+  },
+  {
+   "id": "en-c2-0175",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to cut corners",
+   "fr": "bâcler / faire des économies de bouts de chandelle"
+  },
+  {
+   "id": "en-c2-0176",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to get the hang of",
+   "fr": "prendre le coup de main"
+  },
+  {
+   "id": "en-c2-0177",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to hit the nail on the head",
+   "fr": "mettre le doigt dessus / viser juste"
+  },
+  {
+   "id": "en-c2-0178",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to jump the gun",
+   "fr": "agir trop tôt / brûler les étapes"
+  },
+  {
+   "id": "en-c2-0179",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to keep an eye on",
+   "fr": "surveiller / garder un œil sur"
+  },
+  {
+   "id": "en-c2-0180",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to let the cat out of the bag",
+   "fr": "vendre la mèche"
+  },
+  {
+   "id": "en-c2-0181",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to miss the boat",
+   "fr": "rater le coche"
+  },
+  {
+   "id": "en-c2-0182",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to pull someone's leg",
+   "fr": "faire marcher quelqu'un"
+  },
+  {
+   "id": "en-c2-0183",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to sit on the fence",
+   "fr": "ne pas prendre parti"
+  },
+  {
+   "id": "en-c2-0184",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to spill the beans",
+   "fr": "vendre la mèche"
+  },
+  {
+   "id": "en-c2-0185",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to take something with a pinch of salt",
+   "fr": "prendre avec des pincettes"
+  },
+  {
+   "id": "en-c2-0186",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to think outside the box",
+   "fr": "sortir des sentiers battus"
+  },
+  {
+   "id": "en-c2-0187",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to call it a day",
+   "fr": "s'arrêter là (pour aujourd'hui)"
+  },
+  {
+   "id": "en-c2-0188",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to cost an arm and a leg",
+   "fr": "coûter les yeux de la tête"
+  },
+  {
+   "id": "en-c2-0189",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "under the weather",
+   "fr": "pas en forme / patraque"
+  },
+  {
+   "id": "en-c2-0190",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "once in a blue moon",
+   "fr": "tous les trente-six du mois"
+  },
+  {
+   "id": "en-c2-0191",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to be on the same page",
+   "fr": "être sur la même longueur d'onde"
+  },
+  {
+   "id": "en-c2-0192",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to go the extra mile",
+   "fr": "faire un effort supplémentaire"
+  },
+  {
+   "id": "en-c2-0193",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to get the ball rolling",
+   "fr": "lancer les choses"
+  },
+  {
+   "id": "en-c2-0194",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "back to square one",
+   "fr": "retour à la case départ"
+  },
+  {
+   "id": "en-c2-0195",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to burn the midnight oil",
+   "fr": "travailler tard dans la nuit"
+  },
+  {
+   "id": "en-c2-0196",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to cut to the chase",
+   "fr": "aller droit au but"
+  },
+  {
+   "id": "en-c2-0197",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "to see eye to eye",
+   "fr": "être d'accord"
+  },
+  {
+   "id": "en-c2-0198",
+   "niveau": "C2",
+   "theme": "Expressions idiomatiques",
+   "en": "the elephant in the room",
+   "fr": "le sujet qu'on évite / le problème évident"
+  }
+ ]
+}

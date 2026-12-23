@@ -1,0 +1,2613 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "anglais",
+ "id": "anglais-b2",
+ "titre": "Anglais B2",
+ "elements": [
+  {
+   "id": "en-b2-0001",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "workload",
+   "fr": "charge de travail"
+  },
+  {
+   "id": "en-b2-0002",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "workplace",
+   "fr": "lieu de travail"
+  },
+  {
+   "id": "en-b2-0003",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "teamwork",
+   "fr": "travail d'équipe"
+  },
+  {
+   "id": "en-b2-0004",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "leadership",
+   "fr": "leadership / direction"
+  },
+  {
+   "id": "en-b2-0005",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "stakeholder",
+   "fr": "partie prenante"
+  },
+  {
+   "id": "en-b2-0006",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "shareholder",
+   "fr": "actionnaire"
+  },
+  {
+   "id": "en-b2-0007",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "board",
+   "fr": "conseil d'administration"
+  },
+  {
+   "id": "en-b2-0008",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "headquarters",
+   "fr": "siège"
+  },
+  {
+   "id": "en-b2-0009",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "outsourcing",
+   "fr": "externalisation / sous-traitance"
+  },
+  {
+   "id": "en-b2-0010",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "subcontractor",
+   "fr": "sous-traitant"
+  },
+  {
+   "id": "en-b2-0011",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "tender",
+   "fr": "appel d'offres"
+  },
+  {
+   "id": "en-b2-0012",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "quote",
+   "fr": "devis"
+  },
+  {
+   "id": "en-b2-0013",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "estimate",
+   "fr": "estimation / devis"
+  },
+  {
+   "id": "en-b2-0014",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "turnover",
+   "fr": "chiffre d'affaires / rotation du personnel"
+  },
+  {
+   "id": "en-b2-0015",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "revenue",
+   "fr": "recettes / chiffre d'affaires"
+  },
+  {
+   "id": "en-b2-0016",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "growth",
+   "fr": "croissance"
+  },
+  {
+   "id": "en-b2-0017",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "benchmark",
+   "fr": "point de référence / étalon"
+  },
+  {
+   "id": "en-b2-0018",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "milestone",
+   "fr": "étape clé / jalon"
+  },
+  {
+   "id": "en-b2-0019",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "key performance indicator",
+   "fr": "indicateur clé de performance"
+  },
+  {
+   "id": "en-b2-0020",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "target",
+   "fr": "objectif / cible"
+  },
+  {
+   "id": "en-b2-0021",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "forecast",
+   "fr": "prévision"
+  },
+  {
+   "id": "en-b2-0022",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "strategy",
+   "fr": "stratégie"
+  },
+  {
+   "id": "en-b2-0023",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "asset",
+   "fr": "atout / actif"
+  },
+  {
+   "id": "en-b2-0024",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "liability",
+   "fr": "responsabilité (légale) / passif"
+  },
+  {
+   "id": "en-b2-0025",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "compliance",
+   "fr": "conformité"
+  },
+  {
+   "id": "en-b2-0026",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "regulation",
+   "fr": "réglementation"
+  },
+  {
+   "id": "en-b2-0027",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "policy",
+   "fr": "politique / règlement"
+  },
+  {
+   "id": "en-b2-0028",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "procedure",
+   "fr": "procédure"
+  },
+  {
+   "id": "en-b2-0029",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "guideline",
+   "fr": "directive / ligne directrice"
+  },
+  {
+   "id": "en-b2-0030",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "requirement",
+   "fr": "exigence"
+  },
+  {
+   "id": "en-b2-0031",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "outcome",
+   "fr": "résultat / issue"
+  },
+  {
+   "id": "en-b2-0032",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "achievement",
+   "fr": "réussite / accomplissement"
+  },
+  {
+   "id": "en-b2-0033",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "appraisal",
+   "fr": "évaluation (annuelle)"
+  },
+  {
+   "id": "en-b2-0034",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "skillset",
+   "fr": "ensemble de compétences"
+  },
+  {
+   "id": "en-b2-0035",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "background",
+   "fr": "parcours / contexte"
+  },
+  {
+   "id": "en-b2-0036",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "expertise",
+   "fr": "expertise / savoir-faire"
+  },
+  {
+   "id": "en-b2-0037",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "trainee",
+   "fr": "stagiaire / apprenti"
+  },
+  {
+   "id": "en-b2-0038",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "apprenticeship",
+   "fr": "apprentissage"
+  },
+  {
+   "id": "en-b2-0039",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "mentor",
+   "fr": "mentor / tuteur"
+  },
+  {
+   "id": "en-b2-0040",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "supervisor",
+   "fr": "superviseur / tuteur"
+  },
+  {
+   "id": "en-b2-0041",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to delegate",
+   "fr": "déléguer"
+  },
+  {
+   "id": "en-b2-0042",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to negotiate",
+   "fr": "négocier"
+  },
+  {
+   "id": "en-b2-0043",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to prioritise",
+   "fr": "prioriser"
+  },
+  {
+   "id": "en-b2-0044",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to assess",
+   "fr": "évaluer"
+  },
+  {
+   "id": "en-b2-0045",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to implement",
+   "fr": "mettre en œuvre"
+  },
+  {
+   "id": "en-b2-0046",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to monitor",
+   "fr": "surveiller / suivre"
+  },
+  {
+   "id": "en-b2-0047",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to oversee",
+   "fr": "superviser"
+  },
+  {
+   "id": "en-b2-0048",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to launch",
+   "fr": "lancer"
+  },
+  {
+   "id": "en-b2-0049",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to submit",
+   "fr": "soumettre / rendre"
+  },
+  {
+   "id": "en-b2-0050",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to approve",
+   "fr": "approuver / valider"
+  },
+  {
+   "id": "en-b2-0051",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to reject",
+   "fr": "rejeter"
+  },
+  {
+   "id": "en-b2-0052",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to comply with",
+   "fr": "respecter / se conformer à"
+  },
+  {
+   "id": "en-b2-0053",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to meet a deadline",
+   "fr": "respecter un délai"
+  },
+  {
+   "id": "en-b2-0054",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to fall behind",
+   "fr": "prendre du retard"
+  },
+  {
+   "id": "en-b2-0055",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to catch up",
+   "fr": "rattraper (son retard)"
+  },
+  {
+   "id": "en-b2-0056",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to follow up",
+   "fr": "faire le suivi / relancer"
+  },
+  {
+   "id": "en-b2-0057",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to run a meeting",
+   "fr": "animer une réunion"
+  },
+  {
+   "id": "en-b2-0058",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to take notes",
+   "fr": "prendre des notes"
+  },
+  {
+   "id": "en-b2-0059",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to brief",
+   "fr": "informer / briefer"
+  },
+  {
+   "id": "en-b2-0060",
+   "niveau": "B2",
+   "theme": "Travail et management",
+   "en": "to point out",
+   "fr": "souligner / faire remarquer"
+  },
+  {
+   "id": "en-b2-0061",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "source code",
+   "fr": "code source"
+  },
+  {
+   "id": "en-b2-0062",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "codebase",
+   "fr": "base de code"
+  },
+  {
+   "id": "en-b2-0063",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "framework",
+   "fr": "framework / cadre"
+  },
+  {
+   "id": "en-b2-0064",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "repository",
+   "fr": "dépôt"
+  },
+  {
+   "id": "en-b2-0065",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "commit",
+   "fr": "commit / validation"
+  },
+  {
+   "id": "en-b2-0066",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "merge",
+   "fr": "fusion"
+  },
+  {
+   "id": "en-b2-0067",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "pull request",
+   "fr": "demande de fusion"
+  },
+  {
+   "id": "en-b2-0068",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "release",
+   "fr": "version / mise en production"
+  },
+  {
+   "id": "en-b2-0069",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "deployment",
+   "fr": "déploiement"
+  },
+  {
+   "id": "en-b2-0070",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "database",
+   "fr": "base de données"
+  },
+  {
+   "id": "en-b2-0071",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "query",
+   "fr": "requête"
+  },
+  {
+   "id": "en-b2-0072",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "record",
+   "fr": "enregistrement"
+  },
+  {
+   "id": "en-b2-0073",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "index",
+   "fr": "index"
+  },
+  {
+   "id": "en-b2-0074",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "variable",
+   "fr": "variable"
+  },
+  {
+   "id": "en-b2-0075",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "constant",
+   "fr": "constante"
+  },
+  {
+   "id": "en-b2-0076",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "function",
+   "fr": "fonction"
+  },
+  {
+   "id": "en-b2-0077",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "loop",
+   "fr": "boucle"
+  },
+  {
+   "id": "en-b2-0078",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "statement",
+   "fr": "instruction"
+  },
+  {
+   "id": "en-b2-0079",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "array",
+   "fr": "tableau"
+  },
+  {
+   "id": "en-b2-0080",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "string",
+   "fr": "chaîne de caractères"
+  },
+  {
+   "id": "en-b2-0081",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "integer",
+   "fr": "entier"
+  },
+  {
+   "id": "en-b2-0082",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "boolean",
+   "fr": "booléen"
+  },
+  {
+   "id": "en-b2-0083",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "object",
+   "fr": "objet"
+  },
+  {
+   "id": "en-b2-0084",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "inheritance",
+   "fr": "héritage"
+  },
+  {
+   "id": "en-b2-0085",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "interface",
+   "fr": "interface"
+  },
+  {
+   "id": "en-b2-0086",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "algorithm",
+   "fr": "algorithme"
+  },
+  {
+   "id": "en-b2-0087",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "complexity",
+   "fr": "complexité"
+  },
+  {
+   "id": "en-b2-0088",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "performance",
+   "fr": "performance"
+  },
+  {
+   "id": "en-b2-0089",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "security",
+   "fr": "sécurité"
+  },
+  {
+   "id": "en-b2-0090",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "vulnerability",
+   "fr": "vulnérabilité / faille"
+  },
+  {
+   "id": "en-b2-0091",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "encryption",
+   "fr": "chiffrement"
+  },
+  {
+   "id": "en-b2-0092",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "authentication",
+   "fr": "authentification"
+  },
+  {
+   "id": "en-b2-0093",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "permission",
+   "fr": "autorisation / droit"
+  },
+  {
+   "id": "en-b2-0094",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "requirement specification",
+   "fr": "cahier des charges"
+  },
+  {
+   "id": "en-b2-0095",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "user interface",
+   "fr": "interface utilisateur"
+  },
+  {
+   "id": "en-b2-0096",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "user experience",
+   "fr": "expérience utilisateur"
+  },
+  {
+   "id": "en-b2-0097",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "feature",
+   "fr": "fonctionnalité"
+  },
+  {
+   "id": "en-b2-0098",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "issue tracker",
+   "fr": "outil de suivi des tickets"
+  },
+  {
+   "id": "en-b2-0099",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "workaround",
+   "fr": "solution de contournement"
+  },
+  {
+   "id": "en-b2-0100",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "troubleshooting",
+   "fr": "dépannage / résolution de problèmes"
+  },
+  {
+   "id": "en-b2-0101",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "debugging",
+   "fr": "débogage"
+  },
+  {
+   "id": "en-b2-0102",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "testing",
+   "fr": "tests"
+  },
+  {
+   "id": "en-b2-0103",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "unit test",
+   "fr": "test unitaire"
+  },
+  {
+   "id": "en-b2-0104",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to compile",
+   "fr": "compiler"
+  },
+  {
+   "id": "en-b2-0105",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to debug",
+   "fr": "déboguer"
+  },
+  {
+   "id": "en-b2-0106",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to deploy",
+   "fr": "déployer"
+  },
+  {
+   "id": "en-b2-0107",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to refactor",
+   "fr": "refactoriser / restructurer"
+  },
+  {
+   "id": "en-b2-0108",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to optimise",
+   "fr": "optimiser"
+  },
+  {
+   "id": "en-b2-0109",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to crash",
+   "fr": "planter"
+  },
+  {
+   "id": "en-b2-0110",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to freeze",
+   "fr": "se figer / geler"
+  },
+  {
+   "id": "en-b2-0111",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to reboot",
+   "fr": "redémarrer"
+  },
+  {
+   "id": "en-b2-0112",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to configure",
+   "fr": "configurer"
+  },
+  {
+   "id": "en-b2-0113",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to automate",
+   "fr": "automatiser"
+  },
+  {
+   "id": "en-b2-0114",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to store",
+   "fr": "stocker"
+  },
+  {
+   "id": "en-b2-0115",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to retrieve",
+   "fr": "récupérer"
+  },
+  {
+   "id": "en-b2-0116",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to sort",
+   "fr": "trier"
+  },
+  {
+   "id": "en-b2-0117",
+   "niveau": "B2",
+   "theme": "Informatique et développement",
+   "en": "to filter",
+   "fr": "filtrer"
+  },
+  {
+   "id": "en-b2-0118",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "debate",
+   "fr": "débat"
+  },
+  {
+   "id": "en-b2-0119",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "argument",
+   "fr": "argument / dispute"
+  },
+  {
+   "id": "en-b2-0120",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "point of view",
+   "fr": "point de vue"
+  },
+  {
+   "id": "en-b2-0121",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "evidence",
+   "fr": "preuve(s)"
+  },
+  {
+   "id": "en-b2-0122",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "claim",
+   "fr": "affirmation / revendication"
+  },
+  {
+   "id": "en-b2-0123",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "belief",
+   "fr": "croyance / conviction"
+  },
+  {
+   "id": "en-b2-0124",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "bias",
+   "fr": "biais / parti pris"
+  },
+  {
+   "id": "en-b2-0125",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "inequality",
+   "fr": "inégalité"
+  },
+  {
+   "id": "en-b2-0126",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "discrimination",
+   "fr": "discrimination"
+  },
+  {
+   "id": "en-b2-0127",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "diversity",
+   "fr": "diversité"
+  },
+  {
+   "id": "en-b2-0128",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "equality",
+   "fr": "égalité"
+  },
+  {
+   "id": "en-b2-0129",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "welfare",
+   "fr": "protection sociale / bien-être"
+  },
+  {
+   "id": "en-b2-0130",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "healthcare",
+   "fr": "soins de santé / système de santé"
+  },
+  {
+   "id": "en-b2-0131",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "housing",
+   "fr": "logement"
+  },
+  {
+   "id": "en-b2-0132",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "unemployment",
+   "fr": "chômage"
+  },
+  {
+   "id": "en-b2-0133",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "wealth",
+   "fr": "richesse"
+  },
+  {
+   "id": "en-b2-0134",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "income",
+   "fr": "revenu"
+  },
+  {
+   "id": "en-b2-0135",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "expenses",
+   "fr": "dépenses / frais"
+  },
+  {
+   "id": "en-b2-0136",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "debt",
+   "fr": "dette"
+  },
+  {
+   "id": "en-b2-0137",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "loan",
+   "fr": "prêt"
+  },
+  {
+   "id": "en-b2-0138",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "mortgage",
+   "fr": "prêt immobilier"
+  },
+  {
+   "id": "en-b2-0139",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "savings",
+   "fr": "économies / épargne"
+  },
+  {
+   "id": "en-b2-0140",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "taxpayer",
+   "fr": "contribuable"
+  },
+  {
+   "id": "en-b2-0141",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "authorities",
+   "fr": "autorités"
+  },
+  {
+   "id": "en-b2-0142",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "mayor",
+   "fr": "maire"
+  },
+  {
+   "id": "en-b2-0143",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "council",
+   "fr": "conseil (municipal)"
+  },
+  {
+   "id": "en-b2-0144",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "minister",
+   "fr": "ministre"
+  },
+  {
+   "id": "en-b2-0145",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "parliament",
+   "fr": "parlement"
+  },
+  {
+   "id": "en-b2-0146",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "campaign",
+   "fr": "campagne"
+  },
+  {
+   "id": "en-b2-0147",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "majority",
+   "fr": "majorité"
+  },
+  {
+   "id": "en-b2-0148",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "minority",
+   "fr": "minorité"
+  },
+  {
+   "id": "en-b2-0149",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "threat",
+   "fr": "menace"
+  },
+  {
+   "id": "en-b2-0150",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "crisis",
+   "fr": "crise"
+  },
+  {
+   "id": "en-b2-0151",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "disaster",
+   "fr": "catastrophe"
+  },
+  {
+   "id": "en-b2-0152",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "flood",
+   "fr": "inondation"
+  },
+  {
+   "id": "en-b2-0153",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "drought",
+   "fr": "sécheresse"
+  },
+  {
+   "id": "en-b2-0154",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "shortage",
+   "fr": "pénurie"
+  },
+  {
+   "id": "en-b2-0155",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "renewable",
+   "fr": "renouvelable"
+  },
+  {
+   "id": "en-b2-0156",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "sustainable",
+   "fr": "durable"
+  },
+  {
+   "id": "en-b2-0157",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "emissions",
+   "fr": "émissions"
+  },
+  {
+   "id": "en-b2-0158",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "fossil fuels",
+   "fr": "combustibles fossiles"
+  },
+  {
+   "id": "en-b2-0159",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "to raise awareness",
+   "fr": "sensibiliser"
+  },
+  {
+   "id": "en-b2-0160",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "to tackle",
+   "fr": "s'attaquer à"
+  },
+  {
+   "id": "en-b2-0161",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "to ban",
+   "fr": "interdire"
+  },
+  {
+   "id": "en-b2-0162",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "to enforce",
+   "fr": "faire appliquer"
+  },
+  {
+   "id": "en-b2-0163",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "to influence",
+   "fr": "influencer"
+  },
+  {
+   "id": "en-b2-0164",
+   "niveau": "B2",
+   "theme": "Société et débat",
+   "en": "to undermine",
+   "fr": "saper / affaiblir"
+  },
+  {
+   "id": "en-b2-0165",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "announcement",
+   "fr": "annonce"
+  },
+  {
+   "id": "en-b2-0166",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "speech",
+   "fr": "discours"
+  },
+  {
+   "id": "en-b2-0167",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "summary",
+   "fr": "résumé"
+  },
+  {
+   "id": "en-b2-0168",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "draft",
+   "fr": "brouillon"
+  },
+  {
+   "id": "en-b2-0169",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "outline",
+   "fr": "plan / grandes lignes"
+  },
+  {
+   "id": "en-b2-0170",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "attachment",
+   "fr": "pièce jointe"
+  },
+  {
+   "id": "en-b2-0171",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "reminder",
+   "fr": "rappel"
+  },
+  {
+   "id": "en-b2-0172",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "request",
+   "fr": "demande"
+  },
+  {
+   "id": "en-b2-0173",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "inquiry",
+   "fr": "demande de renseignements"
+  },
+  {
+   "id": "en-b2-0174",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "complaint",
+   "fr": "réclamation / plainte"
+  },
+  {
+   "id": "en-b2-0175",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "misunderstanding",
+   "fr": "malentendu"
+  },
+  {
+   "id": "en-b2-0176",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to clarify",
+   "fr": "clarifier / préciser"
+  },
+  {
+   "id": "en-b2-0177",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to emphasise",
+   "fr": "insister sur / souligner"
+  },
+  {
+   "id": "en-b2-0178",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to summarise",
+   "fr": "résumer"
+  },
+  {
+   "id": "en-b2-0179",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to persuade",
+   "fr": "persuader"
+  },
+  {
+   "id": "en-b2-0180",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to convince",
+   "fr": "convaincre"
+  },
+  {
+   "id": "en-b2-0181",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to interrupt",
+   "fr": "interrompre"
+  },
+  {
+   "id": "en-b2-0182",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to reply",
+   "fr": "répondre"
+  },
+  {
+   "id": "en-b2-0183",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to forward",
+   "fr": "transférer"
+  },
+  {
+   "id": "en-b2-0184",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to address",
+   "fr": "aborder / s'adresser à"
+  },
+  {
+   "id": "en-b2-0185",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to acknowledge",
+   "fr": "reconnaître / accuser réception"
+  },
+  {
+   "id": "en-b2-0186",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to assume",
+   "fr": "supposer"
+  },
+  {
+   "id": "en-b2-0187",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to imply",
+   "fr": "sous-entendre / impliquer"
+  },
+  {
+   "id": "en-b2-0188",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to deny",
+   "fr": "nier"
+  },
+  {
+   "id": "en-b2-0189",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to claim",
+   "fr": "affirmer / revendiquer"
+  },
+  {
+   "id": "en-b2-0190",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to admit to",
+   "fr": "reconnaître / avouer"
+  },
+  {
+   "id": "en-b2-0191",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to blame",
+   "fr": "reprocher / blâmer"
+  },
+  {
+   "id": "en-b2-0192",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to criticise",
+   "fr": "critiquer"
+  },
+  {
+   "id": "en-b2-0193",
+   "niveau": "B2",
+   "theme": "Communication",
+   "en": "to praise",
+   "fr": "faire l'éloge de"
+  },
+  {
+   "id": "en-b2-0194",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to adapt",
+   "fr": "s'adapter / adapter"
+  },
+  {
+   "id": "en-b2-0195",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to afford",
+   "fr": "avoir les moyens de"
+  },
+  {
+   "id": "en-b2-0196",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to anticipate",
+   "fr": "anticiper"
+  },
+  {
+   "id": "en-b2-0197",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to apply for",
+   "fr": "postuler à"
+  },
+  {
+   "id": "en-b2-0198",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to attract",
+   "fr": "attirer"
+  },
+  {
+   "id": "en-b2-0199",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to benefit",
+   "fr": "bénéficier / profiter"
+  },
+  {
+   "id": "en-b2-0200",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to boost",
+   "fr": "stimuler / booster"
+  },
+  {
+   "id": "en-b2-0201",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to cope with",
+   "fr": "faire face à"
+  },
+  {
+   "id": "en-b2-0202",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to determine",
+   "fr": "déterminer"
+  },
+  {
+   "id": "en-b2-0203",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to differ",
+   "fr": "différer"
+  },
+  {
+   "id": "en-b2-0204",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to emerge",
+   "fr": "émerger / apparaître"
+  },
+  {
+   "id": "en-b2-0205",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to ensure",
+   "fr": "garantir / s'assurer"
+  },
+  {
+   "id": "en-b2-0206",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to establish",
+   "fr": "établir / fonder"
+  },
+  {
+   "id": "en-b2-0207",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to estimate",
+   "fr": "estimer"
+  },
+  {
+   "id": "en-b2-0208",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to evaluate",
+   "fr": "évaluer"
+  },
+  {
+   "id": "en-b2-0209",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to evolve",
+   "fr": "évoluer"
+  },
+  {
+   "id": "en-b2-0210",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to exceed",
+   "fr": "dépasser"
+  },
+  {
+   "id": "en-b2-0211",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to expand",
+   "fr": "se développer / étendre"
+  },
+  {
+   "id": "en-b2-0212",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to focus on",
+   "fr": "se concentrer sur"
+  },
+  {
+   "id": "en-b2-0213",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to gain",
+   "fr": "gagner / acquérir"
+  },
+  {
+   "id": "en-b2-0214",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to generate",
+   "fr": "générer"
+  },
+  {
+   "id": "en-b2-0215",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to identify",
+   "fr": "identifier"
+  },
+  {
+   "id": "en-b2-0216",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to ignore",
+   "fr": "ignorer"
+  },
+  {
+   "id": "en-b2-0217",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to indicate",
+   "fr": "indiquer"
+  },
+  {
+   "id": "en-b2-0218",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to maintain",
+   "fr": "maintenir / entretenir"
+  },
+  {
+   "id": "en-b2-0219",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to obtain",
+   "fr": "obtenir"
+  },
+  {
+   "id": "en-b2-0220",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to occur",
+   "fr": "se produire"
+  },
+  {
+   "id": "en-b2-0221",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to overcome",
+   "fr": "surmonter"
+  },
+  {
+   "id": "en-b2-0222",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to predict",
+   "fr": "prédire"
+  },
+  {
+   "id": "en-b2-0223",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to prevent",
+   "fr": "empêcher / prévenir"
+  },
+  {
+   "id": "en-b2-0224",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to pursue",
+   "fr": "poursuivre"
+  },
+  {
+   "id": "en-b2-0225",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to recover",
+   "fr": "se remettre / récupérer"
+  },
+  {
+   "id": "en-b2-0226",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to reflect",
+   "fr": "refléter / réfléchir"
+  },
+  {
+   "id": "en-b2-0227",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to remove",
+   "fr": "enlever / supprimer"
+  },
+  {
+   "id": "en-b2-0228",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to resolve",
+   "fr": "résoudre"
+  },
+  {
+   "id": "en-b2-0229",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to restore",
+   "fr": "restaurer / rétablir"
+  },
+  {
+   "id": "en-b2-0230",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to reveal",
+   "fr": "révéler"
+  },
+  {
+   "id": "en-b2-0231",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to seek",
+   "fr": "chercher"
+  },
+  {
+   "id": "en-b2-0232",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to select",
+   "fr": "sélectionner"
+  },
+  {
+   "id": "en-b2-0233",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to struggle",
+   "fr": "avoir du mal / lutter"
+  },
+  {
+   "id": "en-b2-0234",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to tend to",
+   "fr": "avoir tendance à"
+  },
+  {
+   "id": "en-b2-0235",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to threaten",
+   "fr": "menacer"
+  },
+  {
+   "id": "en-b2-0236",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to transform",
+   "fr": "transformer"
+  },
+  {
+   "id": "en-b2-0237",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to bring up",
+   "fr": "aborder (un sujet) / élever"
+  },
+  {
+   "id": "en-b2-0238",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to come up with",
+   "fr": "trouver (une idée)"
+  },
+  {
+   "id": "en-b2-0239",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to figure out",
+   "fr": "comprendre / trouver"
+  },
+  {
+   "id": "en-b2-0240",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to get rid of",
+   "fr": "se débarrasser de"
+  },
+  {
+   "id": "en-b2-0241",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to keep up with",
+   "fr": "suivre le rythme de"
+  },
+  {
+   "id": "en-b2-0242",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to look into",
+   "fr": "examiner / se pencher sur"
+  },
+  {
+   "id": "en-b2-0243",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to make up",
+   "fr": "inventer / constituer"
+  },
+  {
+   "id": "en-b2-0244",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to put off",
+   "fr": "repousser / remettre à plus tard"
+  },
+  {
+   "id": "en-b2-0245",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to rule out",
+   "fr": "exclure / écarter"
+  },
+  {
+   "id": "en-b2-0246",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to sort out",
+   "fr": "régler / arranger"
+  },
+  {
+   "id": "en-b2-0247",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to take over",
+   "fr": "reprendre / prendre le contrôle"
+  },
+  {
+   "id": "en-b2-0248",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to turn down",
+   "fr": "refuser / baisser"
+  },
+  {
+   "id": "en-b2-0249",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to work out",
+   "fr": "trouver / s'entraîner"
+  },
+  {
+   "id": "en-b2-0250",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to break down",
+   "fr": "tomber en panne / s'effondrer"
+  },
+  {
+   "id": "en-b2-0251",
+   "niveau": "B2",
+   "theme": "Verbes et expressions",
+   "en": "to point at",
+   "fr": "montrer du doigt"
+  },
+  {
+   "id": "en-b2-0252",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "accurate",
+   "fr": "précis / exact"
+  },
+  {
+   "id": "en-b2-0253",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "adequate",
+   "fr": "adéquat / suffisant"
+  },
+  {
+   "id": "en-b2-0254",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "ambitious",
+   "fr": "ambitieux"
+  },
+  {
+   "id": "en-b2-0255",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "annual",
+   "fr": "annuel"
+  },
+  {
+   "id": "en-b2-0256",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "appropriate",
+   "fr": "approprié"
+  },
+  {
+   "id": "en-b2-0257",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "aware",
+   "fr": "conscient"
+  },
+  {
+   "id": "en-b2-0258",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "complex",
+   "fr": "complexe"
+  },
+  {
+   "id": "en-b2-0259",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "confident",
+   "fr": "confiant / sûr de soi"
+  },
+  {
+   "id": "en-b2-0260",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "consistent",
+   "fr": "cohérent / régulier"
+  },
+  {
+   "id": "en-b2-0261",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "crucial",
+   "fr": "crucial"
+  },
+  {
+   "id": "en-b2-0262",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "current",
+   "fr": "actuel"
+  },
+  {
+   "id": "en-b2-0263",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "entire",
+   "fr": "entier"
+  },
+  {
+   "id": "en-b2-0264",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "eventual",
+   "fr": "final"
+  },
+  {
+   "id": "en-b2-0265",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "excessive",
+   "fr": "excessif"
+  },
+  {
+   "id": "en-b2-0266",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "financial",
+   "fr": "financier"
+  },
+  {
+   "id": "en-b2-0267",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "genuine",
+   "fr": "authentique / sincère"
+  },
+  {
+   "id": "en-b2-0268",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "huge",
+   "fr": "énorme"
+  },
+  {
+   "id": "en-b2-0269",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "inevitable",
+   "fr": "inévitable"
+  },
+  {
+   "id": "en-b2-0270",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "initial",
+   "fr": "initial"
+  },
+  {
+   "id": "en-b2-0271",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "legal",
+   "fr": "légal / juridique"
+  },
+  {
+   "id": "en-b2-0272",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "major",
+   "fr": "majeur / important"
+  },
+  {
+   "id": "en-b2-0273",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "minor",
+   "fr": "mineur"
+  },
+  {
+   "id": "en-b2-0274",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "moderate",
+   "fr": "modéré"
+  },
+  {
+   "id": "en-b2-0275",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "multiple",
+   "fr": "multiple"
+  },
+  {
+   "id": "en-b2-0276",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "overall",
+   "fr": "global / dans l'ensemble"
+  },
+  {
+   "id": "en-b2-0277",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "potential",
+   "fr": "potentiel"
+  },
+  {
+   "id": "en-b2-0278",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "precise",
+   "fr": "précis"
+  },
+  {
+   "id": "en-b2-0279",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "primary",
+   "fr": "principal / primaire"
+  },
+  {
+   "id": "en-b2-0280",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "reluctant",
+   "fr": "réticent"
+  },
+  {
+   "id": "en-b2-0281",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "relevant",
+   "fr": "pertinent"
+  },
+  {
+   "id": "en-b2-0282",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "remote",
+   "fr": "à distance / éloigné"
+  },
+  {
+   "id": "en-b2-0283",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "rough",
+   "fr": "approximatif / rugueux"
+  },
+  {
+   "id": "en-b2-0284",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "sensitive",
+   "fr": "sensible"
+  },
+  {
+   "id": "en-b2-0285",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "significant",
+   "fr": "important / significatif"
+  },
+  {
+   "id": "en-b2-0286",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "slight",
+   "fr": "léger"
+  },
+  {
+   "id": "en-b2-0287",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "steady",
+   "fr": "régulier / stable"
+  },
+  {
+   "id": "en-b2-0288",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "strict",
+   "fr": "strict"
+  },
+  {
+   "id": "en-b2-0289",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "subtle",
+   "fr": "subtil"
+  },
+  {
+   "id": "en-b2-0290",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "sufficient",
+   "fr": "suffisant"
+  },
+  {
+   "id": "en-b2-0291",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "temporary",
+   "fr": "temporaire"
+  },
+  {
+   "id": "en-b2-0292",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "tough",
+   "fr": "dur / difficile"
+  },
+  {
+   "id": "en-b2-0293",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "urgent",
+   "fr": "urgent"
+  },
+  {
+   "id": "en-b2-0294",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "vague",
+   "fr": "vague / flou"
+  },
+  {
+   "id": "en-b2-0295",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "widespread",
+   "fr": "répandu"
+  },
+  {
+   "id": "en-b2-0296",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "worth",
+   "fr": "qui vaut / valoir la peine"
+  },
+  {
+   "id": "en-b2-0297",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "apparently",
+   "fr": "apparemment"
+  },
+  {
+   "id": "en-b2-0298",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "approximately",
+   "fr": "environ"
+  },
+  {
+   "id": "en-b2-0299",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "constantly",
+   "fr": "constamment"
+  },
+  {
+   "id": "en-b2-0300",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "currently",
+   "fr": "actuellement"
+  },
+  {
+   "id": "en-b2-0301",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "definitely",
+   "fr": "certainement / sans aucun doute"
+  },
+  {
+   "id": "en-b2-0302",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "gradually",
+   "fr": "progressivement"
+  },
+  {
+   "id": "en-b2-0303",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "highly",
+   "fr": "très / hautement"
+  },
+  {
+   "id": "en-b2-0304",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "increasingly",
+   "fr": "de plus en plus"
+  },
+  {
+   "id": "en-b2-0305",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "mainly",
+   "fr": "principalement"
+  },
+  {
+   "id": "en-b2-0306",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "merely",
+   "fr": "simplement / seulement"
+  },
+  {
+   "id": "en-b2-0307",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "mostly",
+   "fr": "surtout / principalement"
+  },
+  {
+   "id": "en-b2-0308",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "nevertheless",
+   "fr": "néanmoins"
+  },
+  {
+   "id": "en-b2-0309",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "obviously",
+   "fr": "évidemment"
+  },
+  {
+   "id": "en-b2-0310",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "particularly",
+   "fr": "particulièrement"
+  },
+  {
+   "id": "en-b2-0311",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "regularly",
+   "fr": "régulièrement"
+  },
+  {
+   "id": "en-b2-0312",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "relatively",
+   "fr": "relativement"
+  },
+  {
+   "id": "en-b2-0313",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "seldom",
+   "fr": "rarement"
+  },
+  {
+   "id": "en-b2-0314",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "somehow",
+   "fr": "d'une manière ou d'une autre"
+  },
+  {
+   "id": "en-b2-0315",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "thoroughly",
+   "fr": "minutieusement / à fond"
+  },
+  {
+   "id": "en-b2-0316",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "whereas",
+   "fr": "alors que / tandis que"
+  },
+  {
+   "id": "en-b2-0317",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "moreover",
+   "fr": "de plus / en outre"
+  },
+  {
+   "id": "en-b2-0318",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "furthermore",
+   "fr": "en outre / de plus"
+  },
+  {
+   "id": "en-b2-0319",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "despite",
+   "fr": "malgré"
+  },
+  {
+   "id": "en-b2-0320",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "throughout",
+   "fr": "tout au long de / partout dans"
+  },
+  {
+   "id": "en-b2-0321",
+   "niveau": "B2",
+   "theme": "Adjectifs et adverbes",
+   "en": "regarding",
+   "fr": "concernant / en ce qui concerne"
+  },
+  {
+   "id": "en-b2-0322",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "kick-off meeting",
+   "fr": "réunion de lancement"
+  },
+  {
+   "id": "en-b2-0323",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "progress report",
+   "fr": "rapport d'avancement"
+  },
+  {
+   "id": "en-b2-0324",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "weekly meeting",
+   "fr": "réunion hebdomadaire"
+  },
+  {
+   "id": "en-b2-0325",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "action item",
+   "fr": "action à mener"
+  },
+  {
+   "id": "en-b2-0326",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "to-do list",
+   "fr": "liste de tâches"
+  },
+  {
+   "id": "en-b2-0327",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "timeline",
+   "fr": "calendrier / chronologie"
+  },
+  {
+   "id": "en-b2-0328",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "scope",
+   "fr": "périmètre / portée"
+  },
+  {
+   "id": "en-b2-0329",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "resources",
+   "fr": "ressources"
+  },
+  {
+   "id": "en-b2-0330",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "team lead",
+   "fr": "chef d'équipe"
+  },
+  {
+   "id": "en-b2-0331",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "project manager",
+   "fr": "chef de projet"
+  },
+  {
+   "id": "en-b2-0332",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "product owner",
+   "fr": "responsable produit"
+  },
+  {
+   "id": "en-b2-0333",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "end user",
+   "fr": "utilisateur final"
+  },
+  {
+   "id": "en-b2-0334",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "use case",
+   "fr": "cas d'utilisation"
+  },
+  {
+   "id": "en-b2-0335",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "user story",
+   "fr": "récit utilisateur"
+  },
+  {
+   "id": "en-b2-0336",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "sprint",
+   "fr": "sprint (itération)"
+  },
+  {
+   "id": "en-b2-0337",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "backlog",
+   "fr": "backlog / liste des tâches en attente"
+  },
+  {
+   "id": "en-b2-0338",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "stand-up meeting",
+   "fr": "réunion debout / point quotidien"
+  },
+  {
+   "id": "en-b2-0339",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "retrospective",
+   "fr": "rétrospective"
+  },
+  {
+   "id": "en-b2-0340",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "proof of concept",
+   "fr": "preuve de concept"
+  },
+  {
+   "id": "en-b2-0341",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "prototype",
+   "fr": "prototype"
+  },
+  {
+   "id": "en-b2-0342",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "mock-up",
+   "fr": "maquette"
+  },
+  {
+   "id": "en-b2-0343",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "wireframe",
+   "fr": "maquette fonctionnelle (fil de fer)"
+  },
+  {
+   "id": "en-b2-0344",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "documentation",
+   "fr": "documentation"
+  },
+  {
+   "id": "en-b2-0345",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "spreadsheet",
+   "fr": "tableur / feuille de calcul"
+  },
+  {
+   "id": "en-b2-0346",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "dashboard",
+   "fr": "tableau de bord"
+  },
+  {
+   "id": "en-b2-0347",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "chart",
+   "fr": "graphique"
+  },
+  {
+   "id": "en-b2-0348",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "slide",
+   "fr": "diapositive"
+  },
+  {
+   "id": "en-b2-0349",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "handover",
+   "fr": "passation"
+  },
+  {
+   "id": "en-b2-0350",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "on-site",
+   "fr": "sur site"
+  },
+  {
+   "id": "en-b2-0351",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "remote work",
+   "fr": "télétravail"
+  },
+  {
+   "id": "en-b2-0352",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "work-life balance",
+   "fr": "équilibre vie pro / vie perso"
+  },
+  {
+   "id": "en-b2-0353",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "day off",
+   "fr": "jour de congé"
+  },
+  {
+   "id": "en-b2-0354",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "sick leave",
+   "fr": "arrêt maladie"
+  },
+  {
+   "id": "en-b2-0355",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "annual leave",
+   "fr": "congés annuels"
+  },
+  {
+   "id": "en-b2-0356",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "working hours",
+   "fr": "horaires de travail"
+  },
+  {
+   "id": "en-b2-0357",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "lunch break",
+   "fr": "pause déjeuner"
+  },
+  {
+   "id": "en-b2-0358",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "badge",
+   "fr": "badge"
+  },
+  {
+   "id": "en-b2-0359",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "open space",
+   "fr": "open space / bureau ouvert"
+  },
+  {
+   "id": "en-b2-0360",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "meeting room",
+   "fr": "salle de réunion"
+  },
+  {
+   "id": "en-b2-0361",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "to book a room",
+   "fr": "réserver une salle"
+  },
+  {
+   "id": "en-b2-0362",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "to reach out",
+   "fr": "contacter / prendre contact"
+  },
+  {
+   "id": "en-b2-0363",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "to keep someone posted",
+   "fr": "tenir quelqu'un au courant"
+  },
+  {
+   "id": "en-b2-0364",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "to get back to someone",
+   "fr": "revenir vers quelqu'un"
+  },
+  {
+   "id": "en-b2-0365",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "to sign off",
+   "fr": "valider / approuver"
+  },
+  {
+   "id": "en-b2-0366",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "to wrap up",
+   "fr": "conclure / terminer"
+  },
+  {
+   "id": "en-b2-0367",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "to touch base",
+   "fr": "faire le point"
+  },
+  {
+   "id": "en-b2-0368",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "to be on track",
+   "fr": "être dans les temps"
+  },
+  {
+   "id": "en-b2-0369",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "to be behind schedule",
+   "fr": "être en retard sur le planning"
+  },
+  {
+   "id": "en-b2-0370",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "to run smoothly",
+   "fr": "bien se passer"
+  },
+  {
+   "id": "en-b2-0371",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "to take ownership",
+   "fr": "prendre en charge / s'approprier"
+  },
+  {
+   "id": "en-b2-0372",
+   "niveau": "B2",
+   "theme": "Projet et stage",
+   "en": "to shadow someone",
+   "fr": "suivre quelqu'un (pour apprendre)"
+  }
+ ]
+}

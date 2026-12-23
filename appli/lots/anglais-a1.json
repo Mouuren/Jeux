@@ -1,0 +1,2767 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "anglais",
+ "id": "anglais-a1",
+ "titre": "Anglais A1",
+ "elements": [
+  {
+   "id": "en-a1-0001",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "mother",
+   "fr": "mère"
+  },
+  {
+   "id": "en-a1-0002",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "father",
+   "fr": "père"
+  },
+  {
+   "id": "en-a1-0003",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "parents",
+   "fr": "parents"
+  },
+  {
+   "id": "en-a1-0004",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "sister",
+   "fr": "sœur"
+  },
+  {
+   "id": "en-a1-0005",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "brother",
+   "fr": "frère"
+  },
+  {
+   "id": "en-a1-0006",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "son",
+   "fr": "fils"
+  },
+  {
+   "id": "en-a1-0007",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "daughter",
+   "fr": "fille"
+  },
+  {
+   "id": "en-a1-0008",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "child",
+   "fr": "enfant"
+  },
+  {
+   "id": "en-a1-0009",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "children",
+   "fr": "enfants"
+  },
+  {
+   "id": "en-a1-0010",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "baby",
+   "fr": "bébé"
+  },
+  {
+   "id": "en-a1-0011",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "husband",
+   "fr": "mari"
+  },
+  {
+   "id": "en-a1-0012",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "wife",
+   "fr": "femme / épouse"
+  },
+  {
+   "id": "en-a1-0013",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "grandmother",
+   "fr": "grand-mère"
+  },
+  {
+   "id": "en-a1-0014",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "grandfather",
+   "fr": "grand-père"
+  },
+  {
+   "id": "en-a1-0015",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "uncle",
+   "fr": "oncle"
+  },
+  {
+   "id": "en-a1-0016",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "aunt",
+   "fr": "tante"
+  },
+  {
+   "id": "en-a1-0017",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "cousin",
+   "fr": "cousin / cousine"
+  },
+  {
+   "id": "en-a1-0018",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "friend",
+   "fr": "ami / amie"
+  },
+  {
+   "id": "en-a1-0019",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "man",
+   "fr": "homme"
+  },
+  {
+   "id": "en-a1-0020",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "woman",
+   "fr": "femme"
+  },
+  {
+   "id": "en-a1-0021",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "boy",
+   "fr": "garçon"
+  },
+  {
+   "id": "en-a1-0022",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "girl",
+   "fr": "fille"
+  },
+  {
+   "id": "en-a1-0023",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "people",
+   "fr": "gens"
+  },
+  {
+   "id": "en-a1-0024",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "family",
+   "fr": "famille"
+  },
+  {
+   "id": "en-a1-0025",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "name",
+   "fr": "nom / prénom"
+  },
+  {
+   "id": "en-a1-0026",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "neighbour",
+   "fr": "voisin / voisine"
+  },
+  {
+   "id": "en-a1-0027",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "teacher",
+   "fr": "professeur / enseignant"
+  },
+  {
+   "id": "en-a1-0028",
+   "niveau": "A1",
+   "theme": "Personnes et famille",
+   "en": "student",
+   "fr": "étudiant / étudiante"
+  },
+  {
+   "id": "en-a1-0029",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "head",
+   "fr": "tête"
+  },
+  {
+   "id": "en-a1-0030",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "hair",
+   "fr": "cheveux"
+  },
+  {
+   "id": "en-a1-0031",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "face",
+   "fr": "visage"
+  },
+  {
+   "id": "en-a1-0032",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "eye",
+   "fr": "œil"
+  },
+  {
+   "id": "en-a1-0033",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "ear",
+   "fr": "oreille"
+  },
+  {
+   "id": "en-a1-0034",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "nose",
+   "fr": "nez"
+  },
+  {
+   "id": "en-a1-0035",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "mouth",
+   "fr": "bouche"
+  },
+  {
+   "id": "en-a1-0036",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "tooth",
+   "fr": "dent"
+  },
+  {
+   "id": "en-a1-0037",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "neck",
+   "fr": "cou"
+  },
+  {
+   "id": "en-a1-0038",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "arm",
+   "fr": "bras"
+  },
+  {
+   "id": "en-a1-0039",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "hand",
+   "fr": "main"
+  },
+  {
+   "id": "en-a1-0040",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "finger",
+   "fr": "doigt"
+  },
+  {
+   "id": "en-a1-0041",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "leg",
+   "fr": "jambe"
+  },
+  {
+   "id": "en-a1-0042",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "foot",
+   "fr": "pied"
+  },
+  {
+   "id": "en-a1-0043",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "back",
+   "fr": "dos"
+  },
+  {
+   "id": "en-a1-0044",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "heart",
+   "fr": "cœur"
+  },
+  {
+   "id": "en-a1-0045",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "body",
+   "fr": "corps"
+  },
+  {
+   "id": "en-a1-0046",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "doctor",
+   "fr": "médecin / docteur"
+  },
+  {
+   "id": "en-a1-0047",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "hospital",
+   "fr": "hôpital"
+  },
+  {
+   "id": "en-a1-0048",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "sick",
+   "fr": "malade"
+  },
+  {
+   "id": "en-a1-0049",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "tired",
+   "fr": "fatigué"
+  },
+  {
+   "id": "en-a1-0050",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "hungry",
+   "fr": "affamé / avoir faim"
+  },
+  {
+   "id": "en-a1-0051",
+   "niveau": "A1",
+   "theme": "Corps et santé",
+   "en": "thirsty",
+   "fr": "assoiffé / avoir soif"
+  },
+  {
+   "id": "en-a1-0052",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "house",
+   "fr": "maison"
+  },
+  {
+   "id": "en-a1-0053",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "home",
+   "fr": "chez soi / foyer"
+  },
+  {
+   "id": "en-a1-0054",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "room",
+   "fr": "pièce / chambre"
+  },
+  {
+   "id": "en-a1-0055",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "bedroom",
+   "fr": "chambre"
+  },
+  {
+   "id": "en-a1-0056",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "kitchen",
+   "fr": "cuisine"
+  },
+  {
+   "id": "en-a1-0057",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "bathroom",
+   "fr": "salle de bain"
+  },
+  {
+   "id": "en-a1-0058",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "living room",
+   "fr": "salon"
+  },
+  {
+   "id": "en-a1-0059",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "door",
+   "fr": "porte"
+  },
+  {
+   "id": "en-a1-0060",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "window",
+   "fr": "fenêtre"
+  },
+  {
+   "id": "en-a1-0061",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "wall",
+   "fr": "mur"
+  },
+  {
+   "id": "en-a1-0062",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "floor",
+   "fr": "sol / étage"
+  },
+  {
+   "id": "en-a1-0063",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "stairs",
+   "fr": "escalier"
+  },
+  {
+   "id": "en-a1-0064",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "garden",
+   "fr": "jardin"
+  },
+  {
+   "id": "en-a1-0065",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "table",
+   "fr": "table"
+  },
+  {
+   "id": "en-a1-0066",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "chair",
+   "fr": "chaise"
+  },
+  {
+   "id": "en-a1-0067",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "bed",
+   "fr": "lit"
+  },
+  {
+   "id": "en-a1-0068",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "sofa",
+   "fr": "canapé"
+  },
+  {
+   "id": "en-a1-0069",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "lamp",
+   "fr": "lampe"
+  },
+  {
+   "id": "en-a1-0070",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "key",
+   "fr": "clé"
+  },
+  {
+   "id": "en-a1-0071",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "shower",
+   "fr": "douche"
+  },
+  {
+   "id": "en-a1-0072",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "towel",
+   "fr": "serviette"
+  },
+  {
+   "id": "en-a1-0073",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "mirror",
+   "fr": "miroir"
+  },
+  {
+   "id": "en-a1-0074",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "cupboard",
+   "fr": "placard"
+  },
+  {
+   "id": "en-a1-0075",
+   "niveau": "A1",
+   "theme": "Maison",
+   "en": "fridge",
+   "fr": "frigo / réfrigérateur"
+  },
+  {
+   "id": "en-a1-0076",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "food",
+   "fr": "nourriture"
+  },
+  {
+   "id": "en-a1-0077",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "water",
+   "fr": "eau"
+  },
+  {
+   "id": "en-a1-0078",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "bread",
+   "fr": "pain"
+  },
+  {
+   "id": "en-a1-0079",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "milk",
+   "fr": "lait"
+  },
+  {
+   "id": "en-a1-0080",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "egg",
+   "fr": "œuf"
+  },
+  {
+   "id": "en-a1-0081",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "cheese",
+   "fr": "fromage"
+  },
+  {
+   "id": "en-a1-0082",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "meat",
+   "fr": "viande"
+  },
+  {
+   "id": "en-a1-0083",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "chicken",
+   "fr": "poulet"
+  },
+  {
+   "id": "en-a1-0084",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "fish",
+   "fr": "poisson"
+  },
+  {
+   "id": "en-a1-0085",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "rice",
+   "fr": "riz"
+  },
+  {
+   "id": "en-a1-0086",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "pasta",
+   "fr": "pâtes"
+  },
+  {
+   "id": "en-a1-0087",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "apple",
+   "fr": "pomme"
+  },
+  {
+   "id": "en-a1-0088",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "banana",
+   "fr": "banane"
+  },
+  {
+   "id": "en-a1-0089",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "orange",
+   "fr": "orange"
+  },
+  {
+   "id": "en-a1-0090",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "potato",
+   "fr": "pomme de terre"
+  },
+  {
+   "id": "en-a1-0091",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "tomato",
+   "fr": "tomate"
+  },
+  {
+   "id": "en-a1-0092",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "salad",
+   "fr": "salade"
+  },
+  {
+   "id": "en-a1-0093",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "sugar",
+   "fr": "sucre"
+  },
+  {
+   "id": "en-a1-0094",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "salt",
+   "fr": "sel"
+  },
+  {
+   "id": "en-a1-0095",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "butter",
+   "fr": "beurre"
+  },
+  {
+   "id": "en-a1-0096",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "coffee",
+   "fr": "café"
+  },
+  {
+   "id": "en-a1-0097",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "tea",
+   "fr": "thé"
+  },
+  {
+   "id": "en-a1-0098",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "juice",
+   "fr": "jus"
+  },
+  {
+   "id": "en-a1-0099",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "breakfast",
+   "fr": "petit-déjeuner"
+  },
+  {
+   "id": "en-a1-0100",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "lunch",
+   "fr": "déjeuner"
+  },
+  {
+   "id": "en-a1-0101",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "dinner",
+   "fr": "dîner"
+  },
+  {
+   "id": "en-a1-0102",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "cake",
+   "fr": "gâteau"
+  },
+  {
+   "id": "en-a1-0103",
+   "niveau": "A1",
+   "theme": "Nourriture et boissons",
+   "en": "soup",
+   "fr": "soupe"
+  },
+  {
+   "id": "en-a1-0104",
+   "niveau": "A1",
+   "theme": "Vêtements",
+   "en": "clothes",
+   "fr": "vêtements"
+  },
+  {
+   "id": "en-a1-0105",
+   "niveau": "A1",
+   "theme": "Vêtements",
+   "en": "shirt",
+   "fr": "chemise"
+  },
+  {
+   "id": "en-a1-0106",
+   "niveau": "A1",
+   "theme": "Vêtements",
+   "en": "T-shirt",
+   "fr": "tee-shirt"
+  },
+  {
+   "id": "en-a1-0107",
+   "niveau": "A1",
+   "theme": "Vêtements",
+   "en": "trousers",
+   "fr": "pantalon"
+  },
+  {
+   "id": "en-a1-0108",
+   "niveau": "A1",
+   "theme": "Vêtements",
+   "en": "jeans",
+   "fr": "jean"
+  },
+  {
+   "id": "en-a1-0109",
+   "niveau": "A1",
+   "theme": "Vêtements",
+   "en": "dress",
+   "fr": "robe"
+  },
+  {
+   "id": "en-a1-0110",
+   "niveau": "A1",
+   "theme": "Vêtements",
+   "en": "skirt",
+   "fr": "jupe"
+  },
+  {
+   "id": "en-a1-0111",
+   "niveau": "A1",
+   "theme": "Vêtements",
+   "en": "coat",
+   "fr": "manteau"
+  },
+  {
+   "id": "en-a1-0112",
+   "niveau": "A1",
+   "theme": "Vêtements",
+   "en": "jacket",
+   "fr": "veste"
+  },
+  {
+   "id": "en-a1-0113",
+   "niveau": "A1",
+   "theme": "Vêtements",
+   "en": "shoe",
+   "fr": "chaussure"
+  },
+  {
+   "id": "en-a1-0114",
+   "niveau": "A1",
+   "theme": "Vêtements",
+   "en": "sock",
+   "fr": "chaussette"
+  },
+  {
+   "id": "en-a1-0115",
+   "niveau": "A1",
+   "theme": "Vêtements",
+   "en": "hat",
+   "fr": "chapeau"
+  },
+  {
+   "id": "en-a1-0116",
+   "niveau": "A1",
+   "theme": "Vêtements",
+   "en": "bag",
+   "fr": "sac"
+  },
+  {
+   "id": "en-a1-0117",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "day",
+   "fr": "jour"
+  },
+  {
+   "id": "en-a1-0118",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "night",
+   "fr": "nuit"
+  },
+  {
+   "id": "en-a1-0119",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "morning",
+   "fr": "matin"
+  },
+  {
+   "id": "en-a1-0120",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "afternoon",
+   "fr": "après-midi"
+  },
+  {
+   "id": "en-a1-0121",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "evening",
+   "fr": "soir"
+  },
+  {
+   "id": "en-a1-0122",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "week",
+   "fr": "semaine"
+  },
+  {
+   "id": "en-a1-0123",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "month",
+   "fr": "mois"
+  },
+  {
+   "id": "en-a1-0124",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "year",
+   "fr": "année / an"
+  },
+  {
+   "id": "en-a1-0125",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "today",
+   "fr": "aujourd'hui"
+  },
+  {
+   "id": "en-a1-0126",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "tomorrow",
+   "fr": "demain"
+  },
+  {
+   "id": "en-a1-0127",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "yesterday",
+   "fr": "hier"
+  },
+  {
+   "id": "en-a1-0128",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "now",
+   "fr": "maintenant"
+  },
+  {
+   "id": "en-a1-0129",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "hour",
+   "fr": "heure"
+  },
+  {
+   "id": "en-a1-0130",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "minute",
+   "fr": "minute"
+  },
+  {
+   "id": "en-a1-0131",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "time",
+   "fr": "temps / heure"
+  },
+  {
+   "id": "en-a1-0132",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "Monday",
+   "fr": "lundi"
+  },
+  {
+   "id": "en-a1-0133",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "Tuesday",
+   "fr": "mardi"
+  },
+  {
+   "id": "en-a1-0134",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "Wednesday",
+   "fr": "mercredi"
+  },
+  {
+   "id": "en-a1-0135",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "Thursday",
+   "fr": "jeudi"
+  },
+  {
+   "id": "en-a1-0136",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "Friday",
+   "fr": "vendredi"
+  },
+  {
+   "id": "en-a1-0137",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "Saturday",
+   "fr": "samedi"
+  },
+  {
+   "id": "en-a1-0138",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "Sunday",
+   "fr": "dimanche"
+  },
+  {
+   "id": "en-a1-0139",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "weekend",
+   "fr": "week-end"
+  },
+  {
+   "id": "en-a1-0140",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "birthday",
+   "fr": "anniversaire"
+  },
+  {
+   "id": "en-a1-0141",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "holiday",
+   "fr": "vacances / jour férié"
+  },
+  {
+   "id": "en-a1-0142",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "summer",
+   "fr": "été"
+  },
+  {
+   "id": "en-a1-0143",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "winter",
+   "fr": "hiver"
+  },
+  {
+   "id": "en-a1-0144",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "spring",
+   "fr": "printemps"
+  },
+  {
+   "id": "en-a1-0145",
+   "niveau": "A1",
+   "theme": "Temps et calendrier",
+   "en": "autumn",
+   "fr": "automne"
+  },
+  {
+   "id": "en-a1-0146",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "city",
+   "fr": "ville"
+  },
+  {
+   "id": "en-a1-0147",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "town",
+   "fr": "ville / petite ville"
+  },
+  {
+   "id": "en-a1-0148",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "street",
+   "fr": "rue"
+  },
+  {
+   "id": "en-a1-0149",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "road",
+   "fr": "route"
+  },
+  {
+   "id": "en-a1-0150",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "shop",
+   "fr": "magasin"
+  },
+  {
+   "id": "en-a1-0151",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "school",
+   "fr": "école"
+  },
+  {
+   "id": "en-a1-0152",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "bank",
+   "fr": "banque"
+  },
+  {
+   "id": "en-a1-0153",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "station",
+   "fr": "gare"
+  },
+  {
+   "id": "en-a1-0154",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "airport",
+   "fr": "aéroport"
+  },
+  {
+   "id": "en-a1-0155",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "car",
+   "fr": "voiture"
+  },
+  {
+   "id": "en-a1-0156",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "bus",
+   "fr": "bus / autobus"
+  },
+  {
+   "id": "en-a1-0157",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "train",
+   "fr": "train"
+  },
+  {
+   "id": "en-a1-0158",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "bike",
+   "fr": "vélo"
+  },
+  {
+   "id": "en-a1-0159",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "plane",
+   "fr": "avion"
+  },
+  {
+   "id": "en-a1-0160",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "boat",
+   "fr": "bateau"
+  },
+  {
+   "id": "en-a1-0161",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "ticket",
+   "fr": "billet / ticket"
+  },
+  {
+   "id": "en-a1-0162",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "map",
+   "fr": "carte / plan"
+  },
+  {
+   "id": "en-a1-0163",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "left",
+   "fr": "gauche"
+  },
+  {
+   "id": "en-a1-0164",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "right",
+   "fr": "droite / correct / juste"
+  },
+  {
+   "id": "en-a1-0165",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "near",
+   "fr": "près"
+  },
+  {
+   "id": "en-a1-0166",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "far",
+   "fr": "loin"
+  },
+  {
+   "id": "en-a1-0167",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "park",
+   "fr": "parc"
+  },
+  {
+   "id": "en-a1-0168",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "restaurant",
+   "fr": "restaurant"
+  },
+  {
+   "id": "en-a1-0169",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "hotel",
+   "fr": "hôtel"
+  },
+  {
+   "id": "en-a1-0170",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "market",
+   "fr": "marché"
+  },
+  {
+   "id": "en-a1-0171",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "church",
+   "fr": "église"
+  },
+  {
+   "id": "en-a1-0172",
+   "niveau": "A1",
+   "theme": "Ville et transports",
+   "en": "bridge",
+   "fr": "pont"
+  },
+  {
+   "id": "en-a1-0173",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "sun",
+   "fr": "soleil"
+  },
+  {
+   "id": "en-a1-0174",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "rain",
+   "fr": "pluie"
+  },
+  {
+   "id": "en-a1-0175",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "snow",
+   "fr": "neige"
+  },
+  {
+   "id": "en-a1-0176",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "wind",
+   "fr": "vent"
+  },
+  {
+   "id": "en-a1-0177",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "cloud",
+   "fr": "nuage"
+  },
+  {
+   "id": "en-a1-0178",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "weather",
+   "fr": "météo / temps"
+  },
+  {
+   "id": "en-a1-0179",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "hot",
+   "fr": "chaud"
+  },
+  {
+   "id": "en-a1-0180",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "cold",
+   "fr": "froid"
+  },
+  {
+   "id": "en-a1-0181",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "warm",
+   "fr": "tiède / chaud"
+  },
+  {
+   "id": "en-a1-0182",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "tree",
+   "fr": "arbre"
+  },
+  {
+   "id": "en-a1-0183",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "flower",
+   "fr": "fleur"
+  },
+  {
+   "id": "en-a1-0184",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "sea",
+   "fr": "mer"
+  },
+  {
+   "id": "en-a1-0185",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "beach",
+   "fr": "plage"
+  },
+  {
+   "id": "en-a1-0186",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "river",
+   "fr": "rivière / fleuve"
+  },
+  {
+   "id": "en-a1-0187",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "mountain",
+   "fr": "montagne"
+  },
+  {
+   "id": "en-a1-0188",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "sky",
+   "fr": "ciel"
+  },
+  {
+   "id": "en-a1-0189",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "animal",
+   "fr": "animal"
+  },
+  {
+   "id": "en-a1-0190",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "dog",
+   "fr": "chien"
+  },
+  {
+   "id": "en-a1-0191",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "cat",
+   "fr": "chat"
+  },
+  {
+   "id": "en-a1-0192",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "bird",
+   "fr": "oiseau"
+  },
+  {
+   "id": "en-a1-0193",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "horse",
+   "fr": "cheval"
+  },
+  {
+   "id": "en-a1-0194",
+   "niveau": "A1",
+   "theme": "Nature et météo",
+   "en": "cow",
+   "fr": "vache"
+  },
+  {
+   "id": "en-a1-0195",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to be",
+   "fr": "être"
+  },
+  {
+   "id": "en-a1-0196",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to have",
+   "fr": "avoir"
+  },
+  {
+   "id": "en-a1-0197",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to do",
+   "fr": "faire"
+  },
+  {
+   "id": "en-a1-0198",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to go",
+   "fr": "aller"
+  },
+  {
+   "id": "en-a1-0199",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to come",
+   "fr": "venir"
+  },
+  {
+   "id": "en-a1-0200",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to see",
+   "fr": "voir"
+  },
+  {
+   "id": "en-a1-0201",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to look",
+   "fr": "regarder"
+  },
+  {
+   "id": "en-a1-0202",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to watch",
+   "fr": "regarder (un écran) / surveiller"
+  },
+  {
+   "id": "en-a1-0203",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to hear",
+   "fr": "entendre"
+  },
+  {
+   "id": "en-a1-0204",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to listen",
+   "fr": "écouter"
+  },
+  {
+   "id": "en-a1-0205",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to say",
+   "fr": "dire"
+  },
+  {
+   "id": "en-a1-0206",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to speak",
+   "fr": "parler"
+  },
+  {
+   "id": "en-a1-0207",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to talk",
+   "fr": "parler / discuter"
+  },
+  {
+   "id": "en-a1-0208",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to eat",
+   "fr": "manger"
+  },
+  {
+   "id": "en-a1-0209",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to drink",
+   "fr": "boire"
+  },
+  {
+   "id": "en-a1-0210",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to sleep",
+   "fr": "dormir"
+  },
+  {
+   "id": "en-a1-0211",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to wake up",
+   "fr": "se réveiller"
+  },
+  {
+   "id": "en-a1-0212",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to get up",
+   "fr": "se lever"
+  },
+  {
+   "id": "en-a1-0213",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to work",
+   "fr": "travailler"
+  },
+  {
+   "id": "en-a1-0214",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to play",
+   "fr": "jouer"
+  },
+  {
+   "id": "en-a1-0215",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to read",
+   "fr": "lire"
+  },
+  {
+   "id": "en-a1-0216",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to write",
+   "fr": "écrire"
+  },
+  {
+   "id": "en-a1-0217",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to open",
+   "fr": "ouvrir"
+  },
+  {
+   "id": "en-a1-0218",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to close",
+   "fr": "fermer"
+  },
+  {
+   "id": "en-a1-0219",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to buy",
+   "fr": "acheter"
+  },
+  {
+   "id": "en-a1-0220",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to sell",
+   "fr": "vendre"
+  },
+  {
+   "id": "en-a1-0221",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to pay",
+   "fr": "payer"
+  },
+  {
+   "id": "en-a1-0222",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to like",
+   "fr": "aimer bien"
+  },
+  {
+   "id": "en-a1-0223",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to love",
+   "fr": "aimer / adorer"
+  },
+  {
+   "id": "en-a1-0224",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to want",
+   "fr": "vouloir"
+  },
+  {
+   "id": "en-a1-0225",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to need",
+   "fr": "avoir besoin de"
+  },
+  {
+   "id": "en-a1-0226",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to know",
+   "fr": "savoir / connaître"
+  },
+  {
+   "id": "en-a1-0227",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to think",
+   "fr": "penser"
+  },
+  {
+   "id": "en-a1-0228",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to live",
+   "fr": "vivre / habiter"
+  },
+  {
+   "id": "en-a1-0229",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to walk",
+   "fr": "marcher"
+  },
+  {
+   "id": "en-a1-0230",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to run",
+   "fr": "courir"
+  },
+  {
+   "id": "en-a1-0231",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to sit",
+   "fr": "s'asseoir / être assis"
+  },
+  {
+   "id": "en-a1-0232",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to stand",
+   "fr": "être debout"
+  },
+  {
+   "id": "en-a1-0233",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to give",
+   "fr": "donner"
+  },
+  {
+   "id": "en-a1-0234",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to take",
+   "fr": "prendre"
+  },
+  {
+   "id": "en-a1-0235",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to make",
+   "fr": "faire / fabriquer"
+  },
+  {
+   "id": "en-a1-0236",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to cook",
+   "fr": "cuisiner"
+  },
+  {
+   "id": "en-a1-0237",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to wash",
+   "fr": "laver"
+  },
+  {
+   "id": "en-a1-0238",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to help",
+   "fr": "aider"
+  },
+  {
+   "id": "en-a1-0239",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to start",
+   "fr": "commencer"
+  },
+  {
+   "id": "en-a1-0240",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to finish",
+   "fr": "finir / terminer"
+  },
+  {
+   "id": "en-a1-0241",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to stop",
+   "fr": "arrêter"
+  },
+  {
+   "id": "en-a1-0242",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to wait",
+   "fr": "attendre"
+  },
+  {
+   "id": "en-a1-0243",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to learn",
+   "fr": "apprendre"
+  },
+  {
+   "id": "en-a1-0244",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to understand",
+   "fr": "comprendre"
+  },
+  {
+   "id": "en-a1-0245",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to ask",
+   "fr": "demander"
+  },
+  {
+   "id": "en-a1-0246",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to answer",
+   "fr": "répondre"
+  },
+  {
+   "id": "en-a1-0247",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to call",
+   "fr": "appeler"
+  },
+  {
+   "id": "en-a1-0248",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to find",
+   "fr": "trouver"
+  },
+  {
+   "id": "en-a1-0249",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to lose",
+   "fr": "perdre"
+  },
+  {
+   "id": "en-a1-0250",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to put",
+   "fr": "mettre"
+  },
+  {
+   "id": "en-a1-0251",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to sing",
+   "fr": "chanter"
+  },
+  {
+   "id": "en-a1-0252",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to dance",
+   "fr": "danser"
+  },
+  {
+   "id": "en-a1-0253",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to swim",
+   "fr": "nager"
+  },
+  {
+   "id": "en-a1-0254",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to drive",
+   "fr": "conduire"
+  },
+  {
+   "id": "en-a1-0255",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to travel",
+   "fr": "voyager"
+  },
+  {
+   "id": "en-a1-0256",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to visit",
+   "fr": "visiter / rendre visite"
+  },
+  {
+   "id": "en-a1-0257",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to stay",
+   "fr": "rester"
+  },
+  {
+   "id": "en-a1-0258",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to leave",
+   "fr": "partir / quitter"
+  },
+  {
+   "id": "en-a1-0259",
+   "niveau": "A1",
+   "theme": "Verbes courants",
+   "en": "to arrive",
+   "fr": "arriver"
+  },
+  {
+   "id": "en-a1-0260",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "big",
+   "fr": "grand / gros"
+  },
+  {
+   "id": "en-a1-0261",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "small",
+   "fr": "petit"
+  },
+  {
+   "id": "en-a1-0262",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "long",
+   "fr": "long"
+  },
+  {
+   "id": "en-a1-0263",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "short",
+   "fr": "court / petit"
+  },
+  {
+   "id": "en-a1-0264",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "new",
+   "fr": "nouveau / neuf"
+  },
+  {
+   "id": "en-a1-0265",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "old",
+   "fr": "vieux / ancien"
+  },
+  {
+   "id": "en-a1-0266",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "young",
+   "fr": "jeune"
+  },
+  {
+   "id": "en-a1-0267",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "good",
+   "fr": "bon"
+  },
+  {
+   "id": "en-a1-0268",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "bad",
+   "fr": "mauvais"
+  },
+  {
+   "id": "en-a1-0269",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "happy",
+   "fr": "heureux / content"
+  },
+  {
+   "id": "en-a1-0270",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "sad",
+   "fr": "triste"
+  },
+  {
+   "id": "en-a1-0271",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "easy",
+   "fr": "facile"
+  },
+  {
+   "id": "en-a1-0272",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "difficult",
+   "fr": "difficile"
+  },
+  {
+   "id": "en-a1-0273",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "beautiful",
+   "fr": "beau / belle"
+  },
+  {
+   "id": "en-a1-0274",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "nice",
+   "fr": "gentil / agréable"
+  },
+  {
+   "id": "en-a1-0275",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "fast",
+   "fr": "rapide"
+  },
+  {
+   "id": "en-a1-0276",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "slow",
+   "fr": "lent"
+  },
+  {
+   "id": "en-a1-0277",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "cheap",
+   "fr": "bon marché / pas cher"
+  },
+  {
+   "id": "en-a1-0278",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "expensive",
+   "fr": "cher"
+  },
+  {
+   "id": "en-a1-0279",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "clean",
+   "fr": "propre"
+  },
+  {
+   "id": "en-a1-0280",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "dirty",
+   "fr": "sale"
+  },
+  {
+   "id": "en-a1-0281",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "full",
+   "fr": "plein"
+  },
+  {
+   "id": "en-a1-0282",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "empty",
+   "fr": "vide"
+  },
+  {
+   "id": "en-a1-0283",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "open",
+   "fr": "ouvert"
+  },
+  {
+   "id": "en-a1-0284",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "closed",
+   "fr": "fermé"
+  },
+  {
+   "id": "en-a1-0285",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "wrong",
+   "fr": "faux / incorrect"
+  },
+  {
+   "id": "en-a1-0286",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "same",
+   "fr": "même / pareil"
+  },
+  {
+   "id": "en-a1-0287",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "different",
+   "fr": "différent"
+  },
+  {
+   "id": "en-a1-0288",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "important",
+   "fr": "important"
+  },
+  {
+   "id": "en-a1-0289",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "free",
+   "fr": "libre / gratuit"
+  },
+  {
+   "id": "en-a1-0290",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "busy",
+   "fr": "occupé"
+  },
+  {
+   "id": "en-a1-0291",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "ready",
+   "fr": "prêt"
+  },
+  {
+   "id": "en-a1-0292",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "early",
+   "fr": "tôt / en avance"
+  },
+  {
+   "id": "en-a1-0293",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "late",
+   "fr": "tard / en retard"
+  },
+  {
+   "id": "en-a1-0294",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "first",
+   "fr": "premier"
+  },
+  {
+   "id": "en-a1-0295",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "last",
+   "fr": "dernier"
+  },
+  {
+   "id": "en-a1-0296",
+   "niveau": "A1",
+   "theme": "Adjectifs courants",
+   "en": "next",
+   "fr": "prochain / suivant"
+  },
+  {
+   "id": "en-a1-0297",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "colour",
+   "fr": "couleur"
+  },
+  {
+   "id": "en-a1-0298",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "red",
+   "fr": "rouge"
+  },
+  {
+   "id": "en-a1-0299",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "blue",
+   "fr": "bleu"
+  },
+  {
+   "id": "en-a1-0300",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "green",
+   "fr": "vert"
+  },
+  {
+   "id": "en-a1-0301",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "yellow",
+   "fr": "jaune"
+  },
+  {
+   "id": "en-a1-0302",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "black",
+   "fr": "noir"
+  },
+  {
+   "id": "en-a1-0303",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "white",
+   "fr": "blanc"
+  },
+  {
+   "id": "en-a1-0304",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "grey",
+   "fr": "gris"
+  },
+  {
+   "id": "en-a1-0305",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "brown",
+   "fr": "marron"
+  },
+  {
+   "id": "en-a1-0306",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "pink",
+   "fr": "rose"
+  },
+  {
+   "id": "en-a1-0307",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "one",
+   "fr": "un"
+  },
+  {
+   "id": "en-a1-0308",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "two",
+   "fr": "deux"
+  },
+  {
+   "id": "en-a1-0309",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "three",
+   "fr": "trois"
+  },
+  {
+   "id": "en-a1-0310",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "four",
+   "fr": "quatre"
+  },
+  {
+   "id": "en-a1-0311",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "five",
+   "fr": "cinq"
+  },
+  {
+   "id": "en-a1-0312",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "six",
+   "fr": "six"
+  },
+  {
+   "id": "en-a1-0313",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "seven",
+   "fr": "sept"
+  },
+  {
+   "id": "en-a1-0314",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "eight",
+   "fr": "huit"
+  },
+  {
+   "id": "en-a1-0315",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "nine",
+   "fr": "neuf"
+  },
+  {
+   "id": "en-a1-0316",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "ten",
+   "fr": "dix"
+  },
+  {
+   "id": "en-a1-0317",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "twelve",
+   "fr": "douze"
+  },
+  {
+   "id": "en-a1-0318",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "twenty",
+   "fr": "vingt"
+  },
+  {
+   "id": "en-a1-0319",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "hundred",
+   "fr": "cent"
+  },
+  {
+   "id": "en-a1-0320",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "thousand",
+   "fr": "mille"
+  },
+  {
+   "id": "en-a1-0321",
+   "niveau": "A1",
+   "theme": "Couleurs et nombres",
+   "en": "half",
+   "fr": "moitié / demi"
+  },
+  {
+   "id": "en-a1-0322",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "book",
+   "fr": "livre"
+  },
+  {
+   "id": "en-a1-0323",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "pen",
+   "fr": "stylo"
+  },
+  {
+   "id": "en-a1-0324",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "pencil",
+   "fr": "crayon"
+  },
+  {
+   "id": "en-a1-0325",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "paper",
+   "fr": "papier"
+  },
+  {
+   "id": "en-a1-0326",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "page",
+   "fr": "page"
+  },
+  {
+   "id": "en-a1-0327",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "word",
+   "fr": "mot"
+  },
+  {
+   "id": "en-a1-0328",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "letter",
+   "fr": "lettre"
+  },
+  {
+   "id": "en-a1-0329",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "question",
+   "fr": "question"
+  },
+  {
+   "id": "en-a1-0330",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "answer",
+   "fr": "réponse"
+  },
+  {
+   "id": "en-a1-0331",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "lesson",
+   "fr": "leçon / cours"
+  },
+  {
+   "id": "en-a1-0332",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "class",
+   "fr": "classe / cours"
+  },
+  {
+   "id": "en-a1-0333",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "homework",
+   "fr": "devoirs"
+  },
+  {
+   "id": "en-a1-0334",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "exam",
+   "fr": "examen"
+  },
+  {
+   "id": "en-a1-0335",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "job",
+   "fr": "travail / emploi"
+  },
+  {
+   "id": "en-a1-0336",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "office",
+   "fr": "bureau"
+  },
+  {
+   "id": "en-a1-0337",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "money",
+   "fr": "argent"
+  },
+  {
+   "id": "en-a1-0338",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "phone",
+   "fr": "téléphone"
+  },
+  {
+   "id": "en-a1-0339",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "computer",
+   "fr": "ordinateur"
+  },
+  {
+   "id": "en-a1-0340",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "picture",
+   "fr": "image / photo"
+  },
+  {
+   "id": "en-a1-0341",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "music",
+   "fr": "musique"
+  },
+  {
+   "id": "en-a1-0342",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "film",
+   "fr": "film"
+  },
+  {
+   "id": "en-a1-0343",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "game",
+   "fr": "jeu"
+  },
+  {
+   "id": "en-a1-0344",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "email",
+   "fr": "e-mail / courriel"
+  },
+  {
+   "id": "en-a1-0345",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "box",
+   "fr": "boîte"
+  },
+  {
+   "id": "en-a1-0346",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "bottle",
+   "fr": "bouteille"
+  },
+  {
+   "id": "en-a1-0347",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "cup",
+   "fr": "tasse"
+  },
+  {
+   "id": "en-a1-0348",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "glass",
+   "fr": "verre"
+  },
+  {
+   "id": "en-a1-0349",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "plate",
+   "fr": "assiette"
+  },
+  {
+   "id": "en-a1-0350",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "knife",
+   "fr": "couteau"
+  },
+  {
+   "id": "en-a1-0351",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "fork",
+   "fr": "fourchette"
+  },
+  {
+   "id": "en-a1-0352",
+   "niveau": "A1",
+   "theme": "École, travail et objets",
+   "en": "spoon",
+   "fr": "cuillère"
+  },
+  {
+   "id": "en-a1-0353",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "yes",
+   "fr": "oui"
+  },
+  {
+   "id": "en-a1-0354",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "no",
+   "fr": "non"
+  },
+  {
+   "id": "en-a1-0355",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "please",
+   "fr": "s'il te plaît / s'il vous plaît"
+  },
+  {
+   "id": "en-a1-0356",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "thank you",
+   "fr": "merci"
+  },
+  {
+   "id": "en-a1-0357",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "sorry",
+   "fr": "désolé / pardon"
+  },
+  {
+   "id": "en-a1-0358",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "hello",
+   "fr": "bonjour / salut"
+  },
+  {
+   "id": "en-a1-0359",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "goodbye",
+   "fr": "au revoir"
+  },
+  {
+   "id": "en-a1-0360",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "and",
+   "fr": "et"
+  },
+  {
+   "id": "en-a1-0361",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "or",
+   "fr": "ou"
+  },
+  {
+   "id": "en-a1-0362",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "but",
+   "fr": "mais"
+  },
+  {
+   "id": "en-a1-0363",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "because",
+   "fr": "parce que"
+  },
+  {
+   "id": "en-a1-0364",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "with",
+   "fr": "avec"
+  },
+  {
+   "id": "en-a1-0365",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "without",
+   "fr": "sans"
+  },
+  {
+   "id": "en-a1-0366",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "for",
+   "fr": "pour"
+  },
+  {
+   "id": "en-a1-0367",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "before",
+   "fr": "avant"
+  },
+  {
+   "id": "en-a1-0368",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "after",
+   "fr": "après"
+  },
+  {
+   "id": "en-a1-0369",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "here",
+   "fr": "ici"
+  },
+  {
+   "id": "en-a1-0370",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "there",
+   "fr": "là / là-bas"
+  },
+  {
+   "id": "en-a1-0371",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "always",
+   "fr": "toujours"
+  },
+  {
+   "id": "en-a1-0372",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "never",
+   "fr": "jamais"
+  },
+  {
+   "id": "en-a1-0373",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "often",
+   "fr": "souvent"
+  },
+  {
+   "id": "en-a1-0374",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "sometimes",
+   "fr": "parfois"
+  },
+  {
+   "id": "en-a1-0375",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "very",
+   "fr": "très"
+  },
+  {
+   "id": "en-a1-0376",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "too",
+   "fr": "trop / aussi"
+  },
+  {
+   "id": "en-a1-0377",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "again",
+   "fr": "encore / de nouveau"
+  },
+  {
+   "id": "en-a1-0378",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "also",
+   "fr": "aussi"
+  },
+  {
+   "id": "en-a1-0379",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "only",
+   "fr": "seulement"
+  },
+  {
+   "id": "en-a1-0380",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "all",
+   "fr": "tout / tous"
+  },
+  {
+   "id": "en-a1-0381",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "some",
+   "fr": "quelques / du"
+  },
+  {
+   "id": "en-a1-0382",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "many",
+   "fr": "beaucoup de"
+  },
+  {
+   "id": "en-a1-0383",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "every",
+   "fr": "chaque"
+  },
+  {
+   "id": "en-a1-0384",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "who",
+   "fr": "qui"
+  },
+  {
+   "id": "en-a1-0385",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "what",
+   "fr": "quoi / que"
+  },
+  {
+   "id": "en-a1-0386",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "where",
+   "fr": "où"
+  },
+  {
+   "id": "en-a1-0387",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "when",
+   "fr": "quand"
+  },
+  {
+   "id": "en-a1-0388",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "why",
+   "fr": "pourquoi"
+  },
+  {
+   "id": "en-a1-0389",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "how",
+   "fr": "comment"
+  },
+  {
+   "id": "en-a1-0390",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "how much",
+   "fr": "combien"
+  },
+  {
+   "id": "en-a1-0391",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "something",
+   "fr": "quelque chose"
+  },
+  {
+   "id": "en-a1-0392",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "nothing",
+   "fr": "rien"
+  },
+  {
+   "id": "en-a1-0393",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "everyone",
+   "fr": "tout le monde"
+  },
+  {
+   "id": "en-a1-0394",
+   "niveau": "A1",
+   "theme": "Mots utiles",
+   "en": "together",
+   "fr": "ensemble"
+  }
+ ]
+}

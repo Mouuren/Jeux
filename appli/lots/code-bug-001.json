@@ -1,0 +1,552 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "code-bug",
+ "id": "code-bug-001",
+ "titre": "Trouve le bug, lot 1",
+ "elements": [
+  {
+   "id": "bu-0001",
+   "difficulte": 1,
+   "langage": "js",
+   "question": "La fonction doit renvoyer la moyenne des notes.",
+   "code": "function moyenne(notes) {\n  let total = 0;\n  for (let i = 0; i <= notes.length; i++) {\n    total += notes[i];\n  }\n  return total / notes.length;\n}",
+   "ligne": 3,
+   "correction": "for (let i = 0; i < notes.length; i++) {",
+   "explication": "Avec <=, la boucle lit notes[notes.length], qui vaut undefined : le total devient NaN."
+  },
+  {
+   "id": "bu-0002",
+   "difficulte": 1,
+   "langage": "js",
+   "question": "Le code doit afficher « majeur » à partir de 18 ans.",
+   "code": "const age = 18;\nif (age > 18) {\n  console.log(\"majeur\");\n} else {\n  console.log(\"mineur\");\n}",
+   "ligne": 2,
+   "correction": "if (age >= 18) {",
+   "explication": "À 18 ans pile, > 18 est faux : il faut >=."
+  },
+  {
+   "id": "bu-0003",
+   "difficulte": 1,
+   "langage": "js",
+   "question": "La fonction doit renvoyer le double du nombre.",
+   "code": "function double(n) {\n  const r = n * 2;\n}\nconsole.log(double(4));",
+   "ligne": 2,
+   "correction": "  return n * 2;",
+   "explication": "Sans return, la fonction renvoie undefined."
+  },
+  {
+   "id": "bu-0004",
+   "difficulte": 2,
+   "langage": "js",
+   "question": "Le compteur doit passer à 1.",
+   "code": "const compteur = 0;\nfunction ajouter() {\n  compteur++;\n}\najouter();",
+   "ligne": 1,
+   "correction": "let compteur = 0;",
+   "explication": "Une variable const ne peut pas être réaffectée : compteur++ lève une erreur."
+  },
+  {
+   "id": "bu-0005",
+   "difficulte": 2,
+   "langage": "js",
+   "question": "Le code doit afficher « égal » quand x vaut 10.",
+   "code": "let x = 3;\nif (x = 10) {\n  console.log(\"égal\");\n}",
+   "ligne": 2,
+   "correction": "if (x === 10) {",
+   "explication": "x = 10 est une affectation : la condition est toujours vraie et x est modifié."
+  },
+  {
+   "id": "bu-0006",
+   "difficulte": 2,
+   "langage": "js",
+   "question": "La fonction doit trier des nombres dans l'ordre croissant.",
+   "code": "function trier(t) {\n  return t.sort();\n}\nconsole.log(trier([10, 2, 33]));",
+   "ligne": 2,
+   "correction": "  return t.sort((a, b) => a - b);",
+   "explication": "Sans comparateur, sort trie comme du texte : [10, 2, 33] devient [10, 2, 33]."
+  },
+  {
+   "id": "bu-0007",
+   "difficulte": 2,
+   "langage": "js",
+   "question": "Le code doit afficher les données après les avoir reçues.",
+   "code": "async function charger() {\n  const rep = fetch(\"/api/notes\");\n  const data = await rep.json();\n  console.log(data);\n}",
+   "ligne": 2,
+   "correction": "  const rep = await fetch(\"/api/notes\");",
+   "explication": "fetch renvoie une promesse : sans await, rep n'a pas de méthode json()."
+  },
+  {
+   "id": "bu-0008",
+   "difficulte": 2,
+   "langage": "js",
+   "question": "La fonction doit renvoyer true si le mot est vide.",
+   "code": "function estVide(mot) {\n  return mot.length = 0;\n}",
+   "ligne": 2,
+   "correction": "  return mot.length === 0;",
+   "explication": "Un seul = est une affectation, pas une comparaison."
+  },
+  {
+   "id": "bu-0009",
+   "difficulte": 3,
+   "langage": "js",
+   "question": "Chaque bouton doit afficher son propre numéro (0, 1, 2).",
+   "code": "const boutons = document.querySelectorAll(\"button\");\nfor (var i = 0; i < boutons.length; i++) {\n  boutons[i].onclick = () => alert(i);\n}",
+   "ligne": 2,
+   "correction": "for (let i = 0; i < boutons.length; i++) {",
+   "explication": "Avec var, i est partagé : tous les boutons affichent la valeur finale. let crée un i par tour."
+  },
+  {
+   "id": "bu-0010",
+   "difficulte": 2,
+   "langage": "js",
+   "question": "Le code doit afficher le prénom de l'utilisateur.",
+   "code": "const user = { prenom: \"Léa\", age: 20 };\nconsole.log(user.Prenom);",
+   "ligne": 2,
+   "correction": "console.log(user.prenom);",
+   "explication": "Les noms de propriétés sont sensibles à la casse : Prenom ≠ prenom."
+  },
+  {
+   "id": "bu-0011",
+   "difficulte": 3,
+   "langage": "js",
+   "question": "La fonction doit copier le tableau sans modifier l'original.",
+   "code": "function ajouterZero(t) {\n  const copie = t;\n  copie.push(0);\n  return copie;\n}",
+   "ligne": 2,
+   "correction": "  const copie = [...t];",
+   "explication": "copie = t ne copie pas : les deux variables pointent sur le même tableau."
+  },
+  {
+   "id": "bu-0012",
+   "difficulte": 1,
+   "langage": "js",
+   "question": "Le code doit afficher les nombres de 1 à 5.",
+   "code": "for (let i = 1; i < 5; i++) {\n  console.log(i);\n}",
+   "ligne": 1,
+   "correction": "for (let i = 1; i <= 5; i++) {",
+   "explication": "Avec < 5, la boucle s'arrête à 4."
+  },
+  {
+   "id": "bu-0013",
+   "difficulte": 2,
+   "langage": "js",
+   "question": "La fonction doit renvoyer le plus grand nombre du tableau.",
+   "code": "function max(t) {\n  let m = 0;\n  for (const n of t) if (n > m) m = n;\n  return m;\n}",
+   "ligne": 2,
+   "correction": "  let m = t[0];",
+   "explication": "Si tous les nombres sont négatifs, m reste à 0 : il faut partir du premier élément (ou de -Infinity)."
+  },
+  {
+   "id": "bu-0014",
+   "difficulte": 1,
+   "langage": "python",
+   "question": "Le code doit afficher les nombres de 1 à 10.",
+   "code": "for i in range(1, 10):\n    print(i)",
+   "ligne": 1,
+   "correction": "for i in range(1, 11):",
+   "explication": "La borne de fin de range est exclue."
+  },
+  {
+   "id": "bu-0015",
+   "difficulte": 1,
+   "langage": "python",
+   "question": "La fonction doit renvoyer la somme de la liste.",
+   "code": "def somme(liste):\n    total = 0\n    for x in liste:\n        total += x\n        return total",
+   "ligne": 5,
+   "correction": "    return total",
+   "explication": "Le return est dans la boucle : la fonction s'arrête au premier élément."
+  },
+  {
+   "id": "bu-0016",
+   "difficulte": 1,
+   "langage": "python",
+   "question": "Le code doit afficher « pair » pour les nombres pairs.",
+   "code": "n = 4\nif n % 2 = 0:\n    print(\"pair\")",
+   "ligne": 2,
+   "correction": "if n % 2 == 0:",
+   "explication": "En Python, la comparaison s'écrit ==."
+  },
+  {
+   "id": "bu-0017",
+   "difficulte": 2,
+   "langage": "python",
+   "question": "Le code doit afficher l'âge dans une phrase.",
+   "code": "age = 20\nprint(\"Tu as \" + age + \" ans\")",
+   "ligne": 2,
+   "correction": "print(\"Tu as \" + str(age) + \" ans\")",
+   "explication": "On ne peut pas additionner une chaîne et un entier : il faut str() ou une f-string."
+  },
+  {
+   "id": "bu-0018",
+   "difficulte": 2,
+   "langage": "python",
+   "question": "Le code doit demander un nombre et afficher son double.",
+   "code": "n = input(\"Nombre ? \")\nprint(n * 2)",
+   "ligne": 1,
+   "correction": "n = int(input(\"Nombre ? \"))",
+   "explication": "input renvoie une chaîne : \"4\" * 2 donne \"44\"."
+  },
+  {
+   "id": "bu-0019",
+   "difficulte": 2,
+   "langage": "python",
+   "question": "La fonction doit ajouter un élément à une nouvelle liste à chaque appel.",
+   "code": "def ajouter(x, liste=[]):\n    liste.append(x)\n    return liste",
+   "ligne": 1,
+   "correction": "def ajouter(x, liste=None):",
+   "explication": "La valeur par défaut [] est créée une seule fois et partagée entre les appels. On utilise None puis on crée la liste dans la fonction."
+  },
+  {
+   "id": "bu-0020",
+   "difficulte": 2,
+   "langage": "python",
+   "question": "Le code doit afficher le dernier élément.",
+   "code": "notes = [12, 15, 9]\nprint(notes[len(notes)])",
+   "ligne": 2,
+   "correction": "print(notes[-1])",
+   "explication": "Les indices vont de 0 à len − 1 : notes[3] lève IndexError."
+  },
+  {
+   "id": "bu-0021",
+   "difficulte": 2,
+   "langage": "python",
+   "question": "Le code doit retirer les nombres négatifs de la liste.",
+   "code": "nombres = [3, -1, -2, 5]\nfor n in nombres:\n    if n < 0:\n        nombres.remove(n)\nprint(nombres)",
+   "ligne": 2,
+   "correction": "nombres = [n for n in nombres if n >= 0]",
+   "explication": "Modifier une liste pendant qu'on la parcourt saute des éléments : ici -2 reste."
+  },
+  {
+   "id": "bu-0022",
+   "difficulte": 1,
+   "langage": "python",
+   "question": "La fonction doit dire bonjour.",
+   "code": "def bonjour(nom)\n    print(\"Bonjour\", nom)",
+   "ligne": 1,
+   "correction": "def bonjour(nom):",
+   "explication": "Il manque les deux-points à la fin de la ligne def."
+  },
+  {
+   "id": "bu-0023",
+   "difficulte": 2,
+   "langage": "python",
+   "question": "Le code doit compter les voyelles du mot.",
+   "code": "mot = \"banane\"\nnb = 0\nfor lettre in mot:\n    if lettre in \"aeiouy\":\n    nb += 1\nprint(nb)",
+   "ligne": 5,
+   "correction": "        nb += 1",
+   "explication": "L'indentation définit les blocs : nb += 1 doit être sous le if."
+  },
+  {
+   "id": "bu-0024",
+   "difficulte": 3,
+   "langage": "python",
+   "question": "Le code doit modifier le compteur global.",
+   "code": "compteur = 0\ndef incrementer():\n    compteur += 1\nincrementer()",
+   "ligne": 3,
+   "correction": "    global compteur\n    compteur += 1",
+   "explication": "Sans global, compteur est vue comme une variable locale non définie : UnboundLocalError."
+  },
+  {
+   "id": "bu-0025",
+   "difficulte": 2,
+   "langage": "python",
+   "question": "Le code doit afficher la moyenne avec des décimales.",
+   "code": "notes = [12, 15, 14]\nmoyenne = sum(notes) // len(notes)\nprint(moyenne)",
+   "ligne": 2,
+   "correction": "moyenne = sum(notes) / len(notes)",
+   "explication": "// est la division entière : on perd les décimales."
+  },
+  {
+   "id": "bu-0026",
+   "difficulte": 3,
+   "langage": "python",
+   "question": "Le code doit lire la valeur de la clé « ville ».",
+   "code": "profil = {\"nom\": \"Léa\", \"age\": 20}\nprint(profil[\"ville\"])",
+   "ligne": 2,
+   "correction": "print(profil.get(\"ville\", \"inconnue\"))",
+   "explication": "La clé n'existe pas : profil[\"ville\"] lève KeyError. get permet une valeur par défaut."
+  },
+  {
+   "id": "bu-0027",
+   "difficulte": 2,
+   "langage": "python",
+   "question": "Le code doit vérifier que le mot de passe fait au moins 8 caractères.",
+   "code": "mdp = \"secret12\"\nif len(mdp) > 8:\n    print(\"ok\")",
+   "ligne": 2,
+   "correction": "if len(mdp) >= 8:",
+   "explication": "Un mot de passe de 8 caractères pile doit passer."
+  },
+  {
+   "id": "bu-0028",
+   "difficulte": 1,
+   "langage": "java",
+   "question": "Le programme doit afficher la somme de 1 à 10.",
+   "code": "int somme = 0;\nfor (int i = 1; i <= 10; i++) {\n  somme += i\n}\nSystem.out.println(somme);",
+   "ligne": 3,
+   "correction": "  somme += i;",
+   "explication": "En Java, chaque instruction se termine par un point-virgule."
+  },
+  {
+   "id": "bu-0029",
+   "difficulte": 2,
+   "langage": "java",
+   "question": "Le code doit comparer deux chaînes saisies.",
+   "code": "String a = scanner.nextLine();\nString b = scanner.nextLine();\nif (a == b) {\n  System.out.println(\"identiques\");\n}",
+   "ligne": 3,
+   "correction": "if (a.equals(b)) {",
+   "explication": "== compare les références des objets ; equals compare le contenu."
+  },
+  {
+   "id": "bu-0030",
+   "difficulte": 1,
+   "langage": "java",
+   "question": "Le code doit afficher chaque élément du tableau.",
+   "code": "int[] t = {1, 2, 3};\nfor (int i = 0; i <= t.length; i++) {\n  System.out.println(t[i]);\n}",
+   "ligne": 2,
+   "correction": "for (int i = 0; i < t.length; i++) {",
+   "explication": "t[3] n'existe pas : ArrayIndexOutOfBoundsException."
+  },
+  {
+   "id": "bu-0031",
+   "difficulte": 2,
+   "langage": "java",
+   "question": "La moyenne doit garder ses décimales.",
+   "code": "int total = 31;\nint nb = 2;\ndouble moyenne = total / nb;\nSystem.out.println(moyenne);",
+   "ligne": 3,
+   "correction": "double moyenne = (double) total / nb;",
+   "explication": "Deux int donnent une division entière (15), convertie ensuite en 15.0."
+  },
+  {
+   "id": "bu-0032",
+   "difficulte": 2,
+   "langage": "java",
+   "question": "Le constructeur doit enregistrer le nom.",
+   "code": "class Personne {\n  String nom;\n  Personne(String nom) {\n    nom = nom;\n  }\n}",
+   "ligne": 4,
+   "correction": "    this.nom = nom;",
+   "explication": "Sans this, on réaffecte le paramètre à lui-même : l'attribut reste null."
+  },
+  {
+   "id": "bu-0033",
+   "difficulte": 2,
+   "langage": "java",
+   "question": "Le code doit afficher la longueur du nom.",
+   "code": "String nom = null;\nif (nom.length() > 0 && nom != null) {\n  System.out.println(nom.length());\n}",
+   "ligne": 2,
+   "correction": "if (nom != null && nom.length() > 0) {",
+   "explication": "Il faut tester null en premier : && s'arrête dès que la première condition est fausse."
+  },
+  {
+   "id": "bu-0034",
+   "difficulte": 3,
+   "langage": "java",
+   "question": "Le code doit afficher « un » pour 1 et « deux » pour 2.",
+   "code": "switch (n) {\n  case 1:\n    System.out.println(\"un\");\n  case 2:\n    System.out.println(\"deux\");\n    break;\n}",
+   "ligne": 3,
+   "correction": "    System.out.println(\"un\");\n    break;",
+   "explication": "Sans break, le case 1 continue dans le case 2 et affiche les deux."
+  },
+  {
+   "id": "bu-0035",
+   "difficulte": 2,
+   "langage": "java",
+   "question": "La méthode doit renvoyer vrai si n est pair.",
+   "code": "static boolean estPair(int n) {\n  if (n % 2 == 0) {\n    return true;\n  }\n}",
+   "ligne": [
+    4,
+    5
+   ],
+   "correction": "  }\n  return false;",
+   "explication": "Il manque un return quand n est impair : le code ne compile pas."
+  },
+  {
+   "id": "bu-0036",
+   "difficulte": 3,
+   "langage": "java",
+   "question": "La liste doit perdre les éléments vides.",
+   "code": "List<String> mots = new ArrayList<>(List.of(\"a\", \"\", \"b\"));\nfor (String m : mots) {\n  if (m.isEmpty()) mots.remove(m);\n}",
+   "ligne": 2,
+   "correction": "mots.removeIf(String::isEmpty);",
+   "explication": "Supprimer dans une boucle for-each lève ConcurrentModificationException."
+  },
+  {
+   "id": "bu-0037",
+   "difficulte": 1,
+   "langage": "java",
+   "question": "La variable doit contenir un texte.",
+   "code": "String message = 'Bonjour';\nSystem.out.println(message);",
+   "ligne": 1,
+   "correction": "String message = \"Bonjour\";",
+   "explication": "En Java, les apostrophes sont pour un seul caractère (char) ; les chaînes vont entre guillemets."
+  },
+  {
+   "id": "bu-0038",
+   "difficulte": 2,
+   "langage": "java",
+   "question": "Le compteur doit être partagé par tous les objets.",
+   "code": "class Visiteur {\n  int nbVisiteurs = 0;\n  Visiteur() {\n    nbVisiteurs++;\n  }\n}",
+   "ligne": 2,
+   "correction": "  static int nbVisiteurs = 0;",
+   "explication": "Sans static, chaque objet a son propre compteur, qui vaut toujours 1."
+  },
+  {
+   "id": "bu-0039",
+   "difficulte": 1,
+   "langage": "c",
+   "question": "Le programme doit lire un entier.",
+   "code": "int n;\nscanf(\"%d\", n);\nprintf(\"%d\\n\", n);",
+   "ligne": 2,
+   "correction": "scanf(\"%d\", &n);",
+   "explication": "scanf a besoin de l'adresse de la variable : &n."
+  },
+  {
+   "id": "bu-0040",
+   "difficulte": 2,
+   "langage": "c",
+   "question": "La chaîne doit pouvoir contenir « bonjour ».",
+   "code": "char mot[7];\nstrcpy(mot, \"bonjour\");\nprintf(\"%s\\n\", mot);",
+   "ligne": 1,
+   "correction": "char mot[8];",
+   "explication": "« bonjour » fait 7 lettres plus le \\0 final : il faut 8 cases."
+  },
+  {
+   "id": "bu-0041",
+   "difficulte": 2,
+   "langage": "c",
+   "question": "Le code doit afficher « zéro » quand x vaut 0.",
+   "code": "int x = 5;\nif (x = 0) {\n  printf(\"zéro\\n\");\n}",
+   "ligne": 2,
+   "correction": "if (x == 0) {",
+   "explication": "x = 0 affecte 0 à x et vaut faux : le test ne marche jamais."
+  },
+  {
+   "id": "bu-0042",
+   "difficulte": 2,
+   "langage": "c",
+   "question": "Le tableau alloué doit être libéré.",
+   "code": "int *t = malloc(10 * sizeof(int));\nfor (int i = 0; i < 10; i++) t[i] = i;\nprintf(\"%d\\n\", t[9]);\nreturn 0;",
+   "ligne": 4,
+   "correction": "free(t);\nreturn 0;",
+   "explication": "Tout malloc doit avoir son free, sinon c'est une fuite de mémoire."
+  },
+  {
+   "id": "bu-0043",
+   "difficulte": 2,
+   "langage": "c",
+   "question": "Le code doit afficher une moyenne décimale.",
+   "code": "int a = 7, b = 2;\nfloat m = a / b;\nprintf(\"%.1f\\n\", m);",
+   "ligne": 2,
+   "correction": "float m = (float) a / b;",
+   "explication": "La division se fait en entiers (3) avant la conversion en float."
+  },
+  {
+   "id": "bu-0044",
+   "difficulte": 3,
+   "langage": "c",
+   "question": "La fonction doit échanger les deux valeurs.",
+   "code": "void echanger(int a, int b) {\n  int tmp = a;\n  a = b;\n  b = tmp;\n}",
+   "ligne": 1,
+   "correction": "void echanger(int *a, int *b) {",
+   "explication": "Les paramètres sont des copies : il faut passer des pointeurs (et écrire *a, *b dans la fonction)."
+  },
+  {
+   "id": "bu-0045",
+   "difficulte": 2,
+   "langage": "c",
+   "question": "Le code doit afficher les cases 0 à 4.",
+   "code": "int t[5] = {1, 2, 3, 4, 5};\nfor (int i = 0; i <= 5; i++) {\n  printf(\"%d \", t[i]);\n}",
+   "ligne": 2,
+   "correction": "for (int i = 0; i < 5; i++) {",
+   "explication": "t[5] est hors du tableau : comportement indéfini."
+  },
+  {
+   "id": "bu-0046",
+   "difficulte": 3,
+   "langage": "c",
+   "question": "La fonction doit renvoyer une chaîne utilisable par l'appelant.",
+   "code": "char *salut(void) {\n  char s[] = \"salut\";\n  return s;\n}",
+   "ligne": 2,
+   "correction": "  static char s[] = \"salut\";",
+   "explication": "s est une variable locale détruite à la fin de la fonction : le pointeur renvoyé est invalide."
+  },
+  {
+   "id": "bu-0047",
+   "difficulte": 1,
+   "langage": "c",
+   "question": "Le programme doit afficher un entier.",
+   "code": "int age = 20;\nprintf(\"%s\\n\", age);",
+   "ligne": 2,
+   "correction": "printf(\"%d\\n\", age);",
+   "explication": "%s attend une chaîne ; pour un int, c'est %d."
+  },
+  {
+   "id": "bu-0048",
+   "difficulte": 3,
+   "langage": "c",
+   "question": "La boucle doit s'arrêter après 10 tours.",
+   "code": "int i = 0;\nwhile (i < 10);\n{\n  i++;\n}",
+   "ligne": 2,
+   "correction": "while (i < 10)",
+   "explication": "Le point-virgule après le while crée une boucle vide infinie."
+  },
+  {
+   "id": "bu-0049",
+   "difficulte": 1,
+   "langage": "sql",
+   "question": "La requête doit lister les clients de Bordeaux.",
+   "code": "SELECT nom\nFROM clients\nWHERE ville = Bordeaux;",
+   "ligne": 3,
+   "correction": "WHERE ville = 'Bordeaux';",
+   "explication": "Les textes s'écrivent entre apostrophes, sinon SQL cherche une colonne Bordeaux."
+  },
+  {
+   "id": "bu-0050",
+   "difficulte": 2,
+   "langage": "sql",
+   "question": "La requête doit trouver les salariés sans chef.",
+   "code": "SELECT nom\nFROM salaries\nWHERE chef_id = NULL;",
+   "ligne": 3,
+   "correction": "WHERE chef_id IS NULL;",
+   "explication": "= NULL n'est jamais vrai : on teste avec IS NULL."
+  },
+  {
+   "id": "bu-0051",
+   "difficulte": 2,
+   "langage": "sql",
+   "question": "La requête doit compter les films par genre.",
+   "code": "SELECT genre, titre, COUNT(*)\nFROM films\nGROUP BY genre;",
+   "ligne": 1,
+   "correction": "SELECT genre, COUNT(*)",
+   "explication": "titre n'est ni regroupé ni agrégé : la plupart des bases refusent la requête."
+  },
+  {
+   "id": "bu-0052",
+   "difficulte": 3,
+   "langage": "sql",
+   "question": "La requête doit garder les genres de plus de 2 films.",
+   "code": "SELECT genre, COUNT(*)\nFROM films\nWHERE COUNT(*) > 2\nGROUP BY genre;",
+   "ligne": 3,
+   "correction": "GROUP BY genre\nHAVING COUNT(*) > 2;",
+   "explication": "On ne peut pas filtrer un agrégat avec WHERE : c'est HAVING, après GROUP BY."
+  },
+  {
+   "id": "bu-0053",
+   "difficulte": 2,
+   "langage": "sql",
+   "question": "La requête doit mettre à jour le prix du produit 3 uniquement.",
+   "code": "UPDATE produits\nSET prix = 19.9;",
+   "ligne": 2,
+   "correction": "SET prix = 19.9\nWHERE id = 3;",
+   "explication": "Sans WHERE, la mise à jour touche toutes les lignes."
+  },
+  {
+   "id": "bu-0054",
+   "difficulte": 3,
+   "langage": "sql",
+   "question": "La requête doit afficher chaque commande avec le nom du client.",
+   "code": "SELECT co.id, cl.nom\nFROM commandes co\nJOIN clients cl ON cl.id = co.id;",
+   "ligne": 3,
+   "correction": "JOIN clients cl ON cl.id = co.client_id;",
+   "explication": "La jointure doit relier la clé étrangère client_id, pas l'id de la commande."
+  }
+ ]
+}

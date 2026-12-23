@@ -1,0 +1,919 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "code-sortie",
+ "id": "code-sortie-001",
+ "titre": "Sortie du programme, lot 1",
+ "elements": [
+  {
+   "id": "so-0001",
+   "difficulte": 1,
+   "langage": "js",
+   "code": "let x = 5;\nx += 3;\nconsole.log(x);",
+   "choix": [
+    "53",
+    "3",
+    "8",
+    "5"
+   ],
+   "explication": "x += 3 ajoute 3 à x.",
+   "reponse": 2
+  },
+  {
+   "id": "so-0002",
+   "difficulte": 1,
+   "langage": "js",
+   "code": "console.log(\"2\" + 3);",
+   "choix": [
+    "23",
+    "5",
+    "NaN",
+    "Erreur"
+   ],
+   "explication": "Avec une chaîne, + concatène : \"2\" + 3 donne \"23\".",
+   "reponse": 0
+  },
+  {
+   "id": "so-0003",
+   "difficulte": 1,
+   "langage": "js",
+   "code": "console.log(\"6\" - 2);",
+   "choix": [
+    "4",
+    "62",
+    "NaN",
+    "\"4\""
+   ],
+   "explication": "Le - convertit la chaîne en nombre : 6 − 2 = 4.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0004",
+   "difficulte": 2,
+   "langage": "js",
+   "code": "console.log(0.1 + 0.2 === 0.3);",
+   "choix": [
+    "undefined",
+    "0.3",
+    "false",
+    "true"
+   ],
+   "explication": "En virgule flottante, 0.1 + 0.2 vaut 0.30000000000000004.",
+   "reponse": 2
+  },
+  {
+   "id": "so-0005",
+   "difficulte": 1,
+   "langage": "js",
+   "code": "const t = [3, 1, 2];\nconsole.log(t.length);",
+   "choix": [
+    "undefined",
+    "6",
+    "2",
+    "3"
+   ],
+   "explication": "length donne le nombre d'éléments.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0006",
+   "difficulte": 2,
+   "langage": "js",
+   "code": "const t = [1, 2, 3].map(n => n * 2);\nconsole.log(t.join(\"-\"));",
+   "choix": [
+    "2,4,6",
+    "2-4-6",
+    "1-2-3",
+    "6"
+   ],
+   "explication": "map applique la fonction à chaque élément, join colle avec \"-\".",
+   "reponse": 1
+  },
+  {
+   "id": "so-0007",
+   "difficulte": 2,
+   "langage": "js",
+   "code": "const t = [5, 8, 12, 3].filter(n => n > 4);\nconsole.log(t.length);",
+   "choix": [
+    "1",
+    "4",
+    "3",
+    "2"
+   ],
+   "explication": "filter garde 5, 8 et 12.",
+   "reponse": 2
+  },
+  {
+   "id": "so-0008",
+   "difficulte": 2,
+   "langage": "js",
+   "code": "const total = [1, 2, 3, 4].reduce((a, b) => a + b, 0);\nconsole.log(total);",
+   "choix": [
+    "24",
+    "0",
+    "1234",
+    "10"
+   ],
+   "explication": "reduce additionne les éléments en partant de 0.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0009",
+   "difficulte": 2,
+   "langage": "js",
+   "code": "console.log(typeof null);",
+   "choix": [
+    "number",
+    "undefined",
+    "null",
+    "object"
+   ],
+   "explication": "Un héritage historique de JavaScript : typeof null vaut \"object\".",
+   "reponse": 3
+  },
+  {
+   "id": "so-0010",
+   "difficulte": 2,
+   "langage": "js",
+   "code": "console.log([10, 9, 1].sort().join(\",\"));",
+   "choix": [
+    "10,9,1",
+    "1,10,9",
+    "9,10,1",
+    "1,9,10"
+   ],
+   "explication": "Sans fonction de comparaison, sort trie comme du texte : \"1\" < \"10\" < \"9\".",
+   "reponse": 1
+  },
+  {
+   "id": "so-0011",
+   "difficulte": 1,
+   "langage": "js",
+   "code": "let s = \"\";\nfor (let i = 0; i < 3; i++) s += i;\nconsole.log(s);",
+   "choix": [
+    "0123",
+    "123",
+    "3",
+    "012"
+   ],
+   "explication": "La boucle ajoute 0, 1 puis 2 à la chaîne.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0012",
+   "difficulte": 2,
+   "langage": "js",
+   "code": "console.log(1 == \"1\", 1 === \"1\");",
+   "choix": [
+    "false false",
+    "true true",
+    "false true",
+    "true false"
+   ],
+   "explication": "== convertit les types, === les compare aussi.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0013",
+   "difficulte": 2,
+   "langage": "js",
+   "code": "const o = { a: 1 };\nconst p = o;\np.a = 2;\nconsole.log(o.a);",
+   "choix": [
+    "1",
+    "Erreur",
+    "2",
+    "undefined"
+   ],
+   "explication": "o et p désignent le même objet : modifier p modifie o.",
+   "reponse": 2
+  },
+  {
+   "id": "so-0014",
+   "difficulte": 3,
+   "langage": "js",
+   "code": "const [a, ...reste] = [1, 2, 3];\nconsole.log(reste.length);",
+   "choix": [
+    "0",
+    "1",
+    "3",
+    "2"
+   ],
+   "explication": "a prend 1, reste prend [2, 3].",
+   "reponse": 3
+  },
+  {
+   "id": "so-0015",
+   "difficulte": 2,
+   "langage": "js",
+   "code": "console.log(\"Bonjour\".slice(0, 3));",
+   "choix": [
+    "Bon",
+    "Bonj",
+    "onj",
+    "jour"
+   ],
+   "explication": "slice(0, 3) prend les indices 0, 1 et 2.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0016",
+   "difficulte": 3,
+   "langage": "js",
+   "code": "console.log([...\"aab\"].length, new Set(\"aab\").size);",
+   "choix": [
+    "1 2",
+    "2 2",
+    "3 3",
+    "3 2"
+   ],
+   "explication": "Le Set ne garde que les valeurs uniques : a et b.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0017",
+   "difficulte": 1,
+   "langage": "python",
+   "code": "x = 7\ny = 2\nprint(x // y)",
+   "choix": [
+    "1",
+    "3.5",
+    "3",
+    "4"
+   ],
+   "explication": "// est la division entière.",
+   "reponse": 2
+  },
+  {
+   "id": "so-0018",
+   "difficulte": 1,
+   "langage": "python",
+   "code": "print(7 % 3)",
+   "choix": [
+    "2",
+    "3",
+    "1",
+    "0"
+   ],
+   "explication": "% donne le reste : 7 = 2 × 3 + 1.",
+   "reponse": 2
+  },
+  {
+   "id": "so-0019",
+   "difficulte": 1,
+   "langage": "python",
+   "code": "print(2 ** 3)",
+   "choix": [
+    "5",
+    "9",
+    "6",
+    "8"
+   ],
+   "explication": "** est la puissance.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0020",
+   "difficulte": 1,
+   "langage": "python",
+   "code": "mot = \"python\"\nprint(len(mot))",
+   "choix": [
+    "6",
+    "5",
+    "7",
+    "python"
+   ],
+   "explication": "len compte les caractères.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0021",
+   "difficulte": 2,
+   "langage": "python",
+   "code": "mot = \"python\"\nprint(mot[-1])",
+   "choix": [
+    "n",
+    "p",
+    "o",
+    "Erreur"
+   ],
+   "explication": "L'indice -1 désigne le dernier caractère.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0022",
+   "difficulte": 2,
+   "langage": "python",
+   "code": "mot = \"python\"\nprint(mot[1:4])",
+   "choix": [
+    "yt",
+    "ytho",
+    "pyth",
+    "yth"
+   ],
+   "explication": "La tranche [1:4] prend les indices 1, 2 et 3.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0023",
+   "difficulte": 1,
+   "langage": "python",
+   "code": "print(list(range(3)))",
+   "choix": [
+    "[0, 1, 2]",
+    "3",
+    "[1, 2, 3]",
+    "[0, 1, 2, 3]"
+   ],
+   "explication": "range(3) va de 0 à 2.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0024",
+   "difficulte": 2,
+   "langage": "python",
+   "code": "nombres = [4, 1, 3]\nnombres.sort()\nprint(nombres)",
+   "choix": [
+    "None",
+    "[1, 3, 4]",
+    "[4, 1, 3]",
+    "[4, 3, 1]"
+   ],
+   "explication": "sort trie la liste sur place.",
+   "reponse": 1
+  },
+  {
+   "id": "so-0025",
+   "difficulte": 3,
+   "langage": "python",
+   "code": "nombres = [4, 1, 3]\nprint(nombres.sort())",
+   "choix": [
+    "Erreur",
+    "[4, 1, 3]",
+    "[1, 3, 4]",
+    "None"
+   ],
+   "explication": "sort trie sur place et renvoie None. sorted(nombres) renverrait une nouvelle liste.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0026",
+   "difficulte": 2,
+   "langage": "python",
+   "code": "print([n * n for n in range(4)])",
+   "choix": [
+    "[0, 2, 4, 6]",
+    "[0, 1, 4, 9]",
+    "[0, 1, 2, 3]",
+    "[1, 4, 9, 16]"
+   ],
+   "explication": "Une compréhension de liste : le carré de 0, 1, 2 et 3.",
+   "reponse": 1
+  },
+  {
+   "id": "so-0027",
+   "difficulte": 2,
+   "langage": "python",
+   "code": "d = {\"a\": 1, \"b\": 2}\nprint(d.get(\"c\", 0))",
+   "choix": [
+    "0",
+    "c",
+    "None",
+    "Erreur"
+   ],
+   "explication": "get renvoie la valeur par défaut si la clé n'existe pas.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0028",
+   "difficulte": 2,
+   "langage": "python",
+   "code": "print(\"ab\" * 3)",
+   "choix": [
+    "ababab",
+    "ab3",
+    "Erreur",
+    "aaabbb"
+   ],
+   "explication": "Une chaîne multipliée par un entier se répète.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0029",
+   "difficulte": 2,
+   "langage": "python",
+   "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(len(a))",
+   "choix": [
+    "Erreur",
+    "2",
+    "1",
+    "3"
+   ],
+   "explication": "a et b désignent la même liste.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0030",
+   "difficulte": 3,
+   "langage": "python",
+   "code": "print(bool(\"\"), bool(\"0\"))",
+   "choix": [
+    "True False",
+    "False True",
+    "True True",
+    "False False"
+   ],
+   "explication": "Une chaîne vide est fausse ; \"0\" est une chaîne non vide, donc vraie.",
+   "reponse": 1
+  },
+  {
+   "id": "so-0031",
+   "difficulte": 2,
+   "langage": "python",
+   "code": "x = 10\nif x > 5:\n    x -= 3\nelse:\n    x += 3\nprint(x)",
+   "choix": [
+    "10",
+    "13",
+    "7",
+    "3"
+   ],
+   "explication": "10 > 5, on passe dans le if.",
+   "reponse": 2
+  },
+  {
+   "id": "so-0032",
+   "difficulte": 3,
+   "langage": "python",
+   "code": "def f(n):\n    return 1 if n <= 1 else n * f(n - 1)\nprint(f(4))",
+   "choix": [
+    "24",
+    "16",
+    "4",
+    "10"
+   ],
+   "explication": "Factorielle récursive : 4 × 3 × 2 × 1.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0033",
+   "difficulte": 2,
+   "langage": "python",
+   "code": "print(\" - \".join([\"a\", \"b\", \"c\"]))",
+   "choix": [
+    "a - b - c",
+    "abc",
+    "a-b-c",
+    "[\"a\", \"b\", \"c\"]"
+   ],
+   "explication": "join colle les éléments avec le séparateur.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0034",
+   "difficulte": 3,
+   "langage": "python",
+   "code": "print(round(2.5), round(3.5))",
+   "choix": [
+    "3 3",
+    "2 3",
+    "3 4",
+    "2 4"
+   ],
+   "explication": "Python arrondit les .5 au pair le plus proche (arrondi bancaire).",
+   "reponse": 3
+  },
+  {
+   "id": "so-0035",
+   "difficulte": 1,
+   "langage": "java",
+   "code": "int a = 7, b = 2;\nSystem.out.println(a / b);",
+   "choix": [
+    "3.0",
+    "3.5",
+    "4",
+    "3"
+   ],
+   "explication": "Deux int : division entière.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0036",
+   "difficulte": 2,
+   "langage": "java",
+   "code": "double r = 7 / 2;\nSystem.out.println(r);",
+   "choix": [
+    "3.0",
+    "3.5",
+    "3",
+    "4.0"
+   ],
+   "explication": "7 / 2 est calculé en int (3) avant d'être converti en double.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0037",
+   "difficulte": 1,
+   "langage": "java",
+   "code": "String s = \"Java\";\nSystem.out.println(s.length());",
+   "choix": [
+    "Java",
+    "4",
+    "5",
+    "3"
+   ],
+   "explication": "length() compte les caractères.",
+   "reponse": 1
+  },
+  {
+   "id": "so-0038",
+   "difficulte": 2,
+   "langage": "java",
+   "code": "System.out.println(\"1\" + 2 + 3);",
+   "choix": [
+    "15",
+    "123",
+    "33",
+    "6"
+   ],
+   "explication": "On part d'une chaîne : tout est concaténé de gauche à droite.",
+   "reponse": 1
+  },
+  {
+   "id": "so-0039",
+   "difficulte": 2,
+   "langage": "java",
+   "code": "System.out.println(1 + 2 + \"3\");",
+   "choix": [
+    "15",
+    "33",
+    "123",
+    "6"
+   ],
+   "explication": "1 + 2 est d'abord calculé (3), puis concaténé avec \"3\".",
+   "reponse": 1
+  },
+  {
+   "id": "so-0040",
+   "difficulte": 2,
+   "langage": "java",
+   "code": "int[] t = {4, 5, 6};\nSystem.out.println(t[t.length - 1]);",
+   "choix": [
+    "3",
+    "6",
+    "Erreur",
+    "4"
+   ],
+   "explication": "Le dernier indice vaut length − 1.",
+   "reponse": 1
+  },
+  {
+   "id": "so-0041",
+   "difficulte": 2,
+   "langage": "java",
+   "code": "int i = 5;\nint j = i++;\nSystem.out.println(i + \" \" + j);",
+   "choix": [
+    "5 5",
+    "6 5",
+    "6 6",
+    "5 6"
+   ],
+   "explication": "i++ renvoie l'ancienne valeur puis incrémente.",
+   "reponse": 1
+  },
+  {
+   "id": "so-0042",
+   "difficulte": 2,
+   "langage": "java",
+   "code": "int i = 5;\nint j = ++i;\nSystem.out.println(i + \" \" + j);",
+   "choix": [
+    "5 5",
+    "5 6",
+    "6 5",
+    "6 6"
+   ],
+   "explication": "++i incrémente puis renvoie la nouvelle valeur.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0043",
+   "difficulte": 3,
+   "langage": "java",
+   "code": "String a = new String(\"ok\");\nString b = new String(\"ok\");\nSystem.out.println((a == b) + \" \" + a.equals(b));",
+   "choix": [
+    "true true",
+    "false true",
+    "false false",
+    "true false"
+   ],
+   "explication": "== compare les références, equals le contenu.",
+   "reponse": 1
+  },
+  {
+   "id": "so-0044",
+   "difficulte": 1,
+   "langage": "java",
+   "code": "int total = 0;\nfor (int i = 1; i <= 4; i++) total += i;\nSystem.out.println(total);",
+   "choix": [
+    "15",
+    "6",
+    "10",
+    "4"
+   ],
+   "explication": "1 + 2 + 3 + 4 = 10.",
+   "reponse": 2
+  },
+  {
+   "id": "so-0045",
+   "difficulte": 2,
+   "langage": "java",
+   "code": "System.out.println(10 % 4);",
+   "choix": [
+    "2",
+    "4",
+    "2.5",
+    "0"
+   ],
+   "explication": "Le reste de 10 divisé par 4.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0046",
+   "difficulte": 3,
+   "langage": "java",
+   "code": "char c = 'A';\nc += 2;\nSystem.out.println(c);",
+   "choix": [
+    "C",
+    "A2",
+    "B",
+    "67"
+   ],
+   "explication": "Un char est un code numérique : A + 2 donne C.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0047",
+   "difficulte": 2,
+   "langage": "java",
+   "code": "String s = \"bonjour\";\nSystem.out.println(s.toUpperCase().charAt(3));",
+   "choix": [
+    "J",
+    "O",
+    "j",
+    "N"
+   ],
+   "explication": "charAt(3) prend le 4e caractère de \"BONJOUR\".",
+   "reponse": 0
+  },
+  {
+   "id": "so-0048",
+   "difficulte": 3,
+   "langage": "java",
+   "code": "int x = 3;\nswitch (x) {\n  case 3: System.out.print(\"a\");\n  case 4: System.out.print(\"b\"); break;\n  default: System.out.print(\"c\");\n}",
+   "choix": [
+    "c",
+    "a",
+    "ab",
+    "abc"
+   ],
+   "explication": "Sans break après le case 3, l'exécution continue dans le case 4.",
+   "reponse": 2
+  },
+  {
+   "id": "so-0049",
+   "difficulte": 1,
+   "langage": "c",
+   "code": "int a = 9, b = 4;\nprintf(\"%d\\n\", a / b);",
+   "choix": [
+    "2",
+    "2.25",
+    "3",
+    "2.0"
+   ],
+   "explication": "Division entière entre deux int.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0050",
+   "difficulte": 1,
+   "langage": "c",
+   "code": "int a = 9, b = 4;\nprintf(\"%d\\n\", a % b);",
+   "choix": [
+    "1",
+    "2",
+    "0",
+    "4"
+   ],
+   "explication": "9 = 2 × 4 + 1.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0051",
+   "difficulte": 2,
+   "langage": "c",
+   "code": "int t[] = {1, 2, 3, 4};\nprintf(\"%zu\\n\", sizeof(t) / sizeof(t[0]));",
+   "choix": [
+    "1",
+    "4",
+    "16",
+    "8"
+   ],
+   "explication": "Taille totale du tableau divisée par la taille d'un élément.",
+   "reponse": 1
+  },
+  {
+   "id": "so-0052",
+   "difficulte": 2,
+   "langage": "c",
+   "code": "int x = 5;\nint *p = &x;\n*p = 8;\nprintf(\"%d\\n\", x);",
+   "choix": [
+    "8",
+    "5",
+    "0",
+    "une adresse"
+   ],
+   "explication": "p pointe sur x : modifier *p modifie x.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0053",
+   "difficulte": 2,
+   "langage": "c",
+   "code": "char s[] = \"code\";\nprintf(\"%c\\n\", s[1]);",
+   "choix": [
+    "e",
+    "o",
+    "c",
+    "d"
+   ],
+   "explication": "L'indice 1 est le 2e caractère.",
+   "reponse": 1
+  },
+  {
+   "id": "so-0054",
+   "difficulte": 3,
+   "langage": "c",
+   "code": "char s[] = \"code\";\nprintf(\"%zu\\n\", sizeof(s));",
+   "choix": [
+    "8",
+    "4",
+    "1",
+    "5"
+   ],
+   "explication": "Le tableau contient aussi le caractère de fin \\0.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0055",
+   "difficulte": 2,
+   "langage": "c",
+   "code": "int i = 0;\nwhile (i < 5) i += 2;\nprintf(\"%d\\n\", i);",
+   "choix": [
+    "6",
+    "5",
+    "4",
+    "8"
+   ],
+   "explication": "i vaut 0, 2, 4 puis 6, qui arrête la boucle.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0056",
+   "difficulte": 3,
+   "langage": "c",
+   "code": "int a = 5;\nif (a = 0) printf(\"zéro\\n\");\nelse printf(\"%d\\n\", a);",
+   "choix": [
+    "5",
+    "Erreur",
+    "zéro",
+    "0"
+   ],
+   "explication": "a = 0 est une affectation, pas une comparaison : elle vaut 0 (faux), et a vaut maintenant 0.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0057",
+   "difficulte": 2,
+   "langage": "c",
+   "code": "printf(\"%.2f\\n\", 10.0 / 4);",
+   "choix": [
+    "2",
+    "2.5",
+    "2.25",
+    "2.50"
+   ],
+   "explication": "%.2f affiche deux décimales.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0058",
+   "difficulte": 3,
+   "langage": "c",
+   "code": "unsigned char c = 255;\nc++;\nprintf(\"%d\\n\", c);",
+   "choix": [
+    "255",
+    "-1",
+    "256",
+    "0"
+   ],
+   "explication": "Un unsigned char va de 0 à 255 : il repasse à 0.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0059",
+   "difficulte": 2,
+   "langage": "c",
+   "code": "int n = 0;\nfor (int i = 0; i < 3; i++)\n  for (int j = 0; j < 2; j++)\n    n++;\nprintf(\"%d\\n\", n);",
+   "choix": [
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "explication": "3 tours × 2 tours = 6.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0060",
+   "difficulte": 2,
+   "langage": "js",
+   "code": "const a = [1, 2, 3];\na.push(4);\nconsole.log(a.indexOf(4));",
+   "choix": [
+    "-1",
+    "4",
+    "3",
+    "0"
+   ],
+   "explication": "Les indices commencent à 0 : 4 est à l'indice 3.",
+   "reponse": 2
+  },
+  {
+   "id": "so-0061",
+   "difficulte": 2,
+   "langage": "js",
+   "code": "console.log(Math.max(), Math.min() > 0);",
+   "choix": [
+    "undefined false",
+    "NaN false",
+    "0 false",
+    "-Infinity true"
+   ],
+   "explication": "Sans argument, Math.max renvoie -Infinity et Math.min renvoie Infinity.",
+   "reponse": 3
+  },
+  {
+   "id": "so-0062",
+   "difficulte": 1,
+   "langage": "python",
+   "code": "nom = \"Marina\"\nprint(f\"Salut {nom}!\")",
+   "choix": [
+    "Erreur",
+    "Salut {nom}!",
+    "Salut Marina!",
+    "Salut nom!"
+   ],
+   "explication": "Une f-string remplace {nom} par sa valeur.",
+   "reponse": 2
+  },
+  {
+   "id": "so-0063",
+   "difficulte": 2,
+   "langage": "python",
+   "code": "print(10 / 4)",
+   "choix": [
+    "2",
+    "3",
+    "2.5",
+    "2.0"
+   ],
+   "explication": "En Python 3, / donne toujours un float.",
+   "reponse": 2
+  },
+  {
+   "id": "so-0064",
+   "difficulte": 2,
+   "langage": "java",
+   "code": "System.out.println(Math.round(2.5) + Math.round(-2.5));",
+   "choix": [
+    "1",
+    "0",
+    "5",
+    "-1"
+   ],
+   "explication": "Math.round arrondit vers le haut les .5 : 3 + (−2) = 1.",
+   "reponse": 0
+  },
+  {
+   "id": "so-0065",
+   "difficulte": 1,
+   "langage": "c",
+   "code": "int x = 3;\nx *= 4;\nprintf(\"%d\\n\", x);",
+   "choix": [
+    "34",
+    "3",
+    "7",
+    "12"
+   ],
+   "explication": "x *= 4 multiplie x par 4.",
+   "reponse": 3
+  }
+ ]
+}

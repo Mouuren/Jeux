@@ -1,0 +1,552 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "code-ordre",
+ "id": "code-ordre-001",
+ "titre": "Remets dans l'ordre, lot 1",
+ "elements": [
+  {
+   "id": "or-0001",
+   "difficulte": 1,
+   "langage": "python",
+   "consigne": "Afficher les nombres pairs de 0 à 8.",
+   "lignes": [
+    "for i in range(10):",
+    "    if i % 2 == 0:",
+    "        print(i)"
+   ],
+   "explication": "La boucle parcourt 0 à 9, le if garde les pairs."
+  },
+  {
+   "id": "or-0002",
+   "difficulte": 1,
+   "langage": "python",
+   "consigne": "Demander un prénom et dire bonjour.",
+   "lignes": [
+    "prenom = input(\"Prénom ? \")",
+    "message = \"Bonjour \" + prenom",
+    "print(message)"
+   ],
+   "explication": "On lit, on construit le message, puis on l'affiche."
+  },
+  {
+   "id": "or-0003",
+   "difficulte": 2,
+   "langage": "python",
+   "consigne": "Calculer la somme d'une liste.",
+   "lignes": [
+    "def somme(liste):",
+    "    total = 0",
+    "    for x in liste:",
+    "        total += x",
+    "    return total"
+   ],
+   "explication": "Le return vient après la boucle, au niveau de la fonction."
+  },
+  {
+   "id": "or-0004",
+   "difficulte": 2,
+   "langage": "python",
+   "consigne": "Trouver le maximum d'une liste non vide.",
+   "lignes": [
+    "def maximum(t):",
+    "    m = t[0]",
+    "    for x in t:",
+    "        if x > m:",
+    "            m = x",
+    "    return m"
+   ],
+   "explication": "On part du premier élément et on garde le plus grand."
+  },
+  {
+   "id": "or-0005",
+   "difficulte": 2,
+   "langage": "python",
+   "consigne": "Compter les mots d'un texte.",
+   "lignes": [
+    "compte = {}",
+    "for mot in texte.split():",
+    "    compte[mot] = compte.get(mot, 0) + 1",
+    "print(compte)"
+   ],
+   "explication": "Le dictionnaire est créé avant la boucle."
+  },
+  {
+   "id": "or-0006",
+   "difficulte": 2,
+   "langage": "python",
+   "consigne": "Lire un fichier ligne par ligne.",
+   "lignes": [
+    "with open(\"notes.txt\") as f:",
+    "    for ligne in f:",
+    "        print(ligne.strip())"
+   ],
+   "explication": "with ouvre le fichier, la boucle lit chaque ligne."
+  },
+  {
+   "id": "or-0007",
+   "difficulte": 3,
+   "langage": "python",
+   "consigne": "Factorielle récursive.",
+   "lignes": [
+    "def fact(n):",
+    "    if n <= 1:",
+    "        return 1",
+    "    return n * fact(n - 1)"
+   ],
+   "explication": "Le cas de base arrête la récursion."
+  },
+  {
+   "id": "or-0008",
+   "difficulte": 3,
+   "langage": "python",
+   "consigne": "Classe avec une méthode.",
+   "lignes": [
+    "class Compte:",
+    "    def __init__(self, solde):",
+    "        self.solde = solde",
+    "    def deposer(self, montant):",
+    "        self.solde += montant"
+   ],
+   "explication": "Le constructeur puis la méthode, chacun avec self."
+  },
+  {
+   "id": "or-0009",
+   "difficulte": 1,
+   "langage": "js",
+   "consigne": "Changer le texte d'un titre au clic.",
+   "lignes": [
+    "const bouton = document.querySelector(\"#ok\");",
+    "bouton.addEventListener(\"click\", () => {",
+    "  document.querySelector(\"h1\").textContent = \"Merci\";",
+    "});"
+   ],
+   "explication": "On récupère le bouton, on écoute le clic, puis on modifie le titre."
+  },
+  {
+   "id": "or-0010",
+   "difficulte": 1,
+   "langage": "js",
+   "consigne": "Afficher les éléments d'un tableau.",
+   "lignes": [
+    "const fruits = [\"pomme\", \"kiwi\"];",
+    "for (const f of fruits) {",
+    "  console.log(f);",
+    "}"
+   ],
+   "explication": "Le tableau est déclaré avant la boucle."
+  },
+  {
+   "id": "or-0011",
+   "difficulte": 2,
+   "langage": "js",
+   "consigne": "Fonction qui renvoie le double.",
+   "lignes": [
+    "function double(n) {",
+    "  const resultat = n * 2;",
+    "  return resultat;",
+    "}",
+    "console.log(double(5));"
+   ],
+   "explication": "On définit la fonction avant de l'appeler."
+  },
+  {
+   "id": "or-0012",
+   "difficulte": 2,
+   "langage": "js",
+   "consigne": "Charger des données depuis une API.",
+   "lignes": [
+    "async function charger() {",
+    "  const rep = await fetch(\"/api/notes\");",
+    "  const notes = await rep.json();",
+    "  return notes;",
+    "}"
+   ],
+   "explication": "fetch d'abord, puis json(), les deux avec await."
+  },
+  {
+   "id": "or-0013",
+   "difficulte": 2,
+   "langage": "js",
+   "consigne": "Compter les notes au-dessus de 10.",
+   "lignes": [
+    "let nb = 0;",
+    "for (const n of notes) {",
+    "  if (n > 10) {",
+    "    nb++;",
+    "  }",
+    "}"
+   ],
+   "explication": "Le compteur est initialisé avant la boucle."
+  },
+  {
+   "id": "or-0014",
+   "difficulte": 3,
+   "langage": "js",
+   "consigne": "Gérer une erreur de chargement.",
+   "lignes": [
+    "try {",
+    "  const data = JSON.parse(texte);",
+    "  afficher(data);",
+    "} catch (e) {",
+    "  console.error(\"JSON invalide\");",
+    "}"
+   ],
+   "explication": "Le code risqué dans try, la gestion dans catch."
+  },
+  {
+   "id": "or-0015",
+   "difficulte": 3,
+   "langage": "js",
+   "consigne": "Classe avec constructeur et méthode.",
+   "lignes": [
+    "class Chien {",
+    "  constructor(nom) {",
+    "    this.nom = nom;",
+    "  }",
+    "  aboyer() {",
+    "    return this.nom + \" aboie\";",
+    "  }",
+    "}"
+   ],
+   "explication": "Le constructeur puis la méthode, dans la classe."
+  },
+  {
+   "id": "or-0016",
+   "difficulte": 1,
+   "langage": "java",
+   "consigne": "Programme qui affiche Bonjour.",
+   "lignes": [
+    "public class Main {",
+    "  public static void main(String[] args) {",
+    "    System.out.println(\"Bonjour\");",
+    "  }",
+    "}"
+   ],
+   "explication": "La classe contient main, qui contient l'instruction."
+  },
+  {
+   "id": "or-0017",
+   "difficulte": 2,
+   "langage": "java",
+   "consigne": "Somme des éléments d'un tableau.",
+   "lignes": [
+    "int[] t = {3, 5, 7};",
+    "int somme = 0;",
+    "for (int x : t) {",
+    "  somme += x;",
+    "}",
+    "System.out.println(somme);"
+   ],
+   "explication": "On affiche après la boucle."
+  },
+  {
+   "id": "or-0018",
+   "difficulte": 2,
+   "langage": "java",
+   "consigne": "Getter et setter d'un attribut.",
+   "lignes": [
+    "private String nom;",
+    "public String getNom() {",
+    "  return nom;",
+    "}",
+    "public void setNom(String nom) {",
+    "  this.nom = nom;",
+    "}"
+   ],
+   "explication": "L'attribut privé, puis ses accesseurs."
+  },
+  {
+   "id": "or-0019",
+   "difficulte": 2,
+   "langage": "java",
+   "consigne": "Lire un entier au clavier.",
+   "lignes": [
+    "Scanner sc = new Scanner(System.in);",
+    "System.out.print(\"Âge : \");",
+    "int age = sc.nextInt();",
+    "System.out.println(\"Tu as \" + age + \" ans\");"
+   ],
+   "explication": "On crée le Scanner, on pose la question, on lit, on affiche."
+  },
+  {
+   "id": "or-0020",
+   "difficulte": 3,
+   "langage": "java",
+   "consigne": "Remplir puis parcourir une liste.",
+   "lignes": [
+    "List<String> noms = new ArrayList<>();",
+    "noms.add(\"Léa\");",
+    "noms.add(\"Tom\");",
+    "for (String n : noms) {",
+    "  System.out.println(n);",
+    "}"
+   ],
+   "explication": "Création, ajouts, puis parcours."
+  },
+  {
+   "id": "or-0021",
+   "difficulte": 3,
+   "langage": "java",
+   "consigne": "Constructeur qui appelle le parent.",
+   "lignes": [
+    "public class Chien extends Animal {",
+    "  public Chien(String nom) {",
+    "    super(nom);",
+    "  }",
+    "}"
+   ],
+   "explication": "super(…) doit être la première instruction du constructeur."
+  },
+  {
+   "id": "or-0022",
+   "difficulte": 1,
+   "langage": "c",
+   "consigne": "Programme qui affiche Bonjour.",
+   "lignes": [
+    "#include <stdio.h>",
+    "int main(void) {",
+    "  printf(\"Bonjour\\n\");",
+    "  return 0;",
+    "}"
+   ],
+   "explication": "L'include en haut, puis main."
+  },
+  {
+   "id": "or-0023",
+   "difficulte": 2,
+   "langage": "c",
+   "consigne": "Lire puis afficher un entier.",
+   "lignes": [
+    "int n;",
+    "printf(\"Nombre : \");",
+    "scanf(\"%d\", &n);",
+    "printf(\"Tu as tapé %d\\n\", n);"
+   ],
+   "explication": "On déclare, on demande, on lit, on affiche."
+  },
+  {
+   "id": "or-0024",
+   "difficulte": 2,
+   "langage": "c",
+   "consigne": "Afficher un tableau.",
+   "lignes": [
+    "int t[3] = {4, 8, 15};",
+    "for (int i = 0; i < 3; i++) {",
+    "  printf(\"%d \", t[i]);",
+    "}",
+    "printf(\"\\n\");"
+   ],
+   "explication": "Le retour à la ligne vient après la boucle."
+  },
+  {
+   "id": "or-0025",
+   "difficulte": 3,
+   "langage": "c",
+   "consigne": "Allouer, utiliser puis libérer.",
+   "lignes": [
+    "int *t = malloc(5 * sizeof(int));",
+    "if (t == NULL) return 1;",
+    "for (int i = 0; i < 5; i++) t[i] = i * i;",
+    "printf(\"%d\\n\", t[4]);",
+    "free(t);"
+   ],
+   "explication": "On vérifie l'allocation avant de s'en servir, et on libère à la fin."
+  },
+  {
+   "id": "or-0026",
+   "difficulte": 3,
+   "langage": "c",
+   "consigne": "Fonction d'échange par pointeurs.",
+   "lignes": [
+    "void echanger(int *a, int *b) {",
+    "  int tmp = *a;",
+    "  *a = *b;",
+    "  *b = tmp;",
+    "}"
+   ],
+   "explication": "On sauve *a avant de l'écraser."
+  },
+  {
+   "id": "or-0027",
+   "difficulte": 1,
+   "langage": "sql",
+   "consigne": "Requête : les clients de Lyon triés par nom.",
+   "lignes": [
+    "SELECT nom",
+    "FROM clients",
+    "WHERE ville = 'Lyon'",
+    "ORDER BY nom;"
+   ],
+   "explication": "L'ordre des clauses : SELECT, FROM, WHERE, ORDER BY."
+  },
+  {
+   "id": "or-0028",
+   "difficulte": 2,
+   "langage": "sql",
+   "consigne": "Requête : nombre de films par genre, les plus fournis d'abord.",
+   "lignes": [
+    "SELECT genre, COUNT(*) AS nb",
+    "FROM films",
+    "GROUP BY genre",
+    "ORDER BY nb DESC;"
+   ],
+   "explication": "GROUP BY avant ORDER BY."
+  },
+  {
+   "id": "or-0029",
+   "difficulte": 2,
+   "langage": "sql",
+   "consigne": "Requête : genres qui ont plus de 2 films récents.",
+   "lignes": [
+    "SELECT genre",
+    "FROM films",
+    "WHERE annee >= 2000",
+    "GROUP BY genre",
+    "HAVING COUNT(*) > 2;"
+   ],
+   "explication": "WHERE filtre les lignes avant GROUP BY, HAVING filtre les groupes après."
+  },
+  {
+   "id": "or-0030",
+   "difficulte": 3,
+   "langage": "sql",
+   "consigne": "Requête : commandes avec le nom du client.",
+   "lignes": [
+    "SELECT co.id, cl.nom",
+    "FROM commandes co",
+    "JOIN clients cl",
+    "  ON cl.id = co.client_id",
+    "ORDER BY co.id;"
+   ],
+   "explication": "La jointure suit le FROM, avec sa condition ON."
+  },
+  {
+   "id": "or-0031",
+   "difficulte": 2,
+   "langage": "sql",
+   "consigne": "Créer une table de tâches.",
+   "lignes": [
+    "CREATE TABLE taches (",
+    "  id INTEGER PRIMARY KEY,",
+    "  titre TEXT NOT NULL,",
+    "  faite BOOLEAN DEFAULT FALSE",
+    ");"
+   ],
+   "explication": "Les colonnes sont séparées par des virgules, sauf la dernière."
+  },
+  {
+   "id": "or-0032",
+   "difficulte": 2,
+   "langage": "python",
+   "consigne": "Créer un environnement Python et installer un paquet.",
+   "lignes": [
+    "python3 -m venv .venv",
+    "source .venv/bin/activate",
+    "pip install requests",
+    "python app.py"
+   ],
+   "explication": "On crée l'environnement, on l'active, on installe, puis on lance."
+  },
+  {
+   "id": "or-0033",
+   "difficulte": 3,
+   "langage": "java",
+   "consigne": "Compiler et lancer un programme Java en ligne de commande.",
+   "lignes": [
+    "mkdir out",
+    "javac -d out Main.java",
+    "java -cp out Main"
+   ],
+   "explication": "javac compile vers out, java lance la classe depuis out."
+  },
+  {
+   "id": "or-0034",
+   "difficulte": 3,
+   "langage": "python",
+   "consigne": "Tri à bulles.",
+   "lignes": [
+    "def trier(t):",
+    "    for i in range(len(t)):",
+    "        for j in range(len(t) - 1 - i):",
+    "            if t[j] > t[j + 1]:",
+    "                t[j], t[j + 1] = t[j + 1], t[j]",
+    "    return t"
+   ],
+   "explication": "Deux boucles imbriquées ; on échange les voisins mal placés."
+  },
+  {
+   "id": "or-0035",
+   "difficulte": 3,
+   "langage": "js",
+   "consigne": "Recherche dichotomique.",
+   "lignes": [
+    "function chercher(t, x) {",
+    "  let g = 0, d = t.length - 1;",
+    "  while (g <= d) {",
+    "    const m = Math.floor((g + d) / 2);",
+    "    if (t[m] === x) return m;",
+    "    if (t[m] < x) g = m + 1; else d = m - 1;",
+    "  }",
+    "  return -1;",
+    "}"
+   ],
+   "explication": "On coupe l'intervalle en deux à chaque tour."
+  },
+  {
+   "id": "or-0036",
+   "difficulte": 2,
+   "langage": "python",
+   "consigne": "Tester si un mot est un palindrome.",
+   "lignes": [
+    "def palindrome(mot):",
+    "    mot = mot.lower()",
+    "    return mot == mot[::-1]",
+    "print(palindrome(\"Kayak\"))"
+   ],
+   "explication": "On met en minuscules, on compare au mot inversé."
+  },
+  {
+   "id": "or-0037",
+   "difficulte": 2,
+   "langage": "java",
+   "consigne": "Méthode qui teste si un nombre est pair.",
+   "lignes": [
+    "static boolean estPair(int n) {",
+    "  if (n % 2 == 0) {",
+    "    return true;",
+    "  }",
+    "  return false;",
+    "}"
+   ],
+   "explication": "Le return false est après le if, pour le cas impair."
+  },
+  {
+   "id": "or-0038",
+   "difficulte": 2,
+   "langage": "c",
+   "consigne": "Compter les caractères d'une chaîne à la main.",
+   "lignes": [
+    "int longueur(const char *s) {",
+    "  int n = 0;",
+    "  while (s[n] != '\\0') n++;",
+    "  return n;",
+    "}"
+   ],
+   "explication": "On avance jusqu'au caractère de fin \\0."
+  },
+  {
+   "id": "or-0039",
+   "difficulte": 1,
+   "langage": "sql",
+   "consigne": "Ajouter puis lire un client.",
+   "lignes": [
+    "INSERT INTO clients (nom, ville)",
+    "VALUES ('Zoé', 'Nantes');",
+    "SELECT * FROM clients",
+    "WHERE nom = 'Zoé';"
+   ],
+   "explication": "On insère d'abord, puis on lit."
+  }
+ ]
+}

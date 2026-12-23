@@ -1,0 +1,1041 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "code-vraifaux",
+ "id": "code-vraifaux-001",
+ "titre": "Vrai ou faux tech, lot 1",
+ "elements": [
+  {
+   "id": "vf-0001",
+   "difficulte": 1,
+   "theme": "Web",
+   "affirmation": "HTTP 404 signifie que le serveur a planté.",
+   "reponse": false,
+   "explication": "404 = ressource introuvable. Une erreur du serveur, c'est 500."
+  },
+  {
+   "id": "vf-0002",
+   "difficulte": 1,
+   "theme": "Web",
+   "affirmation": "HTML est un langage de programmation.",
+   "reponse": false,
+   "explication": "HTML est un langage de balisage : il décrit la structure, sans logique."
+  },
+  {
+   "id": "vf-0003",
+   "difficulte": 1,
+   "theme": "Web",
+   "affirmation": "CSS sert à mettre en forme une page web.",
+   "reponse": true,
+   "explication": "Couleurs, tailles, mise en page : c'est le rôle du CSS."
+  },
+  {
+   "id": "vf-0004",
+   "difficulte": 1,
+   "theme": "Web",
+   "affirmation": "HTTPS chiffre les échanges entre le navigateur et le serveur.",
+   "reponse": true,
+   "explication": "Grâce à TLS."
+  },
+  {
+   "id": "vf-0005",
+   "difficulte": 2,
+   "theme": "Web",
+   "affirmation": "Un code HTTP 201 signifie « ressource créée ».",
+   "reponse": true,
+   "explication": "Souvent renvoyé après un POST réussi."
+  },
+  {
+   "id": "vf-0006",
+   "difficulte": 2,
+   "theme": "Web",
+   "affirmation": "Un code HTTP 301 indique une redirection permanente.",
+   "reponse": true,
+   "explication": "302 indique une redirection temporaire."
+  },
+  {
+   "id": "vf-0007",
+   "difficulte": 2,
+   "theme": "Web",
+   "affirmation": "Le code 401 signifie « interdit même authentifié ».",
+   "reponse": false,
+   "explication": "401 = non authentifié. Interdit même authentifié, c'est 403."
+  },
+  {
+   "id": "vf-0008",
+   "difficulte": 2,
+   "theme": "Web",
+   "affirmation": "La méthode GET doit servir à modifier des données sur le serveur.",
+   "reponse": false,
+   "explication": "GET lit ; on modifie avec POST, PUT, PATCH ou DELETE."
+  },
+  {
+   "id": "vf-0009",
+   "difficulte": 2,
+   "theme": "Web",
+   "affirmation": "Un cookie est stocké dans le navigateur.",
+   "reponse": true,
+   "explication": "Il est renvoyé au serveur à chaque requête vers son domaine."
+  },
+  {
+   "id": "vf-0010",
+   "difficulte": 2,
+   "theme": "Web",
+   "affirmation": "localStorage est effacé à la fermeture de l'onglet.",
+   "reponse": false,
+   "explication": "C'est sessionStorage qui s'efface ; localStorage persiste."
+  },
+  {
+   "id": "vf-0011",
+   "difficulte": 2,
+   "theme": "Web",
+   "affirmation": "Le DOM est la représentation en arbre de la page HTML.",
+   "reponse": true,
+   "explication": "JavaScript le manipule avec document.querySelector, etc."
+  },
+  {
+   "id": "vf-0012",
+   "difficulte": 2,
+   "theme": "Web",
+   "affirmation": "Une requête depuis un autre domaine peut être bloquée par la politique CORS.",
+   "reponse": true,
+   "explication": "Le serveur doit autoriser l'origine avec des en-têtes Access-Control-Allow-*."
+  },
+  {
+   "id": "vf-0013",
+   "difficulte": 3,
+   "theme": "Web",
+   "affirmation": "Un service worker peut faire fonctionner un site hors ligne.",
+   "reponse": true,
+   "explication": "Il intercepte les requêtes et peut répondre depuis un cache."
+  },
+  {
+   "id": "vf-0014",
+   "difficulte": 2,
+   "theme": "Web",
+   "affirmation": "JSON accepte les commentaires.",
+   "reponse": false,
+   "explication": "JSON standard n'autorise pas les commentaires."
+  },
+  {
+   "id": "vf-0015",
+   "difficulte": 1,
+   "theme": "Web",
+   "affirmation": "Une PWA peut s'installer sur l'écran d'accueil d'un téléphone.",
+   "reponse": true,
+   "explication": "Avec un manifeste et un service worker."
+  },
+  {
+   "id": "vf-0016",
+   "difficulte": 2,
+   "theme": "Web",
+   "affirmation": "Flexbox gère la mise en page sur un seul axe à la fois.",
+   "reponse": true,
+   "explication": "Grid gère deux axes (lignes et colonnes)."
+  },
+  {
+   "id": "vf-0017",
+   "difficulte": 2,
+   "theme": "Web",
+   "affirmation": "En CSS, un id a une priorité plus forte qu'une classe.",
+   "reponse": true,
+   "explication": "La spécificité d'un id dépasse celle d'une classe."
+  },
+  {
+   "id": "vf-0018",
+   "difficulte": 3,
+   "theme": "Web",
+   "affirmation": "Une API REST doit obligatoirement renvoyer du JSON.",
+   "reponse": false,
+   "explication": "REST ne l'impose pas, même si JSON est le plus courant."
+  },
+  {
+   "id": "vf-0019",
+   "difficulte": 2,
+   "theme": "Web",
+   "affirmation": "L'attribut alt d'une image sert à l'accessibilité.",
+   "reponse": true,
+   "explication": "Il est lu par les lecteurs d'écran et affiché si l'image ne charge pas."
+  },
+  {
+   "id": "vf-0020",
+   "difficulte": 3,
+   "theme": "Web",
+   "affirmation": "Une injection XSS consiste à faire exécuter du JavaScript dans la page d'un autre utilisateur.",
+   "reponse": true,
+   "explication": "D'où l'importance d'échapper les données affichées."
+  },
+  {
+   "id": "vf-0021",
+   "difficulte": 1,
+   "theme": "Bases de données",
+   "affirmation": "SQL signifie Structured Query Language.",
+   "reponse": true,
+   "explication": "Langage de requêtes structuré."
+  },
+  {
+   "id": "vf-0022",
+   "difficulte": 1,
+   "theme": "Bases de données",
+   "affirmation": "Une clé primaire peut contenir des doublons.",
+   "reponse": false,
+   "explication": "Elle identifie chaque ligne de façon unique."
+  },
+  {
+   "id": "vf-0023",
+   "difficulte": 2,
+   "theme": "Bases de données",
+   "affirmation": "Une clé étrangère fait référence à la clé d'une autre table.",
+   "reponse": true,
+   "explication": "Elle garantit l'intégrité des liens entre tables."
+  },
+  {
+   "id": "vf-0024",
+   "difficulte": 2,
+   "theme": "Bases de données",
+   "affirmation": "WHERE peut filtrer sur un COUNT(*).",
+   "reponse": false,
+   "explication": "Pour un agrégat, on utilise HAVING."
+  },
+  {
+   "id": "vf-0025",
+   "difficulte": 2,
+   "theme": "Bases de données",
+   "affirmation": "NULL = NULL est vrai en SQL.",
+   "reponse": false,
+   "explication": "Toute comparaison avec NULL donne NULL (inconnu). On teste avec IS NULL."
+  },
+  {
+   "id": "vf-0026",
+   "difficulte": 2,
+   "theme": "Bases de données",
+   "affirmation": "Un INNER JOIN garde les lignes sans correspondance.",
+   "reponse": false,
+   "explication": "C'est le rôle du LEFT (ou RIGHT) JOIN."
+  },
+  {
+   "id": "vf-0027",
+   "difficulte": 2,
+   "theme": "Bases de données",
+   "affirmation": "Un index accélère souvent les lectures mais ralentit un peu les écritures.",
+   "reponse": true,
+   "explication": "Il faut le mettre à jour à chaque insertion."
+  },
+  {
+   "id": "vf-0028",
+   "difficulte": 3,
+   "theme": "Bases de données",
+   "affirmation": "Une transaction respecte les propriétés ACID.",
+   "reponse": true,
+   "explication": "Atomicité, Cohérence, Isolation, Durabilité."
+  },
+  {
+   "id": "vf-0029",
+   "difficulte": 2,
+   "theme": "Bases de données",
+   "affirmation": "DELETE FROM table; sans WHERE supprime toutes les lignes.",
+   "reponse": true,
+   "explication": "Toujours vérifier son WHERE avant de lancer un DELETE."
+  },
+  {
+   "id": "vf-0030",
+   "difficulte": 3,
+   "theme": "Bases de données",
+   "affirmation": "La troisième forme normale vise à supprimer les dépendances entre colonnes non clés.",
+   "reponse": true,
+   "explication": "Chaque colonne doit dépendre de la clé, toute la clé, et rien que la clé."
+  },
+  {
+   "id": "vf-0031",
+   "difficulte": 2,
+   "theme": "Bases de données",
+   "affirmation": "MongoDB est une base de données relationnelle.",
+   "reponse": false,
+   "explication": "C'est une base NoSQL orientée documents."
+  },
+  {
+   "id": "vf-0032",
+   "difficulte": 2,
+   "theme": "Bases de données",
+   "affirmation": "PostgreSQL est un logiciel libre.",
+   "reponse": true,
+   "explication": "Supabase repose d'ailleurs sur PostgreSQL."
+  },
+  {
+   "id": "vf-0033",
+   "difficulte": 3,
+   "theme": "Bases de données",
+   "affirmation": "Une injection SQL est évitée avec des requêtes préparées.",
+   "reponse": true,
+   "explication": "Les paramètres ne sont jamais interprétés comme du SQL."
+  },
+  {
+   "id": "vf-0034",
+   "difficulte": 2,
+   "theme": "Bases de données",
+   "affirmation": "ORDER BY trie par ordre décroissant par défaut.",
+   "reponse": false,
+   "explication": "Par défaut, c'est ASC (croissant)."
+  },
+  {
+   "id": "vf-0035",
+   "difficulte": 1,
+   "theme": "Algorithmique",
+   "affirmation": "Un algorithme est une suite d'instructions pour résoudre un problème.",
+   "reponse": true,
+   "explication": "Comme une recette de cuisine."
+  },
+  {
+   "id": "vf-0036",
+   "difficulte": 2,
+   "theme": "Algorithmique",
+   "affirmation": "La recherche dichotomique fonctionne sur un tableau non trié.",
+   "reponse": false,
+   "explication": "Elle exige un tableau trié."
+  },
+  {
+   "id": "vf-0037",
+   "difficulte": 2,
+   "theme": "Algorithmique",
+   "affirmation": "La recherche dichotomique est en O(log n).",
+   "reponse": true,
+   "explication": "On divise l'intervalle par deux à chaque étape."
+  },
+  {
+   "id": "vf-0038",
+   "difficulte": 2,
+   "theme": "Algorithmique",
+   "affirmation": "Le tri à bulles est en O(n²) dans le pire cas.",
+   "reponse": true,
+   "explication": "Deux boucles imbriquées sur n éléments."
+  },
+  {
+   "id": "vf-0039",
+   "difficulte": 3,
+   "theme": "Algorithmique",
+   "affirmation": "Le tri rapide (quicksort) est toujours en O(n log n).",
+   "reponse": false,
+   "explication": "Son pire cas est O(n²), avec un mauvais pivot."
+  },
+  {
+   "id": "vf-0040",
+   "difficulte": 2,
+   "theme": "Algorithmique",
+   "affirmation": "Une pile fonctionne en « dernier entré, premier sorti ».",
+   "reponse": true,
+   "explication": "LIFO : comme une pile d'assiettes."
+  },
+  {
+   "id": "vf-0041",
+   "difficulte": 2,
+   "theme": "Algorithmique",
+   "affirmation": "Une file fonctionne en « dernier entré, premier sorti ».",
+   "reponse": false,
+   "explication": "Une file est FIFO : premier entré, premier sorti."
+  },
+  {
+   "id": "vf-0042",
+   "difficulte": 2,
+   "theme": "Algorithmique",
+   "affirmation": "Une fonction récursive doit avoir un cas de base.",
+   "reponse": true,
+   "explication": "Sinon elle s'appelle à l'infini (dépassement de pile)."
+  },
+  {
+   "id": "vf-0043",
+   "difficulte": 3,
+   "theme": "Algorithmique",
+   "affirmation": "L'accès à un élément d'une table de hachage est en moyenne en O(1).",
+   "reponse": true,
+   "explication": "La clé est transformée directement en position."
+  },
+  {
+   "id": "vf-0044",
+   "difficulte": 2,
+   "theme": "Algorithmique",
+   "affirmation": "Parcourir un tableau de n éléments est en O(n).",
+   "reponse": true,
+   "explication": "Un passage par élément."
+  },
+  {
+   "id": "vf-0045",
+   "difficulte": 3,
+   "theme": "Algorithmique",
+   "affirmation": "Un arbre binaire de recherche reste toujours équilibré tout seul.",
+   "reponse": false,
+   "explication": "Il faut des variantes comme AVL ou rouge-noir pour l'équilibrer."
+  },
+  {
+   "id": "vf-0046",
+   "difficulte": 3,
+   "theme": "Algorithmique",
+   "affirmation": "L'algorithme de Dijkstra trouve les plus courts chemins avec des poids négatifs.",
+   "reponse": false,
+   "explication": "Il exige des poids positifs ; Bellman-Ford gère les négatifs."
+  },
+  {
+   "id": "vf-0047",
+   "difficulte": 1,
+   "theme": "Binaire",
+   "affirmation": "Un octet contient 8 bits.",
+   "reponse": true,
+   "explication": "Il peut donc prendre 256 valeurs."
+  },
+  {
+   "id": "vf-0048",
+   "difficulte": 1,
+   "theme": "Binaire",
+   "affirmation": "1010 en binaire vaut 10 en décimal.",
+   "reponse": true,
+   "explication": "8 + 2 = 10."
+  },
+  {
+   "id": "vf-0049",
+   "difficulte": 2,
+   "theme": "Binaire",
+   "affirmation": "0xFF vaut 256 en décimal.",
+   "reponse": false,
+   "explication": "0xFF vaut 255."
+  },
+  {
+   "id": "vf-0050",
+   "difficulte": 2,
+   "theme": "Binaire",
+   "affirmation": "1 Kio vaut 1 024 octets.",
+   "reponse": true,
+   "explication": "1 Ko vaut 1 000 octets, 1 Kio vaut 2¹⁰ octets."
+  },
+  {
+   "id": "vf-0051",
+   "difficulte": 2,
+   "theme": "Binaire",
+   "affirmation": "111 en binaire vaut 7.",
+   "reponse": true,
+   "explication": "4 + 2 + 1."
+  },
+  {
+   "id": "vf-0052",
+   "difficulte": 2,
+   "theme": "Binaire",
+   "affirmation": "L'hexadécimal utilise 16 symboles.",
+   "reponse": true,
+   "explication": "0 à 9, puis A à F."
+  },
+  {
+   "id": "vf-0053",
+   "difficulte": 3,
+   "theme": "Binaire",
+   "affirmation": "En complément à deux sur 8 bits, 11111111 vaut -1.",
+   "reponse": true,
+   "explication": "C'est ainsi que sont codés les entiers signés."
+  },
+  {
+   "id": "vf-0054",
+   "difficulte": 2,
+   "theme": "Matériel",
+   "affirmation": "La RAM garde ses données quand l'ordinateur est éteint.",
+   "reponse": false,
+   "explication": "La RAM est volatile ; le SSD garde les données."
+  },
+  {
+   "id": "vf-0055",
+   "difficulte": 2,
+   "theme": "Matériel",
+   "affirmation": "Un SSD n'a pas de pièce mécanique en mouvement.",
+   "reponse": true,
+   "explication": "Contrairement au disque dur, qui a un plateau tournant."
+  },
+  {
+   "id": "vf-0056",
+   "difficulte": 2,
+   "theme": "Matériel",
+   "affirmation": "Le GPU est conçu pour de nombreux calculs en parallèle.",
+   "reponse": true,
+   "explication": "D'où son usage pour le graphisme et l'IA."
+  },
+  {
+   "id": "vf-0057",
+   "difficulte": 1,
+   "theme": "Matériel",
+   "affirmation": "Le processeur est aussi appelé CPU.",
+   "reponse": true,
+   "explication": "Central Processing Unit."
+  },
+  {
+   "id": "vf-0058",
+   "difficulte": 1,
+   "theme": "Réseau",
+   "affirmation": "Une adresse IPv4 est composée de 4 nombres de 0 à 255.",
+   "reponse": true,
+   "explication": "Par exemple 192.168.1.10."
+  },
+  {
+   "id": "vf-0059",
+   "difficulte": 2,
+   "theme": "Réseau",
+   "affirmation": "Le DNS traduit un nom de domaine en adresse IP.",
+   "reponse": true,
+   "explication": "C'est l'annuaire d'internet."
+  },
+  {
+   "id": "vf-0060",
+   "difficulte": 2,
+   "theme": "Réseau",
+   "affirmation": "Le port par défaut de HTTPS est 80.",
+   "reponse": false,
+   "explication": "HTTP utilise 80, HTTPS 443."
+  },
+  {
+   "id": "vf-0061",
+   "difficulte": 2,
+   "theme": "Réseau",
+   "affirmation": "TCP garantit l'ordre et la livraison des paquets.",
+   "reponse": true,
+   "explication": "UDP ne le garantit pas, mais il est plus rapide."
+  },
+  {
+   "id": "vf-0062",
+   "difficulte": 2,
+   "theme": "Réseau",
+   "affirmation": "Une adresse 192.168.x.x est une adresse privée.",
+   "reponse": true,
+   "explication": "Elle n'est pas routée sur internet."
+  },
+  {
+   "id": "vf-0063",
+   "difficulte": 3,
+   "theme": "Réseau",
+   "affirmation": "Le modèle OSI comporte 7 couches.",
+   "reponse": true,
+   "explication": "De la couche physique à la couche application."
+  },
+  {
+   "id": "vf-0064",
+   "difficulte": 2,
+   "theme": "Réseau",
+   "affirmation": "IPv6 utilise des adresses de 32 bits.",
+   "reponse": false,
+   "explication": "IPv6 utilise 128 bits ; IPv4 en utilise 32."
+  },
+  {
+   "id": "vf-0065",
+   "difficulte": 2,
+   "theme": "Réseau",
+   "affirmation": "Une adresse MAC identifie une carte réseau.",
+   "reponse": true,
+   "explication": "Elle est attribuée au matériel."
+  },
+  {
+   "id": "vf-0066",
+   "difficulte": 2,
+   "theme": "Réseau",
+   "affirmation": "La commande ping teste si une machine répond sur le réseau.",
+   "reponse": true,
+   "explication": "Elle envoie des paquets ICMP."
+  },
+  {
+   "id": "vf-0067",
+   "difficulte": 1,
+   "theme": "Sécurité",
+   "affirmation": "Un bon mot de passe est long et unique pour chaque site.",
+   "reponse": true,
+   "explication": "Un gestionnaire de mots de passe aide beaucoup."
+  },
+  {
+   "id": "vf-0068",
+   "difficulte": 2,
+   "theme": "Sécurité",
+   "affirmation": "Les mots de passe doivent être stockés en clair dans la base.",
+   "reponse": false,
+   "explication": "On stocke un hachage lent et salé (bcrypt, argon2)."
+  },
+  {
+   "id": "vf-0069",
+   "difficulte": 2,
+   "theme": "Sécurité",
+   "affirmation": "Le hachage est réversible si on connaît l'algorithme.",
+   "reponse": false,
+   "explication": "Un hachage est à sens unique ; le chiffrement, lui, est réversible avec la clé."
+  },
+  {
+   "id": "vf-0070",
+   "difficulte": 2,
+   "theme": "Sécurité",
+   "affirmation": "Le phishing consiste à se faire passer pour un service de confiance.",
+   "reponse": true,
+   "explication": "Pour voler des identifiants, le plus souvent par e-mail."
+  },
+  {
+   "id": "vf-0071",
+   "difficulte": 2,
+   "theme": "Sécurité",
+   "affirmation": "L'authentification à deux facteurs ajoute une preuve en plus du mot de passe.",
+   "reponse": true,
+   "explication": "Un code, une clé physique, une appli…"
+  },
+  {
+   "id": "vf-0072",
+   "difficulte": 3,
+   "theme": "Sécurité",
+   "affirmation": "Une clé publique Supabase (anon) peut être mise dans le code du site si la sécurité RLS est active.",
+   "reponse": true,
+   "explication": "Elle est faite pour être publique ; ce sont les règles RLS qui protègent les données."
+  },
+  {
+   "id": "vf-0073",
+   "difficulte": 3,
+   "theme": "Sécurité",
+   "affirmation": "Une clé service_role Supabase peut être mise dans le code du site.",
+   "reponse": false,
+   "explication": "Elle contourne toutes les règles : elle reste côté serveur."
+  },
+  {
+   "id": "vf-0074",
+   "difficulte": 2,
+   "theme": "Sécurité",
+   "affirmation": "Un pare-feu filtre les connexions réseau.",
+   "reponse": true,
+   "explication": "Il autorise ou bloque selon des règles."
+  },
+  {
+   "id": "vf-0075",
+   "difficulte": 2,
+   "theme": "Sécurité",
+   "affirmation": "Le RGPD s'applique aux données personnelles des Européens.",
+   "reponse": true,
+   "explication": "Depuis 2018."
+  },
+  {
+   "id": "vf-0076",
+   "difficulte": 1,
+   "theme": "Git",
+   "affirmation": "git commit envoie les modifications sur GitHub.",
+   "reponse": false,
+   "explication": "commit enregistre en local ; c'est git push qui envoie."
+  },
+  {
+   "id": "vf-0077",
+   "difficulte": 1,
+   "theme": "Git",
+   "affirmation": "git clone copie un dépôt distant sur sa machine.",
+   "reponse": true,
+   "explication": "Avec tout son historique."
+  },
+  {
+   "id": "vf-0078",
+   "difficulte": 2,
+   "theme": "Git",
+   "affirmation": "git pull combine git fetch et git merge.",
+   "reponse": true,
+   "explication": "Il récupère puis fusionne la branche distante."
+  },
+  {
+   "id": "vf-0079",
+   "difficulte": 2,
+   "theme": "Git",
+   "affirmation": "git add prépare des fichiers pour le prochain commit.",
+   "reponse": true,
+   "explication": "Il les met dans la zone de préparation (staging)."
+  },
+  {
+   "id": "vf-0080",
+   "difficulte": 2,
+   "theme": "Git",
+   "affirmation": "Un fichier listé dans .gitignore est quand même suivi par Git.",
+   "reponse": false,
+   "explication": "Il est ignoré, sauf s'il était déjà suivi avant."
+  },
+  {
+   "id": "vf-0081",
+   "difficulte": 2,
+   "theme": "Git",
+   "affirmation": "Une branche permet de travailler sans toucher à main.",
+   "reponse": true,
+   "explication": "On la fusionne ensuite, souvent via une pull request."
+  },
+  {
+   "id": "vf-0082",
+   "difficulte": 3,
+   "theme": "Git",
+   "affirmation": "git rebase réécrit l'historique des commits.",
+   "reponse": true,
+   "explication": "À éviter sur une branche partagée."
+  },
+  {
+   "id": "vf-0083",
+   "difficulte": 2,
+   "theme": "Git",
+   "affirmation": "GitHub Pages peut héberger un site statique gratuitement.",
+   "reponse": true,
+   "explication": "HTML, CSS et JavaScript, sans serveur."
+  },
+  {
+   "id": "vf-0084",
+   "difficulte": 2,
+   "theme": "Outils",
+   "affirmation": "Docker permet d'isoler une application avec ses dépendances.",
+   "reponse": true,
+   "explication": "Dans un conteneur."
+  },
+  {
+   "id": "vf-0085",
+   "difficulte": 2,
+   "theme": "Outils",
+   "affirmation": "npm est le gestionnaire de paquets de Python.",
+   "reponse": false,
+   "explication": "npm est celui de Node.js ; Python utilise pip."
+  },
+  {
+   "id": "vf-0086",
+   "difficulte": 2,
+   "theme": "Outils",
+   "affirmation": "Un linter détecte des erreurs ou mauvaises pratiques sans exécuter le code.",
+   "reponse": true,
+   "explication": "Comme ESLint pour JavaScript."
+  },
+  {
+   "id": "vf-0087",
+   "difficulte": 2,
+   "theme": "Génie logiciel",
+   "affirmation": "Un test unitaire vérifie une petite partie isolée du code.",
+   "reponse": true,
+   "explication": "Souvent une fonction."
+  },
+  {
+   "id": "vf-0088",
+   "difficulte": 2,
+   "theme": "Génie logiciel",
+   "affirmation": "L'intégration continue lance les tests automatiquement à chaque modification.",
+   "reponse": true,
+   "explication": "Avec GitHub Actions, par exemple."
+  },
+  {
+   "id": "vf-0089",
+   "difficulte": 2,
+   "theme": "Génie logiciel",
+   "affirmation": "En Scrum, un sprint dure généralement plusieurs mois.",
+   "reponse": false,
+   "explication": "Un sprint dure en général de 1 à 4 semaines."
+  },
+  {
+   "id": "vf-0090",
+   "difficulte": 2,
+   "theme": "Génie logiciel",
+   "affirmation": "Le principe DRY signifie « Don't Repeat Yourself ».",
+   "reponse": true,
+   "explication": "Éviter de dupliquer le code."
+  },
+  {
+   "id": "vf-0091",
+   "difficulte": 3,
+   "theme": "Génie logiciel",
+   "affirmation": "Le pattern MVC sépare Modèle, Vue et Contrôleur.",
+   "reponse": true,
+   "explication": "Données, affichage et logique de contrôle."
+  },
+  {
+   "id": "vf-0092",
+   "difficulte": 3,
+   "theme": "Génie logiciel",
+   "affirmation": "Le versionnage sémantique 2.1.0 → 3.0.0 signale un changement incompatible.",
+   "reponse": true,
+   "explication": "MAJEUR.MINEUR.CORRECTIF : le majeur change quand l'API casse."
+  },
+  {
+   "id": "vf-0093",
+   "difficulte": 2,
+   "theme": "Génie logiciel",
+   "affirmation": "UML est un langage de programmation.",
+   "reponse": false,
+   "explication": "UML est un langage de modélisation graphique."
+  },
+  {
+   "id": "vf-0094",
+   "difficulte": 2,
+   "theme": "Génie logiciel",
+   "affirmation": "Un diagramme de classes montre les classes et leurs relations.",
+   "reponse": true,
+   "explication": "Attributs, méthodes, héritage, associations."
+  },
+  {
+   "id": "vf-0095",
+   "difficulte": 1,
+   "langage": "js",
+   "affirmation": "Java et JavaScript sont le même langage.",
+   "reponse": false,
+   "explication": "Seul le nom se ressemble."
+  },
+  {
+   "id": "vf-0096",
+   "difficulte": 2,
+   "langage": "js",
+   "affirmation": "En JavaScript, let a une portée de bloc.",
+   "reponse": true,
+   "explication": "var a une portée de fonction."
+  },
+  {
+   "id": "vf-0097",
+   "difficulte": 2,
+   "langage": "js",
+   "affirmation": "En JavaScript, === compare la valeur et le type.",
+   "reponse": true,
+   "explication": "== convertit les types avant de comparer."
+  },
+  {
+   "id": "vf-0098",
+   "difficulte": 2,
+   "langage": "js",
+   "affirmation": "En JavaScript, une fonction async renvoie toujours une promesse.",
+   "reponse": true,
+   "explication": "Même si elle renvoie une simple valeur."
+  },
+  {
+   "id": "vf-0099",
+   "difficulte": 2,
+   "langage": "js",
+   "affirmation": "En JavaScript, un tableau déclaré avec const ne peut pas recevoir de nouvel élément.",
+   "reponse": false,
+   "explication": "const empêche la réaffectation, pas la modification : push fonctionne."
+  },
+  {
+   "id": "vf-0100",
+   "difficulte": 3,
+   "langage": "js",
+   "affirmation": "En JavaScript, NaN === NaN vaut true.",
+   "reponse": false,
+   "explication": "NaN n'est égal à rien, pas même à lui-même. On utilise Number.isNaN."
+  },
+  {
+   "id": "vf-0101",
+   "difficulte": 2,
+   "langage": "js",
+   "affirmation": "En JavaScript, typeof [] vaut \"array\".",
+   "reponse": false,
+   "explication": "Il vaut \"object\" ; on teste avec Array.isArray."
+  },
+  {
+   "id": "vf-0102",
+   "difficulte": 1,
+   "langage": "python",
+   "affirmation": "Python utilise l'indentation pour délimiter les blocs.",
+   "reponse": true,
+   "explication": "Pas d'accolades."
+  },
+  {
+   "id": "vf-0103",
+   "difficulte": 2,
+   "langage": "python",
+   "affirmation": "En Python, une liste est modifiable mais un tuple ne l'est pas.",
+   "reponse": true,
+   "explication": "Le tuple est immuable."
+  },
+  {
+   "id": "vf-0104",
+   "difficulte": 2,
+   "langage": "python",
+   "affirmation": "En Python, les indices commencent à 1.",
+   "reponse": false,
+   "explication": "Ils commencent à 0, comme en JS, Java et C."
+  },
+  {
+   "id": "vf-0105",
+   "difficulte": 2,
+   "langage": "python",
+   "affirmation": "En Python, 10 / 2 renvoie 5.0.",
+   "reponse": true,
+   "explication": "/ renvoie toujours un float en Python 3."
+  },
+  {
+   "id": "vf-0106",
+   "difficulte": 3,
+   "langage": "python",
+   "affirmation": "En Python, les clés d'un dictionnaire doivent être hachables.",
+   "reponse": true,
+   "explication": "Une liste ne peut donc pas être une clé ; un tuple, si."
+  },
+  {
+   "id": "vf-0107",
+   "difficulte": 2,
+   "langage": "python",
+   "affirmation": "En Python, None équivaut à 0.",
+   "reponse": false,
+   "explication": "None est l'absence de valeur ; il est faux, mais différent de 0."
+  },
+  {
+   "id": "vf-0108",
+   "difficulte": 1,
+   "langage": "java",
+   "affirmation": "Java est un langage compilé en bytecode exécuté par la JVM.",
+   "reponse": true,
+   "explication": "D'où « Write once, run anywhere »."
+  },
+  {
+   "id": "vf-0109",
+   "difficulte": 2,
+   "langage": "java",
+   "affirmation": "En Java, une classe peut hériter de plusieurs classes.",
+   "reponse": false,
+   "explication": "L'héritage est simple ; on peut en revanche implémenter plusieurs interfaces."
+  },
+  {
+   "id": "vf-0110",
+   "difficulte": 2,
+   "langage": "java",
+   "affirmation": "En Java, String est un type primitif.",
+   "reponse": false,
+   "explication": "String est une classe ; les primitifs sont int, double, boolean, char…"
+  },
+  {
+   "id": "vf-0111",
+   "difficulte": 2,
+   "langage": "java",
+   "affirmation": "En Java, une méthode static peut être appelée sans créer d'objet.",
+   "reponse": true,
+   "explication": "Comme Math.max(a, b)."
+  },
+  {
+   "id": "vf-0112",
+   "difficulte": 3,
+   "langage": "java",
+   "affirmation": "En Java, une classe abstraite peut être instanciée avec new.",
+   "reponse": false,
+   "explication": "On instancie une de ses sous-classes concrètes."
+  },
+  {
+   "id": "vf-0113",
+   "difficulte": 3,
+   "langage": "java",
+   "affirmation": "En Java, le garbage collector libère automatiquement les objets inutilisés.",
+   "reponse": true,
+   "explication": "Pas de free à faire, contrairement au C."
+  },
+  {
+   "id": "vf-0114",
+   "difficulte": 2,
+   "langage": "java",
+   "affirmation": "En Java, == compare le contenu de deux String.",
+   "reponse": false,
+   "explication": "== compare les références ; equals compare le contenu."
+  },
+  {
+   "id": "vf-0115",
+   "difficulte": 1,
+   "langage": "c",
+   "affirmation": "En C, une chaîne se termine par le caractère \\0.",
+   "reponse": true,
+   "explication": "C'est ainsi que strlen trouve sa fin."
+  },
+  {
+   "id": "vf-0116",
+   "difficulte": 2,
+   "langage": "c",
+   "affirmation": "En C, la mémoire allouée avec malloc est libérée automatiquement.",
+   "reponse": false,
+   "explication": "Il faut appeler free."
+  },
+  {
+   "id": "vf-0117",
+   "difficulte": 2,
+   "langage": "c",
+   "affirmation": "En C, un pointeur contient une adresse mémoire.",
+   "reponse": true,
+   "explication": "* permet d'accéder à la valeur pointée."
+  },
+  {
+   "id": "vf-0118",
+   "difficulte": 3,
+   "langage": "c",
+   "affirmation": "En C, lire hors des limites d'un tableau provoque toujours une erreur claire.",
+   "reponse": false,
+   "explication": "C'est un comportement indéfini : parfois rien de visible, parfois un plantage."
+  },
+  {
+   "id": "vf-0119",
+   "difficulte": 2,
+   "langage": "c",
+   "affirmation": "En C, sizeof(char) vaut toujours 1.",
+   "reponse": true,
+   "explication": "C'est la définition même de l'unité de sizeof."
+  },
+  {
+   "id": "vf-0120",
+   "difficulte": 2,
+   "langage": "sql",
+   "affirmation": "En SQL, les mots-clés comme SELECT sont sensibles à la casse.",
+   "reponse": false,
+   "explication": "select et SELECT fonctionnent ; on les écrit en majuscules par convention."
+  },
+  {
+   "id": "vf-0121",
+   "difficulte": 2,
+   "langage": "sql",
+   "affirmation": "En SQL, COUNT(colonne) ignore les valeurs NULL.",
+   "reponse": true,
+   "explication": "COUNT(*) compte toutes les lignes."
+  },
+  {
+   "id": "vf-0122",
+   "difficulte": 3,
+   "langage": "sql",
+   "affirmation": "En SQL, UNION supprime les doublons, UNION ALL les garde.",
+   "reponse": true,
+   "explication": "UNION ALL est donc plus rapide."
+  },
+  {
+   "id": "vf-0123",
+   "difficulte": 1,
+   "theme": "Culture tech",
+   "affirmation": "Linux est un système d'exploitation libre.",
+   "reponse": true,
+   "explication": "Créé par Linus Torvalds en 1991."
+  },
+  {
+   "id": "vf-0124",
+   "difficulte": 2,
+   "theme": "Culture tech",
+   "affirmation": "Le premier « bug » informatique documenté était un vrai insecte.",
+   "reponse": true,
+   "explication": "Un papillon de nuit dans le Harvard Mark II en 1947."
+  },
+  {
+   "id": "vf-0125",
+   "difficulte": 2,
+   "theme": "Culture tech",
+   "affirmation": "Python doit son nom à un serpent.",
+   "reponse": false,
+   "explication": "Aux Monty Python, groupe d'humoristes britanniques."
+  },
+  {
+   "id": "vf-0126",
+   "difficulte": 2,
+   "theme": "Culture tech",
+   "affirmation": "Le langage C a été créé dans les années 1970 aux laboratoires Bell.",
+   "reponse": true,
+   "explication": "Par Dennis Ritchie."
+  },
+  {
+   "id": "vf-0127",
+   "difficulte": 2,
+   "theme": "Culture tech",
+   "affirmation": "JavaScript a été créé chez Netscape.",
+   "reponse": true,
+   "explication": "Par Brendan Eich en 1995."
+  },
+  {
+   "id": "vf-0128",
+   "difficulte": 3,
+   "theme": "Culture tech",
+   "affirmation": "La loi de Moore prévoit le doublement du nombre de transistors environ tous les deux ans.",
+   "reponse": true,
+   "explication": "Formulée par Gordon Moore, cofondateur d'Intel."
+  },
+  {
+   "id": "vf-0129",
+   "difficulte": 2,
+   "theme": "Culture tech",
+   "affirmation": "Le terme « open source » veut dire que le logiciel est forcément gratuit.",
+   "reponse": false,
+   "explication": "Le code est ouvert ; la plupart le sont gratuitement, mais ce n'est pas la définition."
+  }
+ ]
+}

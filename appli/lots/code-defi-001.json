@@ -1,0 +1,163 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "code-defi",
+ "id": "code-defi-001",
+ "titre": "Défis du jour, lot 1",
+ "elements": [
+  {
+   "id": "de-0001",
+   "difficulte": 1,
+   "langage": "js",
+   "titre": "Inverser un mot",
+   "enonce": "Écris une fonction inverser(mot) qui renvoie le mot à l'envers.",
+   "exemple": "inverser(\"code\") → \"edoc\"",
+   "indice": "Une chaîne peut devenir un tableau avec split(\"\").",
+   "solution": "function inverser(mot) {\n  return mot.split(\"\").reverse().join(\"\");\n}",
+   "explication": "split(\"\") découpe en lettres, reverse() inverse le tableau, join(\"\") recolle."
+  },
+  {
+   "id": "de-0002",
+   "difficulte": 1,
+   "langage": "python",
+   "titre": "Compter les voyelles",
+   "enonce": "Écris compter_voyelles(texte) qui renvoie le nombre de voyelles (a, e, i, o, u, y), majuscules comprises.",
+   "exemple": "compter_voyelles(\"Bonjour\") → 3",
+   "indice": "Passe le texte en minuscules, puis teste chaque lettre avec in.",
+   "solution": "def compter_voyelles(texte):\n    return sum(1 for c in texte.lower() if c in \"aeiouy\")",
+   "explication": "sum compte les 1 produits pour chaque voyelle trouvée."
+  },
+  {
+   "id": "de-0003",
+   "difficulte": 1,
+   "langage": "java",
+   "titre": "FizzBuzz",
+   "enonce": "Affiche les nombres de 1 à 15, mais « Fizz » pour les multiples de 3, « Buzz » pour ceux de 5 et « FizzBuzz » pour ceux de 15.",
+   "exemple": "1 2 Fizz 4 Buzz … 14 FizzBuzz",
+   "indice": "Teste d'abord le cas 15, sinon il est masqué par 3 ou 5.",
+   "solution": "for (int i = 1; i <= 15; i++) {\n  if (i % 15 == 0) System.out.println(\"FizzBuzz\");\n  else if (i % 3 == 0) System.out.println(\"Fizz\");\n  else if (i % 5 == 0) System.out.println(\"Buzz\");\n  else System.out.println(i);\n}",
+   "explication": "L'ordre des tests compte : le plus précis en premier."
+  },
+  {
+   "id": "de-0004",
+   "difficulte": 2,
+   "langage": "python",
+   "titre": "Palindrome",
+   "enonce": "Écris est_palindrome(phrase) qui renvoie True si la phrase se lit pareil dans les deux sens, en ignorant les espaces et la casse.",
+   "exemple": "est_palindrome(\"Esope reste ici et se repose\") → True",
+   "indice": "Garde seulement les lettres en minuscules, puis compare avec [::-1].",
+   "solution": "def est_palindrome(phrase):\n    s = \"\".join(c.lower() for c in phrase if c.isalnum())\n    return s == s[::-1]",
+   "explication": "On nettoie la phrase, puis on la compare à son inverse."
+  },
+  {
+   "id": "de-0005",
+   "difficulte": 2,
+   "langage": "js",
+   "titre": "Mot le plus long",
+   "enonce": "Écris plusLong(phrase) qui renvoie le mot le plus long de la phrase (le premier en cas d'égalité).",
+   "exemple": "plusLong(\"le code du jour\") → \"code\"",
+   "indice": "split(\" \") puis reduce, ou une boucle avec un maximum.",
+   "solution": "function plusLong(phrase) {\n  return phrase.split(\" \").reduce((a, b) => b.length > a.length ? b : a);\n}",
+   "explication": "reduce garde le plus long au fil du tableau ; > strict garde le premier en cas d'égalité."
+  },
+  {
+   "id": "de-0006",
+   "difficulte": 2,
+   "langage": "c",
+   "titre": "Somme des chiffres",
+   "enonce": "Écris int somme_chiffres(int n) qui renvoie la somme des chiffres d'un entier positif.",
+   "exemple": "somme_chiffres(4071) → 12",
+   "indice": "n % 10 donne le dernier chiffre, n / 10 le retire.",
+   "solution": "int somme_chiffres(int n) {\n  int s = 0;\n  while (n > 0) {\n    s += n % 10;\n    n /= 10;\n  }\n  return s;\n}",
+   "explication": "On retire les chiffres un par un en partant de la droite."
+  },
+  {
+   "id": "de-0007",
+   "difficulte": 2,
+   "langage": "sql",
+   "titre": "Meilleur client",
+   "enonce": "Avec les tables clients(id, nom) et commandes(id, client_id, montant), écris la requête qui donne le nom du client ayant le plus gros total de commandes.",
+   "exemple": "nom : « Hugo »",
+   "indice": "Jointure, GROUP BY client, tri décroissant sur SUM, LIMIT 1.",
+   "solution": "SELECT cl.nom\nFROM commandes co\nJOIN clients cl ON cl.id = co.client_id\nGROUP BY cl.id\nORDER BY SUM(co.montant) DESC\nLIMIT 1;",
+   "explication": "On regroupe par client, on trie sur le total, on garde le premier."
+  },
+  {
+   "id": "de-0008",
+   "difficulte": 2,
+   "langage": "python",
+   "titre": "Fréquence des lettres",
+   "enonce": "Écris frequences(mot) qui renvoie un dictionnaire lettre → nombre d'apparitions.",
+   "exemple": "frequences(\"banane\") → {\"b\": 1, \"a\": 2, \"n\": 2, \"e\": 1}",
+   "indice": "dict.get(cle, 0) + 1, ou collections.Counter.",
+   "solution": "def frequences(mot):\n    d = {}\n    for c in mot:\n        d[c] = d.get(c, 0) + 1\n    return d",
+   "explication": "Counter(mot) fait la même chose en une ligne."
+  },
+  {
+   "id": "de-0009",
+   "difficulte": 3,
+   "langage": "js",
+   "titre": "Anagrammes",
+   "enonce": "Écris sontAnagrammes(a, b) qui renvoie true si les deux mots ont exactement les mêmes lettres.",
+   "exemple": "sontAnagrammes(\"chien\", \"niche\") → true",
+   "indice": "Trie les lettres des deux mots et compare.",
+   "solution": "function sontAnagrammes(a, b) {\n  const trier = m => m.toLowerCase().split(\"\").sort().join(\"\");\n  return trier(a) === trier(b);\n}",
+   "explication": "Deux anagrammes donnent la même chaîne une fois leurs lettres triées."
+  },
+  {
+   "id": "de-0010",
+   "difficulte": 3,
+   "langage": "java",
+   "titre": "Nombre premier",
+   "enonce": "Écris static boolean estPremier(int n) qui renvoie true si n est premier.",
+   "exemple": "estPremier(17) → true, estPremier(21) → false",
+   "indice": "Il suffit de tester les diviseurs jusqu'à la racine carrée de n.",
+   "solution": "static boolean estPremier(int n) {\n  if (n < 2) return false;\n  for (int d = 2; d * d <= n; d++) {\n    if (n % d == 0) return false;\n  }\n  return true;\n}",
+   "explication": "Si n a un diviseur, l'un d'eux est au plus √n : la boucle est rapide."
+  },
+  {
+   "id": "de-0011",
+   "difficulte": 3,
+   "langage": "python",
+   "titre": "Parenthèses équilibrées",
+   "enonce": "Écris equilibre(texte) qui renvoie True si les parenthèses, crochets et accolades sont bien équilibrés.",
+   "exemple": "equilibre(\"(a[b]{c})\") → True, equilibre(\"(]\") → False",
+   "indice": "Utilise une pile : on empile les ouvrantes, on dépile à chaque fermante.",
+   "solution": "def equilibre(texte):\n    paires = {\")\": \"(\", \"]\": \"[\", \"}\": \"{\"}\n    pile = []\n    for c in texte:\n        if c in \"([{\":\n            pile.append(c)\n        elif c in paires:\n            if not pile or pile.pop() != paires[c]:\n                return False\n    return not pile",
+   "explication": "La pile doit être vide à la fin, et chaque fermante doit correspondre au sommet."
+  },
+  {
+   "id": "de-0012",
+   "difficulte": 3,
+   "langage": "js",
+   "titre": "Regrouper par catégorie",
+   "enonce": "Écris grouper(produits) qui reçoit [{ nom, categorie }] et renvoie un objet catégorie → liste des noms.",
+   "exemple": "grouper([{nom:\"Clavier\",categorie:\"Info\"},{nom:\"Souris\",categorie:\"Info\"}]) → { Info: [\"Clavier\",\"Souris\"] }",
+   "indice": "reduce avec un objet comme accumulateur.",
+   "solution": "function grouper(produits) {\n  return produits.reduce((acc, p) => {\n    (acc[p.categorie] ??= []).push(p.nom);\n    return acc;\n  }, {});\n}",
+   "explication": "??= crée la liste la première fois qu'on voit la catégorie."
+  },
+  {
+   "id": "de-0013",
+   "difficulte": 2,
+   "langage": "c",
+   "titre": "Inverser un tableau",
+   "enonce": "Écris void inverser(int t[], int n) qui inverse le tableau sur place.",
+   "exemple": "{1, 2, 3, 4} → {4, 3, 2, 1}",
+   "indice": "Échange t[i] et t[n - 1 - i] jusqu'au milieu.",
+   "solution": "void inverser(int t[], int n) {\n  for (int i = 0; i < n / 2; i++) {\n    int tmp = t[i];\n    t[i] = t[n - 1 - i];\n    t[n - 1 - i] = tmp;\n  }\n}",
+   "explication": "On s'arrête au milieu, sinon on remettrait tout dans l'ordre initial."
+  },
+  {
+   "id": "de-0014",
+   "difficulte": 3,
+   "langage": "sql",
+   "titre": "Chantiers sans personne",
+   "enonce": "Avec chantiers(id, nom) et affectations(salarie_id, chantier_id), écris la requête qui liste les chantiers sans aucun salarié affecté.",
+   "exemple": "nom : « Gymnase Sud »",
+   "indice": "LEFT JOIN puis garder les lignes où l'affectation est NULL, ou NOT EXISTS.",
+   "solution": "SELECT c.nom\nFROM chantiers c\nLEFT JOIN affectations a ON a.chantier_id = c.id\nWHERE a.chantier_id IS NULL;",
+   "explication": "Le LEFT JOIN garde tous les chantiers ; ceux sans correspondance ont NULL côté affectations."
+  }
+ ]
+}

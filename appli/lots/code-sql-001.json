@@ -1,0 +1,409 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "code-sql",
+ "id": "code-sql-001",
+ "titre": "SQL express, lot 1",
+ "elements": [
+  {
+   "id": "sq-0001",
+   "langage": "sql",
+   "difficulte": 1,
+   "theme": "Films",
+   "base": "CREATE TABLE films (id INTEGER PRIMARY KEY, titre TEXT, annee INTEGER, genre TEXT, duree INTEGER, note REAL);\nINSERT INTO films VALUES\n(1, 'Inception', 2010, 'SF', 148, 8.8),\n(2, 'Interstellar', 2014, 'SF', 169, 8.7),\n(3, 'Dune', 2021, 'SF', 155, 7.4),\n(4, 'Matrix', 1999, 'SF', 136, 8.7),\n(5, 'Intouchables', 2011, 'Comédie', 112, 8.5),\n(6, 'Le Dîner de cons', 1998, 'Comédie', 80, 7.7),\n(7, 'Parasite', 2019, 'Thriller', 132, 8.6),\n(8, 'Se7en', 1995, 'Thriller', 127, 8.6),\n(9, 'Coco', 2017, 'Animation', 105, 8.4),\n(10, 'Le Voyage de Chihiro', 2001, 'Animation', 125, 8.6);",
+   "consigne": "Les titres de tous les films.",
+   "solution": "SELECT titre FROM films;",
+   "explication": "SELECT choisit les colonnes à afficher."
+  },
+  {
+   "id": "sq-0002",
+   "langage": "sql",
+   "difficulte": 1,
+   "theme": "Films",
+   "base": "CREATE TABLE films (id INTEGER PRIMARY KEY, titre TEXT, annee INTEGER, genre TEXT, duree INTEGER, note REAL);\nINSERT INTO films VALUES\n(1, 'Inception', 2010, 'SF', 148, 8.8),\n(2, 'Interstellar', 2014, 'SF', 169, 8.7),\n(3, 'Dune', 2021, 'SF', 155, 7.4),\n(4, 'Matrix', 1999, 'SF', 136, 8.7),\n(5, 'Intouchables', 2011, 'Comédie', 112, 8.5),\n(6, 'Le Dîner de cons', 1998, 'Comédie', 80, 7.7),\n(7, 'Parasite', 2019, 'Thriller', 132, 8.6),\n(8, 'Se7en', 1995, 'Thriller', 127, 8.6),\n(9, 'Coco', 2017, 'Animation', 105, 8.4),\n(10, 'Le Voyage de Chihiro', 2001, 'Animation', 125, 8.6);",
+   "consigne": "Les titres des films de science-fiction (genre « SF »).",
+   "solution": "SELECT titre FROM films WHERE genre = 'SF';",
+   "explication": "WHERE garde les lignes qui respectent la condition ; les textes vont entre apostrophes."
+  },
+  {
+   "id": "sq-0003",
+   "langage": "sql",
+   "difficulte": 1,
+   "theme": "Films",
+   "base": "CREATE TABLE films (id INTEGER PRIMARY KEY, titre TEXT, annee INTEGER, genre TEXT, duree INTEGER, note REAL);\nINSERT INTO films VALUES\n(1, 'Inception', 2010, 'SF', 148, 8.8),\n(2, 'Interstellar', 2014, 'SF', 169, 8.7),\n(3, 'Dune', 2021, 'SF', 155, 7.4),\n(4, 'Matrix', 1999, 'SF', 136, 8.7),\n(5, 'Intouchables', 2011, 'Comédie', 112, 8.5),\n(6, 'Le Dîner de cons', 1998, 'Comédie', 80, 7.7),\n(7, 'Parasite', 2019, 'Thriller', 132, 8.6),\n(8, 'Se7en', 1995, 'Thriller', 127, 8.6),\n(9, 'Coco', 2017, 'Animation', 105, 8.4),\n(10, 'Le Voyage de Chihiro', 2001, 'Animation', 125, 8.6);",
+   "consigne": "Les titres des films sortis avant 2000.",
+   "solution": "SELECT titre FROM films WHERE annee < 2000;",
+   "explication": "La comparaison < 2000 exclut 2000."
+  },
+  {
+   "id": "sq-0004",
+   "langage": "sql",
+   "difficulte": 1,
+   "theme": "Films",
+   "base": "CREATE TABLE films (id INTEGER PRIMARY KEY, titre TEXT, annee INTEGER, genre TEXT, duree INTEGER, note REAL);\nINSERT INTO films VALUES\n(1, 'Inception', 2010, 'SF', 148, 8.8),\n(2, 'Interstellar', 2014, 'SF', 169, 8.7),\n(3, 'Dune', 2021, 'SF', 155, 7.4),\n(4, 'Matrix', 1999, 'SF', 136, 8.7),\n(5, 'Intouchables', 2011, 'Comédie', 112, 8.5),\n(6, 'Le Dîner de cons', 1998, 'Comédie', 80, 7.7),\n(7, 'Parasite', 2019, 'Thriller', 132, 8.6),\n(8, 'Se7en', 1995, 'Thriller', 127, 8.6),\n(9, 'Coco', 2017, 'Animation', 105, 8.4),\n(10, 'Le Voyage de Chihiro', 2001, 'Animation', 125, 8.6);",
+   "consigne": "Le nombre de films dans la table.",
+   "solution": "SELECT COUNT(*) FROM films;",
+   "explication": "COUNT(*) compte les lignes."
+  },
+  {
+   "id": "sq-0005",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Films",
+   "base": "CREATE TABLE films (id INTEGER PRIMARY KEY, titre TEXT, annee INTEGER, genre TEXT, duree INTEGER, note REAL);\nINSERT INTO films VALUES\n(1, 'Inception', 2010, 'SF', 148, 8.8),\n(2, 'Interstellar', 2014, 'SF', 169, 8.7),\n(3, 'Dune', 2021, 'SF', 155, 7.4),\n(4, 'Matrix', 1999, 'SF', 136, 8.7),\n(5, 'Intouchables', 2011, 'Comédie', 112, 8.5),\n(6, 'Le Dîner de cons', 1998, 'Comédie', 80, 7.7),\n(7, 'Parasite', 2019, 'Thriller', 132, 8.6),\n(8, 'Se7en', 1995, 'Thriller', 127, 8.6),\n(9, 'Coco', 2017, 'Animation', 105, 8.4),\n(10, 'Le Voyage de Chihiro', 2001, 'Animation', 125, 8.6);",
+   "consigne": "Les titres et années des films, du plus récent au plus ancien.",
+   "solution": "SELECT titre, annee FROM films ORDER BY annee DESC;",
+   "explication": "ORDER BY … DESC trie par ordre décroissant."
+  },
+  {
+   "id": "sq-0006",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Films",
+   "base": "CREATE TABLE films (id INTEGER PRIMARY KEY, titre TEXT, annee INTEGER, genre TEXT, duree INTEGER, note REAL);\nINSERT INTO films VALUES\n(1, 'Inception', 2010, 'SF', 148, 8.8),\n(2, 'Interstellar', 2014, 'SF', 169, 8.7),\n(3, 'Dune', 2021, 'SF', 155, 7.4),\n(4, 'Matrix', 1999, 'SF', 136, 8.7),\n(5, 'Intouchables', 2011, 'Comédie', 112, 8.5),\n(6, 'Le Dîner de cons', 1998, 'Comédie', 80, 7.7),\n(7, 'Parasite', 2019, 'Thriller', 132, 8.6),\n(8, 'Se7en', 1995, 'Thriller', 127, 8.6),\n(9, 'Coco', 2017, 'Animation', 105, 8.4),\n(10, 'Le Voyage de Chihiro', 2001, 'Animation', 125, 8.6);",
+   "consigne": "Les 3 films les mieux notés (titre et note), du meilleur au moins bon, puis par titre en cas d'égalité.",
+   "solution": "SELECT titre, note FROM films ORDER BY note DESC, titre LIMIT 3;",
+   "explication": "LIMIT garde les premières lignes après le tri. Ici deux films ont 8,7 : on ajoute titre pour départager."
+  },
+  {
+   "id": "sq-0007",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Films",
+   "base": "CREATE TABLE films (id INTEGER PRIMARY KEY, titre TEXT, annee INTEGER, genre TEXT, duree INTEGER, note REAL);\nINSERT INTO films VALUES\n(1, 'Inception', 2010, 'SF', 148, 8.8),\n(2, 'Interstellar', 2014, 'SF', 169, 8.7),\n(3, 'Dune', 2021, 'SF', 155, 7.4),\n(4, 'Matrix', 1999, 'SF', 136, 8.7),\n(5, 'Intouchables', 2011, 'Comédie', 112, 8.5),\n(6, 'Le Dîner de cons', 1998, 'Comédie', 80, 7.7),\n(7, 'Parasite', 2019, 'Thriller', 132, 8.6),\n(8, 'Se7en', 1995, 'Thriller', 127, 8.6),\n(9, 'Coco', 2017, 'Animation', 105, 8.4),\n(10, 'Le Voyage de Chihiro', 2001, 'Animation', 125, 8.6);",
+   "consigne": "La durée moyenne des films.",
+   "solution": "SELECT AVG(duree) FROM films;",
+   "explication": "AVG calcule la moyenne d'une colonne."
+  },
+  {
+   "id": "sq-0008",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Films",
+   "base": "CREATE TABLE films (id INTEGER PRIMARY KEY, titre TEXT, annee INTEGER, genre TEXT, duree INTEGER, note REAL);\nINSERT INTO films VALUES\n(1, 'Inception', 2010, 'SF', 148, 8.8),\n(2, 'Interstellar', 2014, 'SF', 169, 8.7),\n(3, 'Dune', 2021, 'SF', 155, 7.4),\n(4, 'Matrix', 1999, 'SF', 136, 8.7),\n(5, 'Intouchables', 2011, 'Comédie', 112, 8.5),\n(6, 'Le Dîner de cons', 1998, 'Comédie', 80, 7.7),\n(7, 'Parasite', 2019, 'Thriller', 132, 8.6),\n(8, 'Se7en', 1995, 'Thriller', 127, 8.6),\n(9, 'Coco', 2017, 'Animation', 105, 8.4),\n(10, 'Le Voyage de Chihiro', 2001, 'Animation', 125, 8.6);",
+   "consigne": "Le nombre de films par genre (genre et nombre).",
+   "solution": "SELECT genre, COUNT(*) FROM films GROUP BY genre;",
+   "explication": "GROUP BY regroupe les lignes par genre, COUNT compte dans chaque groupe."
+  },
+  {
+   "id": "sq-0009",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Films",
+   "base": "CREATE TABLE films (id INTEGER PRIMARY KEY, titre TEXT, annee INTEGER, genre TEXT, duree INTEGER, note REAL);\nINSERT INTO films VALUES\n(1, 'Inception', 2010, 'SF', 148, 8.8),\n(2, 'Interstellar', 2014, 'SF', 169, 8.7),\n(3, 'Dune', 2021, 'SF', 155, 7.4),\n(4, 'Matrix', 1999, 'SF', 136, 8.7),\n(5, 'Intouchables', 2011, 'Comédie', 112, 8.5),\n(6, 'Le Dîner de cons', 1998, 'Comédie', 80, 7.7),\n(7, 'Parasite', 2019, 'Thriller', 132, 8.6),\n(8, 'Se7en', 1995, 'Thriller', 127, 8.6),\n(9, 'Coco', 2017, 'Animation', 105, 8.4),\n(10, 'Le Voyage de Chihiro', 2001, 'Animation', 125, 8.6);",
+   "consigne": "Les titres des films qui durent entre 120 et 150 minutes (inclus).",
+   "solution": "SELECT titre FROM films WHERE duree BETWEEN 120 AND 150;",
+   "explication": "BETWEEN inclut les deux bornes."
+  },
+  {
+   "id": "sq-0010",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Films",
+   "base": "CREATE TABLE films (id INTEGER PRIMARY KEY, titre TEXT, annee INTEGER, genre TEXT, duree INTEGER, note REAL);\nINSERT INTO films VALUES\n(1, 'Inception', 2010, 'SF', 148, 8.8),\n(2, 'Interstellar', 2014, 'SF', 169, 8.7),\n(3, 'Dune', 2021, 'SF', 155, 7.4),\n(4, 'Matrix', 1999, 'SF', 136, 8.7),\n(5, 'Intouchables', 2011, 'Comédie', 112, 8.5),\n(6, 'Le Dîner de cons', 1998, 'Comédie', 80, 7.7),\n(7, 'Parasite', 2019, 'Thriller', 132, 8.6),\n(8, 'Se7en', 1995, 'Thriller', 127, 8.6),\n(9, 'Coco', 2017, 'Animation', 105, 8.4),\n(10, 'Le Voyage de Chihiro', 2001, 'Animation', 125, 8.6);",
+   "consigne": "Les titres des films dont le titre commence par « Le ».",
+   "solution": "SELECT titre FROM films WHERE titre LIKE 'Le %';",
+   "explication": "LIKE avec % remplace n'importe quelle suite de caractères. L'espace évite de prendre un titre comme « Lego »."
+  },
+  {
+   "id": "sq-0011",
+   "langage": "sql",
+   "difficulte": 3,
+   "theme": "Films",
+   "base": "CREATE TABLE films (id INTEGER PRIMARY KEY, titre TEXT, annee INTEGER, genre TEXT, duree INTEGER, note REAL);\nINSERT INTO films VALUES\n(1, 'Inception', 2010, 'SF', 148, 8.8),\n(2, 'Interstellar', 2014, 'SF', 169, 8.7),\n(3, 'Dune', 2021, 'SF', 155, 7.4),\n(4, 'Matrix', 1999, 'SF', 136, 8.7),\n(5, 'Intouchables', 2011, 'Comédie', 112, 8.5),\n(6, 'Le Dîner de cons', 1998, 'Comédie', 80, 7.7),\n(7, 'Parasite', 2019, 'Thriller', 132, 8.6),\n(8, 'Se7en', 1995, 'Thriller', 127, 8.6),\n(9, 'Coco', 2017, 'Animation', 105, 8.4),\n(10, 'Le Voyage de Chihiro', 2001, 'Animation', 125, 8.6);",
+   "consigne": "Les genres qui ont au moins 3 films.",
+   "solution": "SELECT genre FROM films GROUP BY genre HAVING COUNT(*) >= 3;",
+   "explication": "HAVING filtre les groupes, après le GROUP BY ; WHERE filtre les lignes avant."
+  },
+  {
+   "id": "sq-0012",
+   "langage": "sql",
+   "difficulte": 3,
+   "theme": "Films",
+   "base": "CREATE TABLE films (id INTEGER PRIMARY KEY, titre TEXT, annee INTEGER, genre TEXT, duree INTEGER, note REAL);\nINSERT INTO films VALUES\n(1, 'Inception', 2010, 'SF', 148, 8.8),\n(2, 'Interstellar', 2014, 'SF', 169, 8.7),\n(3, 'Dune', 2021, 'SF', 155, 7.4),\n(4, 'Matrix', 1999, 'SF', 136, 8.7),\n(5, 'Intouchables', 2011, 'Comédie', 112, 8.5),\n(6, 'Le Dîner de cons', 1998, 'Comédie', 80, 7.7),\n(7, 'Parasite', 2019, 'Thriller', 132, 8.6),\n(8, 'Se7en', 1995, 'Thriller', 127, 8.6),\n(9, 'Coco', 2017, 'Animation', 105, 8.4),\n(10, 'Le Voyage de Chihiro', 2001, 'Animation', 125, 8.6);",
+   "consigne": "Le titre du film le plus long.",
+   "solution": "SELECT titre FROM films WHERE duree = (SELECT MAX(duree) FROM films);",
+   "explication": "La sous-requête trouve la durée maximale, puis on cherche le film qui l'a. ORDER BY duree DESC LIMIT 1 marche aussi."
+  },
+  {
+   "id": "sq-0013",
+   "langage": "sql",
+   "difficulte": 3,
+   "theme": "Films",
+   "base": "CREATE TABLE films (id INTEGER PRIMARY KEY, titre TEXT, annee INTEGER, genre TEXT, duree INTEGER, note REAL);\nINSERT INTO films VALUES\n(1, 'Inception', 2010, 'SF', 148, 8.8),\n(2, 'Interstellar', 2014, 'SF', 169, 8.7),\n(3, 'Dune', 2021, 'SF', 155, 7.4),\n(4, 'Matrix', 1999, 'SF', 136, 8.7),\n(5, 'Intouchables', 2011, 'Comédie', 112, 8.5),\n(6, 'Le Dîner de cons', 1998, 'Comédie', 80, 7.7),\n(7, 'Parasite', 2019, 'Thriller', 132, 8.6),\n(8, 'Se7en', 1995, 'Thriller', 127, 8.6),\n(9, 'Coco', 2017, 'Animation', 105, 8.4),\n(10, 'Le Voyage de Chihiro', 2001, 'Animation', 125, 8.6);",
+   "consigne": "Pour chaque genre, la note moyenne arrondie à 1 décimale, de la meilleure à la moins bonne.",
+   "solution": "SELECT genre, ROUND(AVG(note), 1) AS moyenne FROM films GROUP BY genre ORDER BY moyenne DESC;",
+   "explication": "ROUND(x, 1) arrondit à une décimale ; on peut trier sur un alias."
+  },
+  {
+   "id": "sq-0014",
+   "langage": "sql",
+   "difficulte": 1,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "Le nom et le poste de tous les salariés.",
+   "solution": "SELECT nom, poste FROM salaries;",
+   "explication": "On liste les colonnes voulues, séparées par des virgules."
+  },
+  {
+   "id": "sq-0015",
+   "langage": "sql",
+   "difficulte": 1,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "Les noms des salariés basés à Toulouse.",
+   "solution": "SELECT nom FROM salaries WHERE ville = 'Toulouse';",
+   "explication": "WHERE ville = 'Toulouse' garde uniquement ces lignes."
+  },
+  {
+   "id": "sq-0016",
+   "langage": "sql",
+   "difficulte": 1,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "Les noms des chantiers dont le budget dépasse 1 million.",
+   "solution": "SELECT nom FROM chantiers WHERE budget > 1000000;",
+   "explication": "Les nombres s'écrivent sans espace ni apostrophe."
+  },
+  {
+   "id": "sq-0017",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "Les noms des maçons et des électriciens.",
+   "solution": "SELECT nom FROM salaries WHERE poste IN ('Maçon', 'Électricien');",
+   "explication": "IN (…) évite d'écrire plusieurs OR."
+  },
+  {
+   "id": "sq-0018",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "Le salaire moyen par poste (poste et moyenne).",
+   "solution": "SELECT poste, AVG(salaire) FROM salaries GROUP BY poste;",
+   "explication": "Une ligne par poste grâce au GROUP BY."
+  },
+  {
+   "id": "sq-0019",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "Les noms des salariés qui n'ont pas de chef.",
+   "solution": "SELECT nom FROM salaries WHERE chef_id IS NULL;",
+   "explication": "On teste NULL avec IS NULL : « = NULL » ne marche jamais."
+  },
+  {
+   "id": "sq-0020",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "La somme des budgets de tous les chantiers.",
+   "solution": "SELECT SUM(budget) FROM chantiers;",
+   "explication": "SUM additionne les valeurs d'une colonne."
+  },
+  {
+   "id": "sq-0021",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "Les chantiers qui commencent en 2027 (nom et date de début).",
+   "solution": "SELECT nom, debut FROM chantiers WHERE debut LIKE '2027-%';",
+   "explication": "Les dates sont stockées en texte AAAA-MM-JJ : on peut filtrer avec LIKE, ou avec debut >= '2027-01-01'."
+  },
+  {
+   "id": "sq-0022",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "Le nombre de salariés par ville, de la plus fournie à la moins fournie, puis par nom de ville en cas d'égalité.",
+   "solution": "SELECT ville, COUNT(*) AS nb FROM salaries GROUP BY ville ORDER BY nb DESC, ville;",
+   "explication": "On trie sur le compte ; le second critère départage les égalités."
+  },
+  {
+   "id": "sq-0023",
+   "langage": "sql",
+   "difficulte": 3,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "Le nom de chaque salarié avec le nom du chantier sur lequel il est affecté.",
+   "solution": "SELECT s.nom, c.nom FROM salaries s JOIN affectations a ON a.salarie_id = s.id JOIN chantiers c ON c.id = a.chantier_id;",
+   "explication": "Deux jointures : salariés → affectations → chantiers."
+  },
+  {
+   "id": "sq-0024",
+   "langage": "sql",
+   "difficulte": 3,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "Le total d'heures par chantier (nom du chantier et total).",
+   "solution": "SELECT c.nom, SUM(a.heures) FROM chantiers c JOIN affectations a ON a.chantier_id = c.id GROUP BY c.id;",
+   "explication": "On joint puis on regroupe par chantier."
+  },
+  {
+   "id": "sq-0025",
+   "langage": "sql",
+   "difficulte": 3,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "Les noms des salariés qui ne sont affectés à aucun chantier.",
+   "solution": "SELECT nom FROM salaries WHERE id NOT IN (SELECT salarie_id FROM affectations);",
+   "explication": "NOT IN avec une sous-requête ; un LEFT JOIN … WHERE a.salarie_id IS NULL marche aussi."
+  },
+  {
+   "id": "sq-0026",
+   "langage": "sql",
+   "difficulte": 3,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "Le nom de chaque salarié et le nom de son chef (uniquement ceux qui ont un chef).",
+   "solution": "SELECT s.nom, c.nom FROM salaries s JOIN salaries c ON c.id = s.chef_id;",
+   "explication": "Une auto-jointure : la table est jointe à elle-même avec deux alias."
+  },
+  {
+   "id": "sq-0027",
+   "langage": "sql",
+   "difficulte": 3,
+   "theme": "Chantiers",
+   "base": "CREATE TABLE salaries (id INTEGER PRIMARY KEY, nom TEXT, poste TEXT, ville TEXT, salaire INTEGER, chef_id INTEGER);\nCREATE TABLE chantiers (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, budget INTEGER, debut TEXT);\nCREATE TABLE affectations (salarie_id INTEGER, chantier_id INTEGER, heures INTEGER);\nINSERT INTO salaries VALUES\n(1, 'Durand', 'Chef de chantier', 'Bordeaux', 3400, NULL),\n(2, 'Martin', 'Maçon', 'Bordeaux', 2200, 1),\n(3, 'Bernard', 'Électricien', 'Mérignac', 2500, 1),\n(4, 'Petit', 'Maçon', 'Pessac', 2100, 1),\n(5, 'Robert', 'Chef de chantier', 'Toulouse', 3500, NULL),\n(6, 'Richard', 'Plombier', 'Toulouse', 2400, 5),\n(7, 'Moreau', 'Électricien', 'Toulouse', 2600, 5),\n(8, 'Simon', 'Stagiaire', 'Bordeaux', 600, 1);\nINSERT INTO chantiers VALUES\n(1, 'École Jean-Jaurès', 'Bordeaux', 1200000, '2027-01-10'),\n(2, 'Résidence Les Pins', 'Pessac', 850000, '2026-09-01'),\n(3, 'Gymnase Nord', 'Toulouse', 2000000, '2027-02-15'),\n(4, 'Pont de la Garonne', 'Toulouse', 5000000, '2026-05-20');\nINSERT INTO affectations VALUES\n(1, 1, 120), (2, 1, 150), (3, 1, 80), (4, 2, 140), (2, 2, 30),\n(5, 3, 100), (6, 3, 90), (7, 4, 160), (3, 2, 40);",
+   "consigne": "Les salariés qui gagnent plus que la moyenne (nom et salaire).",
+   "solution": "SELECT nom, salaire FROM salaries WHERE salaire > (SELECT AVG(salaire) FROM salaries);",
+   "explication": "La sous-requête calcule la moyenne une seule fois."
+  },
+  {
+   "id": "sq-0028",
+   "langage": "sql",
+   "difficulte": 1,
+   "theme": "Boutique",
+   "base": "CREATE TABLE clients (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, inscrit TEXT);\nCREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT, prix REAL, stock INTEGER);\nCREATE TABLE commandes (id INTEGER PRIMARY KEY, client_id INTEGER, produit_id INTEGER, quantite INTEGER, date TEXT);\nINSERT INTO clients VALUES\n(1, 'Léa', 'Bordeaux', '2024-03-12'),\n(2, 'Hugo', 'Lyon', '2023-11-02'),\n(3, 'Inès', 'Bordeaux', '2025-01-20'),\n(4, 'Tom', 'Paris', '2024-07-08'),\n(5, 'Nina', 'Lille', '2025-06-30');\nINSERT INTO produits VALUES\n(1, 'Clavier', 'Informatique', 49.9, 12),\n(2, 'Souris', 'Informatique', 19.9, 0),\n(3, 'Écran 27 pouces', 'Informatique', 229.0, 5),\n(4, 'Casque audio', 'Audio', 89.0, 8),\n(5, 'Enceinte', 'Audio', 59.0, 3),\n(6, 'Lampe de bureau', 'Maison', 34.5, 20);\nINSERT INTO commandes VALUES\n(1, 1, 1, 1, '2025-09-01'), (2, 1, 2, 2, '2025-09-01'), (3, 2, 3, 1, '2025-09-15'),\n(4, 3, 4, 1, '2025-10-02'), (5, 4, 1, 3, '2025-10-10'), (6, 1, 6, 1, '2025-11-05'),\n(7, 2, 5, 2, '2025-11-20'), (8, 4, 4, 1, '2025-12-01');",
+   "consigne": "Les noms des produits en rupture de stock.",
+   "solution": "SELECT nom FROM produits WHERE stock = 0;",
+   "explication": "Un stock à 0 signifie rupture."
+  },
+  {
+   "id": "sq-0029",
+   "langage": "sql",
+   "difficulte": 1,
+   "theme": "Boutique",
+   "base": "CREATE TABLE clients (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, inscrit TEXT);\nCREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT, prix REAL, stock INTEGER);\nCREATE TABLE commandes (id INTEGER PRIMARY KEY, client_id INTEGER, produit_id INTEGER, quantite INTEGER, date TEXT);\nINSERT INTO clients VALUES\n(1, 'Léa', 'Bordeaux', '2024-03-12'),\n(2, 'Hugo', 'Lyon', '2023-11-02'),\n(3, 'Inès', 'Bordeaux', '2025-01-20'),\n(4, 'Tom', 'Paris', '2024-07-08'),\n(5, 'Nina', 'Lille', '2025-06-30');\nINSERT INTO produits VALUES\n(1, 'Clavier', 'Informatique', 49.9, 12),\n(2, 'Souris', 'Informatique', 19.9, 0),\n(3, 'Écran 27 pouces', 'Informatique', 229.0, 5),\n(4, 'Casque audio', 'Audio', 89.0, 8),\n(5, 'Enceinte', 'Audio', 59.0, 3),\n(6, 'Lampe de bureau', 'Maison', 34.5, 20);\nINSERT INTO commandes VALUES\n(1, 1, 1, 1, '2025-09-01'), (2, 1, 2, 2, '2025-09-01'), (3, 2, 3, 1, '2025-09-15'),\n(4, 3, 4, 1, '2025-10-02'), (5, 4, 1, 3, '2025-10-10'), (6, 1, 6, 1, '2025-11-05'),\n(7, 2, 5, 2, '2025-11-20'), (8, 4, 4, 1, '2025-12-01');",
+   "consigne": "Les noms des clients de Bordeaux.",
+   "solution": "SELECT nom FROM clients WHERE ville = 'Bordeaux';",
+   "explication": "Filtre simple sur la ville."
+  },
+  {
+   "id": "sq-0030",
+   "langage": "sql",
+   "difficulte": 1,
+   "theme": "Boutique",
+   "base": "CREATE TABLE clients (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, inscrit TEXT);\nCREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT, prix REAL, stock INTEGER);\nCREATE TABLE commandes (id INTEGER PRIMARY KEY, client_id INTEGER, produit_id INTEGER, quantite INTEGER, date TEXT);\nINSERT INTO clients VALUES\n(1, 'Léa', 'Bordeaux', '2024-03-12'),\n(2, 'Hugo', 'Lyon', '2023-11-02'),\n(3, 'Inès', 'Bordeaux', '2025-01-20'),\n(4, 'Tom', 'Paris', '2024-07-08'),\n(5, 'Nina', 'Lille', '2025-06-30');\nINSERT INTO produits VALUES\n(1, 'Clavier', 'Informatique', 49.9, 12),\n(2, 'Souris', 'Informatique', 19.9, 0),\n(3, 'Écran 27 pouces', 'Informatique', 229.0, 5),\n(4, 'Casque audio', 'Audio', 89.0, 8),\n(5, 'Enceinte', 'Audio', 59.0, 3),\n(6, 'Lampe de bureau', 'Maison', 34.5, 20);\nINSERT INTO commandes VALUES\n(1, 1, 1, 1, '2025-09-01'), (2, 1, 2, 2, '2025-09-01'), (3, 2, 3, 1, '2025-09-15'),\n(4, 3, 4, 1, '2025-10-02'), (5, 4, 1, 3, '2025-10-10'), (6, 1, 6, 1, '2025-11-05'),\n(7, 2, 5, 2, '2025-11-20'), (8, 4, 4, 1, '2025-12-01');",
+   "consigne": "Le nom et le prix des produits à moins de 50 €.",
+   "solution": "SELECT nom, prix FROM produits WHERE prix < 50;",
+   "explication": "Les décimales s'écrivent avec un point en SQL."
+  },
+  {
+   "id": "sq-0031",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Boutique",
+   "base": "CREATE TABLE clients (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, inscrit TEXT);\nCREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT, prix REAL, stock INTEGER);\nCREATE TABLE commandes (id INTEGER PRIMARY KEY, client_id INTEGER, produit_id INTEGER, quantite INTEGER, date TEXT);\nINSERT INTO clients VALUES\n(1, 'Léa', 'Bordeaux', '2024-03-12'),\n(2, 'Hugo', 'Lyon', '2023-11-02'),\n(3, 'Inès', 'Bordeaux', '2025-01-20'),\n(4, 'Tom', 'Paris', '2024-07-08'),\n(5, 'Nina', 'Lille', '2025-06-30');\nINSERT INTO produits VALUES\n(1, 'Clavier', 'Informatique', 49.9, 12),\n(2, 'Souris', 'Informatique', 19.9, 0),\n(3, 'Écran 27 pouces', 'Informatique', 229.0, 5),\n(4, 'Casque audio', 'Audio', 89.0, 8),\n(5, 'Enceinte', 'Audio', 59.0, 3),\n(6, 'Lampe de bureau', 'Maison', 34.5, 20);\nINSERT INTO commandes VALUES\n(1, 1, 1, 1, '2025-09-01'), (2, 1, 2, 2, '2025-09-01'), (3, 2, 3, 1, '2025-09-15'),\n(4, 3, 4, 1, '2025-10-02'), (5, 4, 1, 3, '2025-10-10'), (6, 1, 6, 1, '2025-11-05'),\n(7, 2, 5, 2, '2025-11-20'), (8, 4, 4, 1, '2025-12-01');",
+   "consigne": "Les catégories de produits, sans doublon.",
+   "solution": "SELECT DISTINCT categorie FROM produits;",
+   "explication": "DISTINCT supprime les lignes en double."
+  },
+  {
+   "id": "sq-0032",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Boutique",
+   "base": "CREATE TABLE clients (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, inscrit TEXT);\nCREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT, prix REAL, stock INTEGER);\nCREATE TABLE commandes (id INTEGER PRIMARY KEY, client_id INTEGER, produit_id INTEGER, quantite INTEGER, date TEXT);\nINSERT INTO clients VALUES\n(1, 'Léa', 'Bordeaux', '2024-03-12'),\n(2, 'Hugo', 'Lyon', '2023-11-02'),\n(3, 'Inès', 'Bordeaux', '2025-01-20'),\n(4, 'Tom', 'Paris', '2024-07-08'),\n(5, 'Nina', 'Lille', '2025-06-30');\nINSERT INTO produits VALUES\n(1, 'Clavier', 'Informatique', 49.9, 12),\n(2, 'Souris', 'Informatique', 19.9, 0),\n(3, 'Écran 27 pouces', 'Informatique', 229.0, 5),\n(4, 'Casque audio', 'Audio', 89.0, 8),\n(5, 'Enceinte', 'Audio', 59.0, 3),\n(6, 'Lampe de bureau', 'Maison', 34.5, 20);\nINSERT INTO commandes VALUES\n(1, 1, 1, 1, '2025-09-01'), (2, 1, 2, 2, '2025-09-01'), (3, 2, 3, 1, '2025-09-15'),\n(4, 3, 4, 1, '2025-10-02'), (5, 4, 1, 3, '2025-10-10'), (6, 1, 6, 1, '2025-11-05'),\n(7, 2, 5, 2, '2025-11-20'), (8, 4, 4, 1, '2025-12-01');",
+   "consigne": "Le prix le plus bas et le prix le plus haut.",
+   "solution": "SELECT MIN(prix), MAX(prix) FROM produits;",
+   "explication": "MIN et MAX dans la même requête."
+  },
+  {
+   "id": "sq-0033",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Boutique",
+   "base": "CREATE TABLE clients (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, inscrit TEXT);\nCREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT, prix REAL, stock INTEGER);\nCREATE TABLE commandes (id INTEGER PRIMARY KEY, client_id INTEGER, produit_id INTEGER, quantite INTEGER, date TEXT);\nINSERT INTO clients VALUES\n(1, 'Léa', 'Bordeaux', '2024-03-12'),\n(2, 'Hugo', 'Lyon', '2023-11-02'),\n(3, 'Inès', 'Bordeaux', '2025-01-20'),\n(4, 'Tom', 'Paris', '2024-07-08'),\n(5, 'Nina', 'Lille', '2025-06-30');\nINSERT INTO produits VALUES\n(1, 'Clavier', 'Informatique', 49.9, 12),\n(2, 'Souris', 'Informatique', 19.9, 0),\n(3, 'Écran 27 pouces', 'Informatique', 229.0, 5),\n(4, 'Casque audio', 'Audio', 89.0, 8),\n(5, 'Enceinte', 'Audio', 59.0, 3),\n(6, 'Lampe de bureau', 'Maison', 34.5, 20);\nINSERT INTO commandes VALUES\n(1, 1, 1, 1, '2025-09-01'), (2, 1, 2, 2, '2025-09-01'), (3, 2, 3, 1, '2025-09-15'),\n(4, 3, 4, 1, '2025-10-02'), (5, 4, 1, 3, '2025-10-10'), (6, 1, 6, 1, '2025-11-05'),\n(7, 2, 5, 2, '2025-11-20'), (8, 4, 4, 1, '2025-12-01');",
+   "consigne": "Le nombre de commandes par client (id du client et nombre).",
+   "solution": "SELECT client_id, COUNT(*) FROM commandes GROUP BY client_id;",
+   "explication": "On regroupe les commandes par client."
+  },
+  {
+   "id": "sq-0034",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Boutique",
+   "base": "CREATE TABLE clients (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, inscrit TEXT);\nCREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT, prix REAL, stock INTEGER);\nCREATE TABLE commandes (id INTEGER PRIMARY KEY, client_id INTEGER, produit_id INTEGER, quantite INTEGER, date TEXT);\nINSERT INTO clients VALUES\n(1, 'Léa', 'Bordeaux', '2024-03-12'),\n(2, 'Hugo', 'Lyon', '2023-11-02'),\n(3, 'Inès', 'Bordeaux', '2025-01-20'),\n(4, 'Tom', 'Paris', '2024-07-08'),\n(5, 'Nina', 'Lille', '2025-06-30');\nINSERT INTO produits VALUES\n(1, 'Clavier', 'Informatique', 49.9, 12),\n(2, 'Souris', 'Informatique', 19.9, 0),\n(3, 'Écran 27 pouces', 'Informatique', 229.0, 5),\n(4, 'Casque audio', 'Audio', 89.0, 8),\n(5, 'Enceinte', 'Audio', 59.0, 3),\n(6, 'Lampe de bureau', 'Maison', 34.5, 20);\nINSERT INTO commandes VALUES\n(1, 1, 1, 1, '2025-09-01'), (2, 1, 2, 2, '2025-09-01'), (3, 2, 3, 1, '2025-09-15'),\n(4, 3, 4, 1, '2025-10-02'), (5, 4, 1, 3, '2025-10-10'), (6, 1, 6, 1, '2025-11-05'),\n(7, 2, 5, 2, '2025-11-20'), (8, 4, 4, 1, '2025-12-01');",
+   "consigne": "La valeur du stock de chaque produit (nom et prix × stock).",
+   "solution": "SELECT nom, prix * stock FROM produits;",
+   "explication": "On peut calculer directement dans le SELECT."
+  },
+  {
+   "id": "sq-0035",
+   "langage": "sql",
+   "difficulte": 2,
+   "theme": "Boutique",
+   "base": "CREATE TABLE clients (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, inscrit TEXT);\nCREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT, prix REAL, stock INTEGER);\nCREATE TABLE commandes (id INTEGER PRIMARY KEY, client_id INTEGER, produit_id INTEGER, quantite INTEGER, date TEXT);\nINSERT INTO clients VALUES\n(1, 'Léa', 'Bordeaux', '2024-03-12'),\n(2, 'Hugo', 'Lyon', '2023-11-02'),\n(3, 'Inès', 'Bordeaux', '2025-01-20'),\n(4, 'Tom', 'Paris', '2024-07-08'),\n(5, 'Nina', 'Lille', '2025-06-30');\nINSERT INTO produits VALUES\n(1, 'Clavier', 'Informatique', 49.9, 12),\n(2, 'Souris', 'Informatique', 19.9, 0),\n(3, 'Écran 27 pouces', 'Informatique', 229.0, 5),\n(4, 'Casque audio', 'Audio', 89.0, 8),\n(5, 'Enceinte', 'Audio', 59.0, 3),\n(6, 'Lampe de bureau', 'Maison', 34.5, 20);\nINSERT INTO commandes VALUES\n(1, 1, 1, 1, '2025-09-01'), (2, 1, 2, 2, '2025-09-01'), (3, 2, 3, 1, '2025-09-15'),\n(4, 3, 4, 1, '2025-10-02'), (5, 4, 1, 3, '2025-10-10'), (6, 1, 6, 1, '2025-11-05'),\n(7, 2, 5, 2, '2025-11-20'), (8, 4, 4, 1, '2025-12-01');",
+   "consigne": "Les clients inscrits en 2025 (nom et date), du plus ancien au plus récent.",
+   "solution": "SELECT nom, inscrit FROM clients WHERE inscrit >= '2025-01-01' ORDER BY inscrit;",
+   "explication": "Les dates AAAA-MM-JJ se comparent comme du texte."
+  },
+  {
+   "id": "sq-0036",
+   "langage": "sql",
+   "difficulte": 3,
+   "theme": "Boutique",
+   "base": "CREATE TABLE clients (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, inscrit TEXT);\nCREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT, prix REAL, stock INTEGER);\nCREATE TABLE commandes (id INTEGER PRIMARY KEY, client_id INTEGER, produit_id INTEGER, quantite INTEGER, date TEXT);\nINSERT INTO clients VALUES\n(1, 'Léa', 'Bordeaux', '2024-03-12'),\n(2, 'Hugo', 'Lyon', '2023-11-02'),\n(3, 'Inès', 'Bordeaux', '2025-01-20'),\n(4, 'Tom', 'Paris', '2024-07-08'),\n(5, 'Nina', 'Lille', '2025-06-30');\nINSERT INTO produits VALUES\n(1, 'Clavier', 'Informatique', 49.9, 12),\n(2, 'Souris', 'Informatique', 19.9, 0),\n(3, 'Écran 27 pouces', 'Informatique', 229.0, 5),\n(4, 'Casque audio', 'Audio', 89.0, 8),\n(5, 'Enceinte', 'Audio', 59.0, 3),\n(6, 'Lampe de bureau', 'Maison', 34.5, 20);\nINSERT INTO commandes VALUES\n(1, 1, 1, 1, '2025-09-01'), (2, 1, 2, 2, '2025-09-01'), (3, 2, 3, 1, '2025-09-15'),\n(4, 3, 4, 1, '2025-10-02'), (5, 4, 1, 3, '2025-10-10'), (6, 1, 6, 1, '2025-11-05'),\n(7, 2, 5, 2, '2025-11-20'), (8, 4, 4, 1, '2025-12-01');",
+   "consigne": "Le nom de chaque client et le nom des produits qu'il a commandés.",
+   "solution": "SELECT cl.nom, p.nom FROM commandes co JOIN clients cl ON cl.id = co.client_id JOIN produits p ON p.id = co.produit_id;",
+   "explication": "La table commandes relie clients et produits."
+  },
+  {
+   "id": "sq-0037",
+   "langage": "sql",
+   "difficulte": 3,
+   "theme": "Boutique",
+   "base": "CREATE TABLE clients (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, inscrit TEXT);\nCREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT, prix REAL, stock INTEGER);\nCREATE TABLE commandes (id INTEGER PRIMARY KEY, client_id INTEGER, produit_id INTEGER, quantite INTEGER, date TEXT);\nINSERT INTO clients VALUES\n(1, 'Léa', 'Bordeaux', '2024-03-12'),\n(2, 'Hugo', 'Lyon', '2023-11-02'),\n(3, 'Inès', 'Bordeaux', '2025-01-20'),\n(4, 'Tom', 'Paris', '2024-07-08'),\n(5, 'Nina', 'Lille', '2025-06-30');\nINSERT INTO produits VALUES\n(1, 'Clavier', 'Informatique', 49.9, 12),\n(2, 'Souris', 'Informatique', 19.9, 0),\n(3, 'Écran 27 pouces', 'Informatique', 229.0, 5),\n(4, 'Casque audio', 'Audio', 89.0, 8),\n(5, 'Enceinte', 'Audio', 59.0, 3),\n(6, 'Lampe de bureau', 'Maison', 34.5, 20);\nINSERT INTO commandes VALUES\n(1, 1, 1, 1, '2025-09-01'), (2, 1, 2, 2, '2025-09-01'), (3, 2, 3, 1, '2025-09-15'),\n(4, 3, 4, 1, '2025-10-02'), (5, 4, 1, 3, '2025-10-10'), (6, 1, 6, 1, '2025-11-05'),\n(7, 2, 5, 2, '2025-11-20'), (8, 4, 4, 1, '2025-12-01');",
+   "consigne": "Le chiffre d'affaires total (somme de prix × quantité de toutes les commandes).",
+   "solution": "SELECT SUM(p.prix * co.quantite) FROM commandes co JOIN produits p ON p.id = co.produit_id;",
+   "explication": "On a besoin du prix, qui est dans produits : il faut joindre."
+  },
+  {
+   "id": "sq-0038",
+   "langage": "sql",
+   "difficulte": 3,
+   "theme": "Boutique",
+   "base": "CREATE TABLE clients (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, inscrit TEXT);\nCREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT, prix REAL, stock INTEGER);\nCREATE TABLE commandes (id INTEGER PRIMARY KEY, client_id INTEGER, produit_id INTEGER, quantite INTEGER, date TEXT);\nINSERT INTO clients VALUES\n(1, 'Léa', 'Bordeaux', '2024-03-12'),\n(2, 'Hugo', 'Lyon', '2023-11-02'),\n(3, 'Inès', 'Bordeaux', '2025-01-20'),\n(4, 'Tom', 'Paris', '2024-07-08'),\n(5, 'Nina', 'Lille', '2025-06-30');\nINSERT INTO produits VALUES\n(1, 'Clavier', 'Informatique', 49.9, 12),\n(2, 'Souris', 'Informatique', 19.9, 0),\n(3, 'Écran 27 pouces', 'Informatique', 229.0, 5),\n(4, 'Casque audio', 'Audio', 89.0, 8),\n(5, 'Enceinte', 'Audio', 59.0, 3),\n(6, 'Lampe de bureau', 'Maison', 34.5, 20);\nINSERT INTO commandes VALUES\n(1, 1, 1, 1, '2025-09-01'), (2, 1, 2, 2, '2025-09-01'), (3, 2, 3, 1, '2025-09-15'),\n(4, 3, 4, 1, '2025-10-02'), (5, 4, 1, 3, '2025-10-10'), (6, 1, 6, 1, '2025-11-05'),\n(7, 2, 5, 2, '2025-11-20'), (8, 4, 4, 1, '2025-12-01');",
+   "consigne": "Les noms des clients qui n'ont jamais commandé.",
+   "solution": "SELECT nom FROM clients WHERE id NOT IN (SELECT client_id FROM commandes);",
+   "explication": "Ici Nina n'a aucune commande."
+  },
+  {
+   "id": "sq-0039",
+   "langage": "sql",
+   "difficulte": 3,
+   "theme": "Boutique",
+   "base": "CREATE TABLE clients (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, inscrit TEXT);\nCREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT, prix REAL, stock INTEGER);\nCREATE TABLE commandes (id INTEGER PRIMARY KEY, client_id INTEGER, produit_id INTEGER, quantite INTEGER, date TEXT);\nINSERT INTO clients VALUES\n(1, 'Léa', 'Bordeaux', '2024-03-12'),\n(2, 'Hugo', 'Lyon', '2023-11-02'),\n(3, 'Inès', 'Bordeaux', '2025-01-20'),\n(4, 'Tom', 'Paris', '2024-07-08'),\n(5, 'Nina', 'Lille', '2025-06-30');\nINSERT INTO produits VALUES\n(1, 'Clavier', 'Informatique', 49.9, 12),\n(2, 'Souris', 'Informatique', 19.9, 0),\n(3, 'Écran 27 pouces', 'Informatique', 229.0, 5),\n(4, 'Casque audio', 'Audio', 89.0, 8),\n(5, 'Enceinte', 'Audio', 59.0, 3),\n(6, 'Lampe de bureau', 'Maison', 34.5, 20);\nINSERT INTO commandes VALUES\n(1, 1, 1, 1, '2025-09-01'), (2, 1, 2, 2, '2025-09-01'), (3, 2, 3, 1, '2025-09-15'),\n(4, 3, 4, 1, '2025-10-02'), (5, 4, 1, 3, '2025-10-10'), (6, 1, 6, 1, '2025-11-05'),\n(7, 2, 5, 2, '2025-11-20'), (8, 4, 4, 1, '2025-12-01');",
+   "consigne": "Le montant dépensé par client (nom et total), du plus gros au plus petit.",
+   "solution": "SELECT cl.nom, SUM(p.prix * co.quantite) AS total FROM commandes co JOIN clients cl ON cl.id = co.client_id JOIN produits p ON p.id = co.produit_id GROUP BY cl.id ORDER BY total DESC;",
+   "explication": "Jointures, regroupement par client, puis tri sur l'alias."
+  },
+  {
+   "id": "sq-0040",
+   "langage": "sql",
+   "difficulte": 3,
+   "theme": "Boutique",
+   "base": "CREATE TABLE clients (id INTEGER PRIMARY KEY, nom TEXT, ville TEXT, inscrit TEXT);\nCREATE TABLE produits (id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT, prix REAL, stock INTEGER);\nCREATE TABLE commandes (id INTEGER PRIMARY KEY, client_id INTEGER, produit_id INTEGER, quantite INTEGER, date TEXT);\nINSERT INTO clients VALUES\n(1, 'Léa', 'Bordeaux', '2024-03-12'),\n(2, 'Hugo', 'Lyon', '2023-11-02'),\n(3, 'Inès', 'Bordeaux', '2025-01-20'),\n(4, 'Tom', 'Paris', '2024-07-08'),\n(5, 'Nina', 'Lille', '2025-06-30');\nINSERT INTO produits VALUES\n(1, 'Clavier', 'Informatique', 49.9, 12),\n(2, 'Souris', 'Informatique', 19.9, 0),\n(3, 'Écran 27 pouces', 'Informatique', 229.0, 5),\n(4, 'Casque audio', 'Audio', 89.0, 8),\n(5, 'Enceinte', 'Audio', 59.0, 3),\n(6, 'Lampe de bureau', 'Maison', 34.5, 20);\nINSERT INTO commandes VALUES\n(1, 1, 1, 1, '2025-09-01'), (2, 1, 2, 2, '2025-09-01'), (3, 2, 3, 1, '2025-09-15'),\n(4, 3, 4, 1, '2025-10-02'), (5, 4, 1, 3, '2025-10-10'), (6, 1, 6, 1, '2025-11-05'),\n(7, 2, 5, 2, '2025-11-20'), (8, 4, 4, 1, '2025-12-01');",
+   "consigne": "Le produit le plus commandé en quantité totale (nom seulement).",
+   "solution": "SELECT p.nom FROM commandes co JOIN produits p ON p.id = co.produit_id GROUP BY p.id ORDER BY SUM(co.quantite) DESC LIMIT 1;",
+   "explication": "On trie les groupes sur la somme des quantités et on garde le premier."
+  }
+ ]
+}

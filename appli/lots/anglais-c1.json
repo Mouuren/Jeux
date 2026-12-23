@@ -1,0 +1,1717 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "anglais",
+ "id": "anglais-c1",
+ "titre": "Anglais C1",
+ "elements": [
+  {
+   "id": "en-c1-0001",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "acquisition",
+   "fr": "acquisition / rachat"
+  },
+  {
+   "id": "en-c1-0002",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "merger",
+   "fr": "fusion (d'entreprises)"
+  },
+  {
+   "id": "en-c1-0003",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "downsizing",
+   "fr": "réduction des effectifs"
+  },
+  {
+   "id": "en-c1-0004",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "layoff",
+   "fr": "licenciement (économique)"
+  },
+  {
+   "id": "en-c1-0005",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "redundancy",
+   "fr": "licenciement économique"
+  },
+  {
+   "id": "en-c1-0006",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "severance pay",
+   "fr": "indemnité de licenciement"
+  },
+  {
+   "id": "en-c1-0007",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "headhunter",
+   "fr": "chasseur de têtes"
+  },
+  {
+   "id": "en-c1-0008",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "recruitment",
+   "fr": "recrutement"
+  },
+  {
+   "id": "en-c1-0009",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "onboarding",
+   "fr": "intégration (des nouveaux)"
+  },
+  {
+   "id": "en-c1-0010",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "probation period",
+   "fr": "période d'essai"
+  },
+  {
+   "id": "en-c1-0011",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "job description",
+   "fr": "fiche de poste"
+  },
+  {
+   "id": "en-c1-0012",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "workflow",
+   "fr": "flux de travail"
+  },
+  {
+   "id": "en-c1-0013",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "bottleneck",
+   "fr": "goulot d'étranglement"
+  },
+  {
+   "id": "en-c1-0014",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "leverage",
+   "fr": "levier / influence"
+  },
+  {
+   "id": "en-c1-0015",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "incentive",
+   "fr": "incitation / prime"
+  },
+  {
+   "id": "en-c1-0016",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "commitment",
+   "fr": "engagement"
+  },
+  {
+   "id": "en-c1-0017",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "accountability",
+   "fr": "responsabilité (devoir rendre des comptes)"
+  },
+  {
+   "id": "en-c1-0018",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "oversight",
+   "fr": "supervision / oubli"
+  },
+  {
+   "id": "en-c1-0019",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "breakthrough",
+   "fr": "percée / avancée majeure"
+  },
+  {
+   "id": "en-c1-0020",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "setback",
+   "fr": "revers / contretemps"
+  },
+  {
+   "id": "en-c1-0021",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "drawback",
+   "fr": "inconvénient"
+  },
+  {
+   "id": "en-c1-0022",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "shortcoming",
+   "fr": "défaut / lacune"
+  },
+  {
+   "id": "en-c1-0023",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "leeway",
+   "fr": "marge de manœuvre"
+  },
+  {
+   "id": "en-c1-0024",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "trade-off",
+   "fr": "compromis"
+  },
+  {
+   "id": "en-c1-0025",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "consensus",
+   "fr": "consensus"
+  },
+  {
+   "id": "en-c1-0026",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "insight",
+   "fr": "aperçu / compréhension fine"
+  },
+  {
+   "id": "en-c1-0027",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "foresight",
+   "fr": "prévoyance"
+  },
+  {
+   "id": "en-c1-0028",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "hindsight",
+   "fr": "recul (avec le recul)"
+  },
+  {
+   "id": "en-c1-0029",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to streamline",
+   "fr": "rationaliser / simplifier"
+  },
+  {
+   "id": "en-c1-0030",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to outline",
+   "fr": "exposer les grandes lignes"
+  },
+  {
+   "id": "en-c1-0031",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to undertake",
+   "fr": "entreprendre"
+  },
+  {
+   "id": "en-c1-0032",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to uphold",
+   "fr": "maintenir / faire respecter"
+  },
+  {
+   "id": "en-c1-0033",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to enhance",
+   "fr": "améliorer / renforcer"
+  },
+  {
+   "id": "en-c1-0034",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to foster",
+   "fr": "favoriser / encourager"
+  },
+  {
+   "id": "en-c1-0035",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to leverage",
+   "fr": "tirer parti de"
+  },
+  {
+   "id": "en-c1-0036",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to scale up",
+   "fr": "augmenter l'échelle / développer"
+  },
+  {
+   "id": "en-c1-0037",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to phase out",
+   "fr": "supprimer progressivement"
+  },
+  {
+   "id": "en-c1-0038",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to roll out",
+   "fr": "déployer"
+  },
+  {
+   "id": "en-c1-0039",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to iron out",
+   "fr": "aplanir / régler"
+  },
+  {
+   "id": "en-c1-0040",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to spearhead",
+   "fr": "mener / être le fer de lance"
+  },
+  {
+   "id": "en-c1-0041",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to liaise with",
+   "fr": "assurer la liaison avec"
+  },
+  {
+   "id": "en-c1-0042",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to escalate",
+   "fr": "faire remonter / s'aggraver"
+  },
+  {
+   "id": "en-c1-0043",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to allocate",
+   "fr": "allouer / attribuer"
+  },
+  {
+   "id": "en-c1-0044",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to allot",
+   "fr": "attribuer / répartir"
+  },
+  {
+   "id": "en-c1-0045",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to curb",
+   "fr": "freiner / limiter"
+  },
+  {
+   "id": "en-c1-0046",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to hinder",
+   "fr": "entraver / gêner"
+  },
+  {
+   "id": "en-c1-0047",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to impede",
+   "fr": "empêcher / gêner"
+  },
+  {
+   "id": "en-c1-0048",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to mitigate",
+   "fr": "atténuer"
+  },
+  {
+   "id": "en-c1-0049",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to offset",
+   "fr": "compenser"
+  },
+  {
+   "id": "en-c1-0050",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to outweigh",
+   "fr": "l'emporter sur"
+  },
+  {
+   "id": "en-c1-0051",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to underestimate",
+   "fr": "sous-estimer"
+  },
+  {
+   "id": "en-c1-0052",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to overlook",
+   "fr": "négliger / ne pas remarquer"
+  },
+  {
+   "id": "en-c1-0053",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to scrutinise",
+   "fr": "examiner de près"
+  },
+  {
+   "id": "en-c1-0054",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to substantiate",
+   "fr": "étayer / justifier"
+  },
+  {
+   "id": "en-c1-0055",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to endorse",
+   "fr": "soutenir / approuver"
+  },
+  {
+   "id": "en-c1-0056",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to commend",
+   "fr": "féliciter / louer"
+  },
+  {
+   "id": "en-c1-0057",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to convey",
+   "fr": "transmettre / communiquer"
+  },
+  {
+   "id": "en-c1-0058",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to elaborate",
+   "fr": "développer / détailler"
+  },
+  {
+   "id": "en-c1-0059",
+   "niveau": "C1",
+   "theme": "Travail et carrière",
+   "en": "to articulate",
+   "fr": "exprimer clairement"
+  },
+  {
+   "id": "en-c1-0060",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "scalability",
+   "fr": "évolutivité / capacité à monter en charge"
+  },
+  {
+   "id": "en-c1-0061",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "reliability",
+   "fr": "fiabilité"
+  },
+  {
+   "id": "en-c1-0062",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "availability",
+   "fr": "disponibilité"
+  },
+  {
+   "id": "en-c1-0063",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "latency",
+   "fr": "latence"
+  },
+  {
+   "id": "en-c1-0064",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "throughput",
+   "fr": "débit"
+  },
+  {
+   "id": "en-c1-0065",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "bandwidth",
+   "fr": "bande passante"
+  },
+  {
+   "id": "en-c1-0066",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "load balancer",
+   "fr": "répartiteur de charge"
+  },
+  {
+   "id": "en-c1-0067",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "cache",
+   "fr": "cache"
+  },
+  {
+   "id": "en-c1-0068",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "middleware",
+   "fr": "intergiciel / middleware"
+  },
+  {
+   "id": "en-c1-0069",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "endpoint",
+   "fr": "point de terminaison"
+  },
+  {
+   "id": "en-c1-0070",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "payload",
+   "fr": "charge utile"
+  },
+  {
+   "id": "en-c1-0071",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "dependency",
+   "fr": "dépendance"
+  },
+  {
+   "id": "en-c1-0072",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "package manager",
+   "fr": "gestionnaire de paquets"
+  },
+  {
+   "id": "en-c1-0073",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "version control",
+   "fr": "gestion de versions"
+  },
+  {
+   "id": "en-c1-0074",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "continuous integration",
+   "fr": "intégration continue"
+  },
+  {
+   "id": "en-c1-0075",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "pipeline",
+   "fr": "chaîne / pipeline"
+  },
+  {
+   "id": "en-c1-0076",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "rollback",
+   "fr": "retour en arrière / annulation"
+  },
+  {
+   "id": "en-c1-0077",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "hotfix",
+   "fr": "correctif urgent"
+  },
+  {
+   "id": "en-c1-0078",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "patch",
+   "fr": "correctif"
+  },
+  {
+   "id": "en-c1-0079",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "legacy code",
+   "fr": "code hérité / ancien code"
+  },
+  {
+   "id": "en-c1-0080",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "technical debt",
+   "fr": "dette technique"
+  },
+  {
+   "id": "en-c1-0081",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "code review",
+   "fr": "revue de code"
+  },
+  {
+   "id": "en-c1-0082",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "pair programming",
+   "fr": "programmation en binôme"
+  },
+  {
+   "id": "en-c1-0083",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "edge case",
+   "fr": "cas limite"
+  },
+  {
+   "id": "en-c1-0084",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "regression",
+   "fr": "régression"
+  },
+  {
+   "id": "en-c1-0085",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "throttling",
+   "fr": "limitation de débit"
+  },
+  {
+   "id": "en-c1-0086",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "overflow",
+   "fr": "dépassement"
+  },
+  {
+   "id": "en-c1-0087",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "deadlock",
+   "fr": "interblocage"
+  },
+  {
+   "id": "en-c1-0088",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "race condition",
+   "fr": "situation de compétition"
+  },
+  {
+   "id": "en-c1-0089",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "memory leak",
+   "fr": "fuite de mémoire"
+  },
+  {
+   "id": "en-c1-0090",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "garbage collector",
+   "fr": "ramasse-miettes"
+  },
+  {
+   "id": "en-c1-0091",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "recursion",
+   "fr": "récursivité"
+  },
+  {
+   "id": "en-c1-0092",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "concurrency",
+   "fr": "concurrence / exécution simultanée"
+  },
+  {
+   "id": "en-c1-0093",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "thread",
+   "fr": "fil d'exécution / thread"
+  },
+  {
+   "id": "en-c1-0094",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "asynchronous",
+   "fr": "asynchrone"
+  },
+  {
+   "id": "en-c1-0095",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "callback",
+   "fr": "fonction de rappel"
+  },
+  {
+   "id": "en-c1-0096",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "event-driven",
+   "fr": "piloté par les événements"
+  },
+  {
+   "id": "en-c1-0097",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "data breach",
+   "fr": "fuite de données"
+  },
+  {
+   "id": "en-c1-0098",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "firewall",
+   "fr": "pare-feu"
+  },
+  {
+   "id": "en-c1-0099",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "phishing",
+   "fr": "hameçonnage"
+  },
+  {
+   "id": "en-c1-0100",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "malware",
+   "fr": "logiciel malveillant"
+  },
+  {
+   "id": "en-c1-0101",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "two-factor authentication",
+   "fr": "authentification à deux facteurs"
+  },
+  {
+   "id": "en-c1-0102",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "hashing",
+   "fr": "hachage"
+  },
+  {
+   "id": "en-c1-0103",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "to encrypt",
+   "fr": "chiffrer"
+  },
+  {
+   "id": "en-c1-0104",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "to decrypt",
+   "fr": "déchiffrer"
+  },
+  {
+   "id": "en-c1-0105",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "to parse",
+   "fr": "analyser (syntaxiquement)"
+  },
+  {
+   "id": "en-c1-0106",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "to validate",
+   "fr": "valider"
+  },
+  {
+   "id": "en-c1-0107",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "to sanitise",
+   "fr": "assainir / nettoyer (des données)"
+  },
+  {
+   "id": "en-c1-0108",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "to migrate",
+   "fr": "migrer"
+  },
+  {
+   "id": "en-c1-0109",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "to provision",
+   "fr": "provisionner / mettre à disposition"
+  },
+  {
+   "id": "en-c1-0110",
+   "niveau": "C1",
+   "theme": "Informatique avancée",
+   "en": "to deprecate",
+   "fr": "déprécier / rendre obsolète"
+  },
+  {
+   "id": "en-c1-0111",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "assumption",
+   "fr": "hypothèse / supposition"
+  },
+  {
+   "id": "en-c1-0112",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "premise",
+   "fr": "prémisse"
+  },
+  {
+   "id": "en-c1-0113",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "stance",
+   "fr": "position"
+  },
+  {
+   "id": "en-c1-0114",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "viewpoint",
+   "fr": "point de vue"
+  },
+  {
+   "id": "en-c1-0115",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "controversy",
+   "fr": "controverse"
+  },
+  {
+   "id": "en-c1-0116",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "dilemma",
+   "fr": "dilemme"
+  },
+  {
+   "id": "en-c1-0117",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "paradox",
+   "fr": "paradoxe"
+  },
+  {
+   "id": "en-c1-0118",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "nuance",
+   "fr": "nuance"
+  },
+  {
+   "id": "en-c1-0119",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "consequence",
+   "fr": "conséquence"
+  },
+  {
+   "id": "en-c1-0120",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "implication",
+   "fr": "implication / conséquence"
+  },
+  {
+   "id": "en-c1-0121",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "rationale",
+   "fr": "justification / raisonnement"
+  },
+  {
+   "id": "en-c1-0122",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "underlying cause",
+   "fr": "cause profonde"
+  },
+  {
+   "id": "en-c1-0123",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to concede",
+   "fr": "concéder"
+  },
+  {
+   "id": "en-c1-0124",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to contend",
+   "fr": "soutenir / affirmer"
+  },
+  {
+   "id": "en-c1-0125",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to dismiss",
+   "fr": "rejeter / écarter"
+  },
+  {
+   "id": "en-c1-0126",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to dispute",
+   "fr": "contester"
+  },
+  {
+   "id": "en-c1-0127",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to refute",
+   "fr": "réfuter"
+  },
+  {
+   "id": "en-c1-0128",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to reinforce",
+   "fr": "renforcer"
+  },
+  {
+   "id": "en-c1-0129",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to highlight",
+   "fr": "mettre en évidence"
+  },
+  {
+   "id": "en-c1-0130",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to illustrate",
+   "fr": "illustrer"
+  },
+  {
+   "id": "en-c1-0131",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to infer",
+   "fr": "déduire"
+  },
+  {
+   "id": "en-c1-0132",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to question",
+   "fr": "remettre en question"
+  },
+  {
+   "id": "en-c1-0133",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to weigh up",
+   "fr": "peser (le pour et le contre)"
+  },
+  {
+   "id": "en-c1-0134",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to take into account",
+   "fr": "prendre en compte"
+  },
+  {
+   "id": "en-c1-0135",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to account for",
+   "fr": "expliquer / représenter"
+  },
+  {
+   "id": "en-c1-0136",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to shed light on",
+   "fr": "éclairer"
+  },
+  {
+   "id": "en-c1-0137",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to bear in mind",
+   "fr": "garder à l'esprit"
+  },
+  {
+   "id": "en-c1-0138",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to draw a conclusion",
+   "fr": "tirer une conclusion"
+  },
+  {
+   "id": "en-c1-0139",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "on the other hand",
+   "fr": "d'un autre côté / en revanche"
+  },
+  {
+   "id": "en-c1-0140",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "in the long run",
+   "fr": "à long terme"
+  },
+  {
+   "id": "en-c1-0141",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "by and large",
+   "fr": "dans l'ensemble"
+  },
+  {
+   "id": "en-c1-0142",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "to a certain extent",
+   "fr": "dans une certaine mesure"
+  },
+  {
+   "id": "en-c1-0143",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "as a matter of fact",
+   "fr": "en fait / à vrai dire"
+  },
+  {
+   "id": "en-c1-0144",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "in terms of",
+   "fr": "en termes de / sur le plan de"
+  },
+  {
+   "id": "en-c1-0145",
+   "niveau": "C1",
+   "theme": "Débat et nuances",
+   "en": "with regard to",
+   "fr": "en ce qui concerne"
+  },
+  {
+   "id": "en-c1-0146",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "assertive",
+   "fr": "affirmé / sûr de soi"
+  },
+  {
+   "id": "en-c1-0147",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "conscientious",
+   "fr": "consciencieux"
+  },
+  {
+   "id": "en-c1-0148",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "resourceful",
+   "fr": "débrouillard / ingénieux"
+  },
+  {
+   "id": "en-c1-0149",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "meticulous",
+   "fr": "méticuleux"
+  },
+  {
+   "id": "en-c1-0150",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "straightforward",
+   "fr": "direct / simple"
+  },
+  {
+   "id": "en-c1-0151",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "open-minded",
+   "fr": "ouvert d'esprit"
+  },
+  {
+   "id": "en-c1-0152",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "narrow-minded",
+   "fr": "borné / étroit d'esprit"
+  },
+  {
+   "id": "en-c1-0153",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "stubborn",
+   "fr": "têtu"
+  },
+  {
+   "id": "en-c1-0154",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "arrogant",
+   "fr": "arrogant"
+  },
+  {
+   "id": "en-c1-0155",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "humble",
+   "fr": "humble / modeste"
+  },
+  {
+   "id": "en-c1-0156",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "cautious",
+   "fr": "prudent"
+  },
+  {
+   "id": "en-c1-0157",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "reckless",
+   "fr": "imprudent / téméraire"
+  },
+  {
+   "id": "en-c1-0158",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "sceptical",
+   "fr": "sceptique"
+  },
+  {
+   "id": "en-c1-0159",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "naive",
+   "fr": "naïf"
+  },
+  {
+   "id": "en-c1-0160",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "resilient",
+   "fr": "résilient"
+  },
+  {
+   "id": "en-c1-0161",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "diligent",
+   "fr": "assidu / appliqué"
+  },
+  {
+   "id": "en-c1-0162",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "tactful",
+   "fr": "plein de tact"
+  },
+  {
+   "id": "en-c1-0163",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "outspoken",
+   "fr": "franc / qui dit ce qu'il pense"
+  },
+  {
+   "id": "en-c1-0164",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "dedicated",
+   "fr": "dévoué / investi"
+  },
+  {
+   "id": "en-c1-0165",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "complacent",
+   "fr": "suffisant / trop satisfait"
+  },
+  {
+   "id": "en-c1-0166",
+   "niveau": "C1",
+   "theme": "Caractère et comportement",
+   "en": "indifferent",
+   "fr": "indifférent"
+  },
+  {
+   "id": "en-c1-0167",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to abolish",
+   "fr": "abolir"
+  },
+  {
+   "id": "en-c1-0168",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to accomplish",
+   "fr": "accomplir"
+  },
+  {
+   "id": "en-c1-0169",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to accumulate",
+   "fr": "accumuler"
+  },
+  {
+   "id": "en-c1-0170",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to alter",
+   "fr": "modifier"
+  },
+  {
+   "id": "en-c1-0171",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to attain",
+   "fr": "atteindre"
+  },
+  {
+   "id": "en-c1-0172",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to compel",
+   "fr": "contraindre"
+  },
+  {
+   "id": "en-c1-0173",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to comprise",
+   "fr": "comprendre / se composer de"
+  },
+  {
+   "id": "en-c1-0174",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to deteriorate",
+   "fr": "se détériorer"
+  },
+  {
+   "id": "en-c1-0175",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to diminish",
+   "fr": "diminuer"
+  },
+  {
+   "id": "en-c1-0176",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to discard",
+   "fr": "jeter / écarter"
+  },
+  {
+   "id": "en-c1-0177",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to embrace",
+   "fr": "adopter / embrasser"
+  },
+  {
+   "id": "en-c1-0178",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to exploit",
+   "fr": "exploiter"
+  },
+  {
+   "id": "en-c1-0179",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to facilitate",
+   "fr": "faciliter"
+  },
+  {
+   "id": "en-c1-0180",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to fulfil",
+   "fr": "remplir / réaliser"
+  },
+  {
+   "id": "en-c1-0181",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to hamper",
+   "fr": "entraver"
+  },
+  {
+   "id": "en-c1-0182",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to inhibit",
+   "fr": "inhiber / freiner"
+  },
+  {
+   "id": "en-c1-0183",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to integrate",
+   "fr": "intégrer"
+  },
+  {
+   "id": "en-c1-0184",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to perceive",
+   "fr": "percevoir"
+  },
+  {
+   "id": "en-c1-0185",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to persist",
+   "fr": "persister"
+  },
+  {
+   "id": "en-c1-0186",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to prevail",
+   "fr": "l'emporter / prédominer"
+  },
+  {
+   "id": "en-c1-0187",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to retain",
+   "fr": "conserver / retenir"
+  },
+  {
+   "id": "en-c1-0188",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to soar",
+   "fr": "monter en flèche"
+  },
+  {
+   "id": "en-c1-0189",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to plummet",
+   "fr": "chuter / s'effondrer"
+  },
+  {
+   "id": "en-c1-0190",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to stem from",
+   "fr": "provenir de / découler de"
+  },
+  {
+   "id": "en-c1-0191",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to sustain",
+   "fr": "soutenir / maintenir"
+  },
+  {
+   "id": "en-c1-0192",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to undergo",
+   "fr": "subir"
+  },
+  {
+   "id": "en-c1-0193",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to yield",
+   "fr": "produire / céder"
+  },
+  {
+   "id": "en-c1-0194",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to put forward",
+   "fr": "avancer / proposer"
+  },
+  {
+   "id": "en-c1-0195",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to come across",
+   "fr": "tomber sur / donner l'impression"
+  },
+  {
+   "id": "en-c1-0196",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to fall through",
+   "fr": "tomber à l'eau"
+  },
+  {
+   "id": "en-c1-0197",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to live up to",
+   "fr": "être à la hauteur de"
+  },
+  {
+   "id": "en-c1-0198",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to stand out",
+   "fr": "se démarquer"
+  },
+  {
+   "id": "en-c1-0199",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to back down",
+   "fr": "céder / faire marche arrière"
+  },
+  {
+   "id": "en-c1-0200",
+   "niveau": "C1",
+   "theme": "Verbes et expressions",
+   "en": "to brush up on",
+   "fr": "se remettre à niveau en"
+  },
+  {
+   "id": "en-c1-0201",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "adverse",
+   "fr": "défavorable / négatif"
+  },
+  {
+   "id": "en-c1-0202",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "arbitrary",
+   "fr": "arbitraire"
+  },
+  {
+   "id": "en-c1-0203",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "coherent",
+   "fr": "cohérent"
+  },
+  {
+   "id": "en-c1-0204",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "comprehensive",
+   "fr": "complet / exhaustif"
+  },
+  {
+   "id": "en-c1-0205",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "compulsory",
+   "fr": "obligatoire"
+  },
+  {
+   "id": "en-c1-0206",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "conceivable",
+   "fr": "concevable"
+  },
+  {
+   "id": "en-c1-0207",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "considerable",
+   "fr": "considérable"
+  },
+  {
+   "id": "en-c1-0208",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "contemporary",
+   "fr": "contemporain"
+  },
+  {
+   "id": "en-c1-0209",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "controversial",
+   "fr": "controversé"
+  },
+  {
+   "id": "en-c1-0210",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "deliberate",
+   "fr": "délibéré / intentionnel"
+  },
+  {
+   "id": "en-c1-0211",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "detrimental",
+   "fr": "nuisible / préjudiciable"
+  },
+  {
+   "id": "en-c1-0212",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "distinct",
+   "fr": "distinct / net"
+  },
+  {
+   "id": "en-c1-0213",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "explicit",
+   "fr": "explicite"
+  },
+  {
+   "id": "en-c1-0214",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "implicit",
+   "fr": "implicite"
+  },
+  {
+   "id": "en-c1-0215",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "feasible",
+   "fr": "faisable / réalisable"
+  },
+  {
+   "id": "en-c1-0216",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "fundamental",
+   "fr": "fondamental"
+  },
+  {
+   "id": "en-c1-0217",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "inherent",
+   "fr": "inhérent"
+  },
+  {
+   "id": "en-c1-0218",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "mandatory",
+   "fr": "obligatoire"
+  },
+  {
+   "id": "en-c1-0219",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "marginal",
+   "fr": "marginal"
+  },
+  {
+   "id": "en-c1-0220",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "notable",
+   "fr": "notable / remarquable"
+  },
+  {
+   "id": "en-c1-0221",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "plausible",
+   "fr": "plausible"
+  },
+  {
+   "id": "en-c1-0222",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "predominant",
+   "fr": "prédominant"
+  },
+  {
+   "id": "en-c1-0223",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "prevalent",
+   "fr": "répandu / courant"
+  },
+  {
+   "id": "en-c1-0224",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "profound",
+   "fr": "profond"
+  },
+  {
+   "id": "en-c1-0225",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "redundant",
+   "fr": "superflu / redondant"
+  },
+  {
+   "id": "en-c1-0226",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "robust",
+   "fr": "robuste / solide"
+  },
+  {
+   "id": "en-c1-0227",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "seamless",
+   "fr": "fluide / sans accroc"
+  },
+  {
+   "id": "en-c1-0228",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "substantial",
+   "fr": "substantiel / considérable"
+  },
+  {
+   "id": "en-c1-0229",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "tedious",
+   "fr": "fastidieux"
+  },
+  {
+   "id": "en-c1-0230",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "thorough",
+   "fr": "minutieux / approfondi"
+  },
+  {
+   "id": "en-c1-0231",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "unprecedented",
+   "fr": "sans précédent"
+  },
+  {
+   "id": "en-c1-0232",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "viable",
+   "fr": "viable"
+  },
+  {
+   "id": "en-c1-0233",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "arguably",
+   "fr": "sans doute / on peut dire que"
+  },
+  {
+   "id": "en-c1-0234",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "consequently",
+   "fr": "par conséquent"
+  },
+  {
+   "id": "en-c1-0235",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "hence",
+   "fr": "d'où / donc"
+  },
+  {
+   "id": "en-c1-0236",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "inevitably",
+   "fr": "inévitablement"
+  },
+  {
+   "id": "en-c1-0237",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "likewise",
+   "fr": "de même"
+  },
+  {
+   "id": "en-c1-0238",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "notably",
+   "fr": "notamment"
+  },
+  {
+   "id": "en-c1-0239",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "predominantly",
+   "fr": "principalement"
+  },
+  {
+   "id": "en-c1-0240",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "presumably",
+   "fr": "vraisemblablement"
+  },
+  {
+   "id": "en-c1-0241",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "readily",
+   "fr": "facilement / volontiers"
+  },
+  {
+   "id": "en-c1-0242",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "thereby",
+   "fr": "ainsi / de ce fait"
+  },
+  {
+   "id": "en-c1-0243",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "ultimately",
+   "fr": "en fin de compte"
+  },
+  {
+   "id": "en-c1-0244",
+   "niveau": "C1",
+   "theme": "Adjectifs et adverbes",
+   "en": "virtually",
+   "fr": "pratiquement / quasiment"
+  }
+ ]
+}

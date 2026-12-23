@@ -1,0 +1,4293 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "culture",
+ "id": "culture-003",
+ "titre": "Culture G, lot 3",
+ "elements": [
+  {
+   "id": "cg-0623",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quel roi de France a été surnommé « le Bien-Aimé » ?",
+   "choix": [
+    "Louis XVI",
+    "Henri IV",
+    "Louis XIV",
+    "Louis XV"
+   ],
+   "reponse": 3,
+   "explication": "Son règne dure de 1715 à 1774."
+  },
+  {
+   "id": "cg-0624",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quelle reine d'Angleterre a régné de 1558 à 1603 ?",
+   "choix": [
+    "Marie Stuart",
+    "Élisabeth Ire",
+    "Victoria",
+    "Anne Boleyn"
+   ],
+   "reponse": 1,
+   "explication": "Son règne est appelé l'âge d'or élisabéthain."
+  },
+  {
+   "id": "cg-0625",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quelle reine britannique a régné de 1837 à 1901 ?",
+   "choix": [
+    "Victoria",
+    "Élisabeth II",
+    "Marie II",
+    "Anne"
+   ],
+   "reponse": 0,
+   "explication": "Elle a donné son nom à l'époque victorienne."
+  },
+  {
+   "id": "cg-0626",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quel empereur français a perdu la guerre de 1870 contre la Prusse ?",
+   "choix": [
+    "Napoléon III",
+    "Napoléon Ier",
+    "Louis-Philippe",
+    "Charles X"
+   ],
+   "reponse": 0,
+   "explication": "Il est fait prisonnier à Sedan."
+  },
+  {
+   "id": "cg-0627",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quel mouvement insurrectionnel a gouverné Paris au printemps 1871 ?",
+   "choix": [
+    "Les Chouans",
+    "La Fronde",
+    "La Ligue",
+    "La Commune de Paris"
+   ],
+   "reponse": 3,
+   "explication": "Il est écrasé lors de la « semaine sanglante » en mai."
+  },
+  {
+   "id": "cg-0628",
+   "difficulte": 3,
+   "theme": "Histoire",
+   "question": "Quel événement de 1572 a vu le massacre de protestants à Paris ?",
+   "choix": [
+    "La Journée des barricades",
+    "Les Vêpres siciliennes",
+    "La Fronde",
+    "La Saint-Barthélemy"
+   ],
+   "reponse": 3,
+   "explication": "Il commence dans la nuit du 23 au 24 août 1572."
+  },
+  {
+   "id": "cg-0629",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quel roi de France a été fait prisonnier à Pavie en 1525 ?",
+   "choix": [
+    "François Ier",
+    "Henri II",
+    "Charles VIII",
+    "Louis XII"
+   ],
+   "reponse": 0,
+   "explication": "Il est emmené à Madrid par Charles Quint."
+  },
+  {
+   "id": "cg-0630",
+   "difficulte": 3,
+   "theme": "Histoire",
+   "question": "Quel empereur a régné sur un immense empire « sur lequel le soleil ne se couche jamais » au XVIe siècle ?",
+   "choix": [
+    "Soliman le Magnifique",
+    "Charles Quint",
+    "Pierre le Grand",
+    "Philippe II"
+   ],
+   "reponse": 1,
+   "explication": "Il régnait sur l'Espagne, l'Empire germanique et les Amériques."
+  },
+  {
+   "id": "cg-0631",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quel sultan ottoman a pris Constantinople en 1453 ?",
+   "choix": [
+    "Sélim Ier",
+    "Soliman le Magnifique",
+    "Mehmed II",
+    "Osman Ier"
+   ],
+   "reponse": 2,
+   "explication": "Cette date marque souvent la fin du Moyen Âge."
+  },
+  {
+   "id": "cg-0632",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quelle période suit le Moyen Âge en Europe ?",
+   "choix": [
+    "La Révolution industrielle",
+    "La Préhistoire",
+    "L'Antiquité",
+    "La Renaissance"
+   ],
+   "reponse": 3,
+   "explication": "Elle commence en Italie au XVe siècle."
+  },
+  {
+   "id": "cg-0633",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quel tsar a fondé Saint-Pétersbourg ?",
+   "choix": [
+    "Nicolas II",
+    "Ivan le Terrible",
+    "Pierre le Grand",
+    "Alexandre Ier"
+   ],
+   "reponse": 2,
+   "explication": "La ville est fondée en 1703."
+  },
+  {
+   "id": "cg-0634",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quel dernier tsar de Russie a été exécuté en 1918 avec sa famille ?",
+   "choix": [
+    "Pierre III",
+    "Alexandre III",
+    "Alexandre II",
+    "Nicolas II"
+   ],
+   "reponse": 3,
+   "explication": "La famille Romanov est fusillée à Iekaterinbourg."
+  },
+  {
+   "id": "cg-0635",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quel dirigeant soviétique a lancé la perestroïka ?",
+   "choix": [
+    "Nikita Khrouchtchev",
+    "Leonid Brejnev",
+    "Boris Eltsine",
+    "Mikhaïl Gorbatchev"
+   ],
+   "reponse": 3,
+   "explication": "Il reçoit le prix Nobel de la paix en 1990."
+  },
+  {
+   "id": "cg-0636",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quel président américain a aboli l'esclavage pendant la guerre de Sécession ?",
+   "choix": [
+    "George Washington",
+    "Ulysses Grant",
+    "Abraham Lincoln",
+    "Andrew Johnson"
+   ],
+   "reponse": 2,
+   "explication": "Le 13e amendement est adopté en 1865."
+  },
+  {
+   "id": "cg-0637",
+   "difficulte": 3,
+   "theme": "Histoire",
+   "question": "Quelle crise de 1962 a failli déclencher une guerre nucléaire ?",
+   "choix": [
+    "La crise des missiles de Cuba",
+    "Le blocus de Berlin",
+    "La crise de Suez",
+    "La guerre du Vietnam"
+   ],
+   "reponse": 0,
+   "explication": "Elle dure treize jours en octobre 1962."
+  },
+  {
+   "id": "cg-0638",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "En quelle année le mur de Berlin a-t-il été construit ?",
+   "choix": [
+    "1953",
+    "1968",
+    "1949",
+    "1961"
+   ],
+   "reponse": 3,
+   "explication": "Il tombe en 1989, 28 ans plus tard."
+  },
+  {
+   "id": "cg-0639",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quel accord de 1957 crée la Communauté économique européenne ?",
+   "choix": [
+    "Le traité de Paris",
+    "Le traité de Rome",
+    "Le traité de Maastricht",
+    "Le traité de Lisbonne"
+   ],
+   "reponse": 1,
+   "explication": "Signé par six pays dont la France et l'Allemagne."
+  },
+  {
+   "id": "cg-0640",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quelle femme a été la première Première ministre en France ?",
+   "choix": [
+    "Simone Veil",
+    "Ségolène Royal",
+    "Élisabeth Borne",
+    "Édith Cresson"
+   ],
+   "reponse": 3,
+   "explication": "Elle est nommée en 1991."
+  },
+  {
+   "id": "cg-0641",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quelle ministre a porté la loi autorisant l'IVG en France en 1975 ?",
+   "choix": [
+    "Élisabeth Badinter",
+    "Françoise Giroud",
+    "Simone Veil",
+    "Gisèle Halimi"
+   ],
+   "reponse": 2,
+   "explication": "La loi est votée fin 1974 et promulguée en janvier 1975."
+  },
+  {
+   "id": "cg-0642",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quel président a dirigé la France de 1981 à 1995 ?",
+   "choix": [
+    "Georges Pompidou",
+    "Valéry Giscard d'Estaing",
+    "Jacques Chirac",
+    "François Mitterrand"
+   ],
+   "reponse": 3,
+   "explication": "Il a fait deux septennats."
+  },
+  {
+   "id": "cg-0643",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Comment s'appelait le grand port romain de Gaule, aujourd'hui Lyon ?",
+   "choix": [
+    "Lutèce",
+    "Lugdunum",
+    "Massalia",
+    "Burdigala"
+   ],
+   "reponse": 1,
+   "explication": "Lutèce est Paris, Massalia Marseille, Burdigala Bordeaux."
+  },
+  {
+   "id": "cg-0644",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Comment s'appelait Paris dans l'Antiquité ?",
+   "choix": [
+    "Burdigala",
+    "Nemausus",
+    "Lugdunum",
+    "Lutèce"
+   ],
+   "reponse": 3,
+   "explication": "Le peuple gaulois local s'appelait les Parisii."
+  },
+  {
+   "id": "cg-0645",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Comment s'appelait Bordeaux dans l'Antiquité ?",
+   "choix": [
+    "Lugdunum",
+    "Lutèce",
+    "Burdigala",
+    "Tolosa"
+   ],
+   "reponse": 2,
+   "explication": "Le peuple local était celui des Bituriges Vivisques."
+  },
+  {
+   "id": "cg-0646",
+   "difficulte": 3,
+   "theme": "Histoire",
+   "question": "Quelle dynastie de rois a précédé les Capétiens en France ?",
+   "choix": [
+    "Les Mérovingiens",
+    "Les Valois",
+    "Les Carolingiens",
+    "Les Bourbons"
+   ],
+   "reponse": 2,
+   "explication": "Hugues Capet est élu roi en 987."
+  },
+  {
+   "id": "cg-0647",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Qui était Vercingétorix ?",
+   "choix": [
+    "Un empereur romain",
+    "Un chef gaulois",
+    "Un druide breton",
+    "Un roi franc"
+   ],
+   "reponse": 1,
+   "explication": "Il se rend à César après Alésia en 52 av. J.-C."
+  },
+  {
+   "id": "cg-0648",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quelle ville a été la capitale de la Gaule romaine ?",
+   "choix": [
+    "Lyon",
+    "Arles",
+    "Paris",
+    "Marseille"
+   ],
+   "reponse": 0,
+   "explication": "Lugdunum était le centre politique des Trois Gaules."
+  },
+  {
+   "id": "cg-0649",
+   "difficulte": 3,
+   "theme": "Histoire",
+   "question": "Quel scientifique a été jugé par l'Inquisition en 1633 ?",
+   "choix": [
+    "Giordano Bruno",
+    "Galilée",
+    "Kepler",
+    "Copernic"
+   ],
+   "reponse": 1,
+   "explication": "Il défendait l'héliocentrisme ; Bruno avait été brûlé en 1600."
+  },
+  {
+   "id": "cg-0650",
+   "difficulte": 2,
+   "theme": "Histoire",
+   "question": "Quel événement est le point de départ du calendrier musulman ?",
+   "choix": [
+    "L'Hégire, départ de Mahomet vers Médine",
+    "La prise de Jérusalem",
+    "La construction de la Kaaba",
+    "La naissance de Mahomet"
+   ],
+   "reponse": 0,
+   "explication": "Elle a lieu en 622."
+  },
+  {
+   "id": "cg-0651",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de la Suède ?",
+   "choix": [
+    "Stockholm",
+    "Oslo",
+    "Göteborg",
+    "Copenhague"
+   ],
+   "reponse": 0,
+   "explication": "Elle est bâtie sur quatorze îles."
+  },
+  {
+   "id": "cg-0652",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale du Danemark ?",
+   "choix": [
+    "Oslo",
+    "Stockholm",
+    "Aarhus",
+    "Copenhague"
+   ],
+   "reponse": 3,
+   "explication": "On y trouve la statue de la Petite Sirène."
+  },
+  {
+   "id": "cg-0653",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de la Finlande ?",
+   "choix": [
+    "Tallinn",
+    "Oslo",
+    "Helsinki",
+    "Turku"
+   ],
+   "reponse": 2,
+   "explication": "Tallinn est la capitale de l'Estonie, juste en face."
+  },
+  {
+   "id": "cg-0654",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de la Pologne ?",
+   "choix": [
+    "Varsovie",
+    "Cracovie",
+    "Gdańsk",
+    "Prague"
+   ],
+   "reponse": 0,
+   "explication": "Cracovie a été capitale jusqu'en 1596."
+  },
+  {
+   "id": "cg-0655",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de la Hongrie ?",
+   "choix": [
+    "Bucarest",
+    "Prague",
+    "Vienne",
+    "Budapest"
+   ],
+   "reponse": 3,
+   "explication": "Elle est née de la fusion de Buda et Pest."
+  },
+  {
+   "id": "cg-0656",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de la République tchèque ?",
+   "choix": [
+    "Bratislava",
+    "Vienne",
+    "Prague",
+    "Brno"
+   ],
+   "reponse": 2,
+   "explication": "Bratislava est la capitale de la Slovaquie."
+  },
+  {
+   "id": "cg-0657",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de l'Autriche ?",
+   "choix": [
+    "Zurich",
+    "Berlin",
+    "Salzbourg",
+    "Vienne"
+   ],
+   "reponse": 3,
+   "explication": "Mozart est né à Salzbourg."
+  },
+  {
+   "id": "cg-0658",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale des Pays-Bas ?",
+   "choix": [
+    "Rotterdam",
+    "La Haye",
+    "Utrecht",
+    "Amsterdam"
+   ],
+   "reponse": 3,
+   "explication": "Le gouvernement siège pourtant à La Haye."
+  },
+  {
+   "id": "cg-0659",
+   "difficulte": 3,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de la Roumanie ?",
+   "choix": [
+    "Bucarest",
+    "Budapest",
+    "Sofia",
+    "Belgrade"
+   ],
+   "reponse": 0,
+   "explication": "Sofia est la capitale de la Bulgarie."
+  },
+  {
+   "id": "cg-0660",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de l'Ukraine ?",
+   "choix": [
+    "Kiev",
+    "Odessa",
+    "Lviv",
+    "Minsk"
+   ],
+   "reponse": 0,
+   "explication": "Kiev se dit aussi Kyiv."
+  },
+  {
+   "id": "cg-0661",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de l'Iran ?",
+   "choix": [
+    "Kaboul",
+    "Ispahan",
+    "Bagdad",
+    "Téhéran"
+   ],
+   "reponse": 3,
+   "explication": "Bagdad est la capitale de l'Irak."
+  },
+  {
+   "id": "cg-0662",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de l'Arabie saoudite ?",
+   "choix": [
+    "Dubaï",
+    "La Mecque",
+    "Djeddah",
+    "Riyad"
+   ],
+   "reponse": 3,
+   "explication": "Dubaï est aux Émirats arabes unis."
+  },
+  {
+   "id": "cg-0663",
+   "difficulte": 3,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de la Thaïlande ?",
+   "choix": [
+    "Bangkok",
+    "Phuket",
+    "Chiang Mai",
+    "Hanoï"
+   ],
+   "reponse": 0,
+   "explication": "Son nom officiel complet est l'un des plus longs du monde."
+  },
+  {
+   "id": "cg-0664",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de la Corée du Sud ?",
+   "choix": [
+    "Pusan",
+    "Pyongyang",
+    "Tokyo",
+    "Séoul"
+   ],
+   "reponse": 3,
+   "explication": "Pyongyang est la capitale de la Corée du Nord."
+  },
+  {
+   "id": "cg-0665",
+   "difficulte": 3,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de l'Indonésie ?",
+   "choix": [
+    "Manille",
+    "Bali",
+    "Jakarta",
+    "Kuala Lumpur"
+   ],
+   "reponse": 2,
+   "explication": "Une nouvelle capitale, Nusantara, est en construction à Bornéo."
+  },
+  {
+   "id": "cg-0666",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale du Mexique ?",
+   "choix": [
+    "Monterrey",
+    "Cancún",
+    "Guadalajara",
+    "Mexico"
+   ],
+   "reponse": 3,
+   "explication": "Elle est construite sur l'ancienne Tenochtitlan."
+  },
+  {
+   "id": "cg-0667",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale du Pérou ?",
+   "choix": [
+    "Cuzco",
+    "La Paz",
+    "Lima",
+    "Quito"
+   ],
+   "reponse": 2,
+   "explication": "Cuzco était la capitale de l'Empire inca."
+  },
+  {
+   "id": "cg-0668",
+   "difficulte": 3,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale du Chili ?",
+   "choix": [
+    "Lima",
+    "Santiago",
+    "Buenos Aires",
+    "Valparaíso"
+   ],
+   "reponse": 1,
+   "explication": "Le pays s'étire sur plus de 4 000 km."
+  },
+  {
+   "id": "cg-0669",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de l'Algérie ?",
+   "choix": [
+    "Oran",
+    "Alger",
+    "Tunis",
+    "Constantine"
+   ],
+   "reponse": 1,
+   "explication": "Tunis est la capitale de la Tunisie."
+  },
+  {
+   "id": "cg-0670",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale du Sénégal ?",
+   "choix": [
+    "Bamako",
+    "Abidjan",
+    "Dakar",
+    "Saint-Louis"
+   ],
+   "reponse": 2,
+   "explication": "Saint-Louis a été la capitale coloniale."
+  },
+  {
+   "id": "cg-0671",
+   "difficulte": 3,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de la Côte d'Ivoire ?",
+   "choix": [
+    "Abidjan",
+    "Yamoussoukro",
+    "Bouaké",
+    "Accra"
+   ],
+   "reponse": 1,
+   "explication": "Abidjan reste la capitale économique."
+  },
+  {
+   "id": "cg-0672",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale du Kenya ?",
+   "choix": [
+    "Kampala",
+    "Mombasa",
+    "Nairobi",
+    "Addis-Abeba"
+   ],
+   "reponse": 2,
+   "explication": "Addis-Abeba est la capitale de l'Éthiopie."
+  },
+  {
+   "id": "cg-0673",
+   "difficulte": 3,
+   "theme": "Géographie",
+   "question": "Quelle est la capitale de l'Afrique du Sud siège du gouvernement ?",
+   "choix": [
+    "Le Cap",
+    "Johannesburg",
+    "Pretoria",
+    "Durban"
+   ],
+   "reponse": 2,
+   "explication": "Le pays a trois capitales : Pretoria, Le Cap et Bloemfontein."
+  },
+  {
+   "id": "cg-0674",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quel fleuve traverse Nantes avant de se jeter dans l'Atlantique ?",
+   "choix": [
+    "La Seine",
+    "La Garonne",
+    "La Vilaine",
+    "La Loire"
+   ],
+   "reponse": 3,
+   "explication": "C'est le plus long fleuve de France."
+  },
+  {
+   "id": "cg-0675",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quel fleuve traverse Toulouse ?",
+   "choix": [
+    "La Dordogne",
+    "L'Adour",
+    "La Garonne",
+    "Le Tarn"
+   ],
+   "reponse": 2,
+   "explication": "Elle rejoint la Dordogne pour former l'estuaire de la Gironde."
+  },
+  {
+   "id": "cg-0676",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quel fleuve sert de frontière entre la France et l'Allemagne en Alsace ?",
+   "choix": [
+    "Le Rhin",
+    "La Moselle",
+    "Le Danube",
+    "La Meuse"
+   ],
+   "reponse": 0,
+   "explication": "Strasbourg se trouve sur ses rives."
+  },
+  {
+   "id": "cg-0677",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quel fleuve traverse Vienne, Budapest et Belgrade ?",
+   "choix": [
+    "Le Rhin",
+    "Le Danube",
+    "La Volga",
+    "L'Elbe"
+   ],
+   "reponse": 1,
+   "explication": "Il se jette dans la mer Noire."
+  },
+  {
+   "id": "cg-0678",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quel fleuve traverse Londres ?",
+   "choix": [
+    "La Tamise",
+    "La Seine",
+    "La Mersey",
+    "Le Severn"
+   ],
+   "reponse": 0,
+   "explication": "Big Ben se trouve sur ses rives."
+  },
+  {
+   "id": "cg-0679",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quel fleuve traverse Rome ?",
+   "choix": [
+    "Le Tibre",
+    "L'Arno",
+    "L'Adige",
+    "Le Pô"
+   ],
+   "reponse": 0,
+   "explication": "L'Arno traverse Florence."
+  },
+  {
+   "id": "cg-0680",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Dans quelle ville se trouve la Sagrada Família ?",
+   "choix": [
+    "Séville",
+    "Valence",
+    "Madrid",
+    "Barcelone"
+   ],
+   "reponse": 3,
+   "explication": "L'église conçue par Gaudí est encore en construction."
+  },
+  {
+   "id": "cg-0681",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Dans quelle ville se trouve l'Acropole ?",
+   "choix": [
+    "Istanbul",
+    "Rome",
+    "Athènes",
+    "Le Caire"
+   ],
+   "reponse": 2,
+   "explication": "Le Parthénon en est le monument principal."
+  },
+  {
+   "id": "cg-0682",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Dans quel pays se trouve Petra, cité taillée dans la roche ?",
+   "choix": [
+    "La Jordanie",
+    "Le Liban",
+    "L'Égypte",
+    "Israël"
+   ],
+   "reponse": 0,
+   "explication": "Elle a été construite par les Nabatéens."
+  },
+  {
+   "id": "cg-0683",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Dans quel pays se trouve la cité d'Angkor ?",
+   "choix": [
+    "La Thaïlande",
+    "Le Cambodge",
+    "Le Laos",
+    "Le Vietnam"
+   ],
+   "reponse": 1,
+   "explication": "Angkor Vat est le plus grand monument religieux du monde."
+  },
+  {
+   "id": "cg-0684",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Dans quel pays se trouvent les chutes d'Iguazú, avec le Brésil ?",
+   "choix": [
+    "L'Uruguay",
+    "Le Paraguay",
+    "L'Argentine",
+    "La Bolivie"
+   ],
+   "reponse": 2,
+   "explication": "Elles comptent environ 275 cascades."
+  },
+  {
+   "id": "cg-0685",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Entre quels pays se trouvent les chutes du Niagara ?",
+   "choix": [
+    "Les États-Unis et le Canada",
+    "Le Canada et le Groenland",
+    "Les États-Unis et le Mexique",
+    "Le Brésil et l'Argentine"
+   ],
+   "reponse": 0,
+   "explication": "Elles relient le lac Érié et le lac Ontario."
+  },
+  {
+   "id": "cg-0686",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Dans quelle région française se trouve la dune du Pilat ?",
+   "choix": [
+    "Les Pays de la Loire",
+    "L'Occitanie",
+    "La Bretagne",
+    "La Nouvelle-Aquitaine"
+   ],
+   "reponse": 3,
+   "explication": "Elle domine le bassin d'Arcachon, en Gironde."
+  },
+  {
+   "id": "cg-0687",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Dans quelle région se trouve le Mont-Saint-Michel ?",
+   "choix": [
+    "Les Pays de la Loire",
+    "La Bretagne",
+    "Les Hauts-de-France",
+    "La Normandie"
+   ],
+   "reponse": 3,
+   "explication": "Le Couesnon, qui marque la limite avec la Bretagne, passe juste à côté."
+  },
+  {
+   "id": "cg-0688",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle île française est surnommée l'île de Beauté ?",
+   "choix": [
+    "La Réunion",
+    "L'île de Ré",
+    "La Corse",
+    "Belle-Île"
+   ],
+   "reponse": 2,
+   "explication": "Napoléon y est né, à Ajaccio."
+  },
+  {
+   "id": "cg-0689",
+   "difficulte": 2,
+   "theme": "Géographie",
+   "question": "Quelle est la plus grande ville de Nouvelle-Aquitaine ?",
+   "choix": [
+    "Limoges",
+    "La Rochelle",
+    "Bordeaux",
+    "Poitiers"
+   ],
+   "reponse": 2,
+   "explication": "Elle est classée à l'UNESCO pour son port de la Lune."
+  },
+  {
+   "id": "cg-0690",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quel est le symbole chimique de l'argent ?",
+   "choix": [
+    "Ar",
+    "Au",
+    "Si",
+    "Ag"
+   ],
+   "reponse": 3,
+   "explication": "Il vient du latin argentum."
+  },
+  {
+   "id": "cg-0691",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quel est le symbole chimique du potassium ?",
+   "choix": [
+    "Po",
+    "Pt",
+    "P",
+    "K"
+   ],
+   "reponse": 3,
+   "explication": "Il vient du latin kalium."
+  },
+  {
+   "id": "cg-0692",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quel est le symbole chimique du carbone ?",
+   "choix": [
+    "Cr",
+    "C",
+    "Ca",
+    "Co"
+   ],
+   "reponse": 1,
+   "explication": "Ca est le calcium, Co le cobalt."
+  },
+  {
+   "id": "cg-0693",
+   "difficulte": 3,
+   "theme": "Sciences",
+   "question": "Combien d'éléments compte le tableau périodique actuel ?",
+   "choix": [
+    "92",
+    "118",
+    "150",
+    "100"
+   ],
+   "reponse": 1,
+   "explication": "Le dernier découvert, l'oganesson, porte le numéro 118."
+  },
+  {
+   "id": "cg-0694",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Qui a créé le tableau périodique des éléments ?",
+   "choix": [
+    "Niels Bohr",
+    "Marie Curie",
+    "Antoine Lavoisier",
+    "Dmitri Mendeleïev"
+   ],
+   "reponse": 3,
+   "explication": "Il le publie en 1869."
+  },
+  {
+   "id": "cg-0695",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quel chimiste français a dit « Rien ne se perd, rien ne se crée, tout se transforme » ?",
+   "choix": [
+    "Joseph Gay-Lussac",
+    "Louis Pasteur",
+    "Antoine Lavoisier",
+    "Pierre Curie"
+   ],
+   "reponse": 2,
+   "explication": "La phrase résume la conservation de la masse."
+  },
+  {
+   "id": "cg-0696",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quel est le nom du processus de division d'une cellule en deux cellules identiques ?",
+   "choix": [
+    "La mitose",
+    "La méiose",
+    "La photosynthèse",
+    "La fermentation"
+   ],
+   "reponse": 0,
+   "explication": "La méiose produit les gamètes."
+  },
+  {
+   "id": "cg-0697",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Combien de paires de chromosomes a un humain ?",
+   "choix": [
+    "24",
+    "22",
+    "46",
+    "23"
+   ],
+   "reponse": 3,
+   "explication": "Soit 46 chromosomes au total."
+  },
+  {
+   "id": "cg-0698",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quel groupe sanguin est receveur universel (en globules rouges) ?",
+   "choix": [
+    "AB+",
+    "O−",
+    "A+",
+    "B−"
+   ],
+   "reponse": 0,
+   "explication": "Il peut recevoir de tous les groupes."
+  },
+  {
+   "id": "cg-0699",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quels vaisseaux ramènent le sang vers le cœur ?",
+   "choix": [
+    "Les lymphatiques",
+    "Les capillaires",
+    "Les artères",
+    "Les veines"
+   ],
+   "reponse": 3,
+   "explication": "Les artères partent du cœur."
+  },
+  {
+   "id": "cg-0700",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Combien de cavités a le cœur humain ?",
+   "choix": [
+    "3",
+    "4",
+    "6",
+    "2"
+   ],
+   "reponse": 1,
+   "explication": "Deux oreillettes et deux ventricules."
+  },
+  {
+   "id": "cg-0701",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quel est le plus petit os du corps humain ?",
+   "choix": [
+    "La phalange",
+    "Le marteau",
+    "Le coccyx",
+    "L'étrier"
+   ],
+   "reponse": 3,
+   "explication": "Il se trouve dans l'oreille moyenne."
+  },
+  {
+   "id": "cg-0702",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quel est le plus long os du corps humain ?",
+   "choix": [
+    "Le fémur",
+    "Le tibia",
+    "L'humérus",
+    "Le radius"
+   ],
+   "reponse": 0,
+   "explication": "Il se trouve dans la cuisse."
+  },
+  {
+   "id": "cg-0703",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quelle partie de l'œil donne sa couleur ?",
+   "choix": [
+    "La cornée",
+    "La rétine",
+    "La pupille",
+    "L'iris"
+   ],
+   "reponse": 3,
+   "explication": "La pupille est le trou noir au centre."
+  },
+  {
+   "id": "cg-0704",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quelle partie du cerveau gère l'équilibre ?",
+   "choix": [
+    "Le cervelet",
+    "Le cortex frontal",
+    "L'hypothalamus",
+    "Le bulbe"
+   ],
+   "reponse": 0,
+   "explication": "Il coordonne aussi les mouvements."
+  },
+  {
+   "id": "cg-0705",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Combien de temps le cerveau peut-il rester sans oxygène sans lésion grave, environ ?",
+   "choix": [
+    "10 secondes",
+    "1 heure",
+    "3 à 5 minutes",
+    "30 minutes"
+   ],
+   "reponse": 2,
+   "explication": "D'où l'importance d'un massage cardiaque rapide."
+  },
+  {
+   "id": "cg-0706",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quel est le nom de la couche de gaz qui protège la Terre des UV ?",
+   "choix": [
+    "La couche d'ozone",
+    "La troposphère",
+    "L'ionosphère",
+    "La couche de CO2"
+   ],
+   "reponse": 0,
+   "explication": "Elle se situe dans la stratosphère."
+  },
+  {
+   "id": "cg-0707",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quel gaz est le principal responsable de l'effet de serre d'origine humaine ?",
+   "choix": [
+    "Le dioxyde de carbone",
+    "L'oxygène",
+    "L'hélium",
+    "L'azote"
+   ],
+   "reponse": 0,
+   "explication": "Le méthane y contribue aussi fortement."
+  },
+  {
+   "id": "cg-0708",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quelle énergie est produite par les éoliennes ?",
+   "choix": [
+    "Thermique, à partir du soleil",
+    "Électrique, à partir du vent",
+    "Nucléaire",
+    "Géothermique"
+   ],
+   "reponse": 1,
+   "explication": "Les pales font tourner un alternateur."
+  },
+  {
+   "id": "cg-0709",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quel type d'énergie produit une centrale nucléaire en France ?",
+   "choix": [
+    "La fission de l'uranium",
+    "La chaleur de la Terre",
+    "La fusion de l'hydrogène",
+    "La combustion du charbon"
+   ],
+   "reponse": 0,
+   "explication": "La fusion n'est pas encore exploitée en centrale."
+  },
+  {
+   "id": "cg-0710",
+   "difficulte": 3,
+   "theme": "Sciences",
+   "question": "Quel projet international de fusion nucléaire est construit en Provence ?",
+   "choix": [
+    "ESA",
+    "ITER",
+    "CERN",
+    "Tokamak de Saclay"
+   ],
+   "reponse": 1,
+   "explication": "Il est situé à Cadarache."
+  },
+  {
+   "id": "cg-0711",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Dans quel pays se trouve le CERN et son grand collisionneur ?",
+   "choix": [
+    "Aux États-Unis",
+    "Au Japon",
+    "En Allemagne",
+    "À la frontière franco-suisse"
+   ],
+   "reponse": 3,
+   "explication": "Le LHC a découvert le boson de Higgs en 2012."
+  },
+  {
+   "id": "cg-0712",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Comment appelle-t-on les étoiles très denses issues de l'effondrement d'une étoile massive, d'où la lumière ne s'échappe pas ?",
+   "choix": [
+    "Les quasars",
+    "Les pulsars",
+    "Les naines blanches",
+    "Les trous noirs"
+   ],
+   "reponse": 3,
+   "explication": "La première image d'un trou noir a été publiée en 2019."
+  },
+  {
+   "id": "cg-0713",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Combien de temps la Lune met-elle pour faire le tour de la Terre ?",
+   "choix": [
+    "7 jours",
+    "1 jour",
+    "Environ 27 jours",
+    "365 jours"
+   ],
+   "reponse": 2,
+   "explication": "Le cycle des phases dure environ 29,5 jours."
+  },
+  {
+   "id": "cg-0714",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Pourquoi voit-on toujours la même face de la Lune ?",
+   "choix": [
+    "À cause des marées",
+    "La Terre la cache",
+    "Elle ne tourne pas",
+    "Elle tourne sur elle-même au même rythme qu'autour de la Terre"
+   ],
+   "reponse": 3,
+   "explication": "On parle de rotation synchrone."
+  },
+  {
+   "id": "cg-0715",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Qu'est-ce qu'une éclipse solaire ?",
+   "choix": [
+    "La Lune passe entre la Terre et le Soleil",
+    "La Terre passe entre la Lune et le Soleil",
+    "Le Soleil s'éteint",
+    "Mars cache le Soleil"
+   ],
+   "reponse": 0,
+   "explication": "L'éclipse de Lune, c'est l'inverse."
+  },
+  {
+   "id": "cg-0716",
+   "difficulte": 3,
+   "theme": "Sciences",
+   "question": "Quelle mission a fait atterrir des humains sur la Lune en 1969 ?",
+   "choix": [
+    "Soyouz 1",
+    "Apollo 13",
+    "Apollo 11",
+    "Gemini 4"
+   ],
+   "reponse": 2,
+   "explication": "Apollo 13 a connu une avarie et n'a pas pu se poser."
+  },
+  {
+   "id": "cg-0717",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quel astronaute français a vécu dans la Station spatiale internationale en 2016-2017 et 2021 ?",
+   "choix": [
+    "Jean-Loup Chrétien",
+    "Thomas Pesquet",
+    "Claudie Haigneré",
+    "Patrick Baudry"
+   ],
+   "reponse": 1,
+   "explication": "Sa première mission s'appelait Proxima."
+  },
+  {
+   "id": "cg-0718",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Quelle est la racine carrée de 144 ?",
+   "choix": [
+    "11",
+    "14",
+    "12",
+    "72"
+   ],
+   "reponse": 2,
+   "explication": "12 × 12 = 144."
+  },
+  {
+   "id": "cg-0719",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Combien font 15 % de 200 ?",
+   "choix": [
+    "30",
+    "35",
+    "15",
+    "20"
+   ],
+   "reponse": 0,
+   "explication": "10 % font 20, 5 % font 10."
+  },
+  {
+   "id": "cg-0720",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Combien de degrés a un angle droit ?",
+   "choix": [
+    "90",
+    "360",
+    "180",
+    "45"
+   ],
+   "reponse": 0,
+   "explication": "Un angle plat en a 180."
+  },
+  {
+   "id": "cg-0721",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Combien de faces a un cube ?",
+   "choix": [
+    "6",
+    "8",
+    "4",
+    "12"
+   ],
+   "reponse": 0,
+   "explication": "Il a aussi 12 arêtes et 8 sommets."
+  },
+  {
+   "id": "cg-0722",
+   "difficulte": 3,
+   "theme": "Sciences",
+   "question": "Comment appelle-t-on un nombre qui n'est divisible que par 1 et par lui-même ?",
+   "choix": [
+    "Un nombre rationnel",
+    "Un nombre parfait",
+    "Un nombre pair",
+    "Un nombre premier"
+   ],
+   "reponse": 3,
+   "explication": "2, 3, 5, 7, 11, 13…"
+  },
+  {
+   "id": "cg-0723",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Combien de millimètres y a-t-il dans un mètre ?",
+   "choix": [
+    "10 000",
+    "10",
+    "100",
+    "1 000"
+   ],
+   "reponse": 3,
+   "explication": "Et 100 centimètres."
+  },
+  {
+   "id": "cg-0724",
+   "difficulte": 2,
+   "theme": "Sciences",
+   "question": "Combien de litres font un mètre cube ?",
+   "choix": [
+    "1 000",
+    "100",
+    "10",
+    "10 000"
+   ],
+   "reponse": 0,
+   "explication": "Un litre correspond à un décimètre cube."
+  },
+  {
+   "id": "cg-0725",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Les Fleurs bleues » et « Zazie dans le métro » ?",
+   "choix": [
+    "Raymond Queneau",
+    "Boris Vian",
+    "Georges Perec",
+    "Marguerite Duras"
+   ],
+   "reponse": 0,
+   "explication": "Il a aussi écrit « Exercices de style »."
+  },
+  {
+   "id": "cg-0726",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « L'Écume des jours » ?",
+   "choix": [
+    "Boris Vian",
+    "Raymond Queneau",
+    "Albert Camus",
+    "Jacques Prévert"
+   ],
+   "reponse": 0,
+   "explication": "On y trouve le célèbre pianocktail."
+  },
+  {
+   "id": "cg-0727",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit le recueil « Paroles » ?",
+   "choix": [
+    "Guillaume Apollinaire",
+    "Louis Aragon",
+    "Paul Éluard",
+    "Jacques Prévert"
+   ],
+   "reponse": 3,
+   "explication": "Il paraît en 1946."
+  },
+  {
+   "id": "cg-0728",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Alcools » ?",
+   "choix": [
+    "Blaise Cendrars",
+    "Paul Verlaine",
+    "Arthur Rimbaud",
+    "Guillaume Apollinaire"
+   ],
+   "reponse": 3,
+   "explication": "On y trouve « Le Pont Mirabeau »."
+  },
+  {
+   "id": "cg-0729",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « La Peste » ?",
+   "choix": [
+    "Louis-Ferdinand Céline",
+    "André Malraux",
+    "Jean-Paul Sartre",
+    "Albert Camus"
+   ],
+   "reponse": 3,
+   "explication": "Le roman se déroule à Oran."
+  },
+  {
+   "id": "cg-0730",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Voyage au bout de la nuit » ?",
+   "choix": [
+    "Louis-Ferdinand Céline",
+    "Marcel Pagnol",
+    "André Gide",
+    "Jean Giono"
+   ],
+   "reponse": 0,
+   "explication": "Son premier roman, en 1932."
+  },
+  {
+   "id": "cg-0731",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « La Gloire de mon père » ?",
+   "choix": [
+    "Alphonse Daudet",
+    "Marcel Pagnol",
+    "Jean Giono",
+    "Marcel Aymé"
+   ],
+   "reponse": 1,
+   "explication": "Souvenirs d'enfance en Provence."
+  },
+  {
+   "id": "cg-0732",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Les Lettres de mon moulin » ?",
+   "choix": [
+    "Alphonse Daudet",
+    "Marcel Pagnol",
+    "Frédéric Mistral",
+    "Émile Zola"
+   ],
+   "reponse": 0,
+   "explication": "On y trouve « La Chèvre de monsieur Seguin »."
+  },
+  {
+   "id": "cg-0733",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Cyrano de Bergerac » ?",
+   "choix": [
+    "Molière",
+    "Edmond Rostand",
+    "Victor Hugo",
+    "Alfred de Musset"
+   ],
+   "reponse": 1,
+   "explication": "La pièce est créée en 1897."
+  },
+  {
+   "id": "cg-0734",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Le Mariage de Figaro » ?",
+   "choix": [
+    "Voltaire",
+    "Marivaux",
+    "Beaumarchais",
+    "Molière"
+   ],
+   "reponse": 2,
+   "explication": "Mozart en a tiré un opéra."
+  },
+  {
+   "id": "cg-0735",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Les Essais » au XVIe siècle ?",
+   "choix": [
+    "Montaigne",
+    "Rabelais",
+    "Pascal",
+    "Descartes"
+   ],
+   "reponse": 0,
+   "explication": "Il y parle de lui-même pour parler de l'homme."
+  },
+  {
+   "id": "cg-0736",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Gargantua » ?",
+   "choix": [
+    "Montaigne",
+    "Ronsard",
+    "François Rabelais",
+    "Du Bellay"
+   ],
+   "reponse": 2,
+   "explication": "Le mot « gargantuesque » en vient."
+  },
+  {
+   "id": "cg-0737",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Je pense, donc je suis » ?",
+   "choix": [
+    "Kant",
+    "René Descartes",
+    "Blaise Pascal",
+    "Spinoza"
+   ],
+   "reponse": 1,
+   "explication": "Dans le « Discours de la méthode », en 1637."
+  },
+  {
+   "id": "cg-0738",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Du contrat social » ?",
+   "choix": [
+    "Diderot",
+    "Jean-Jacques Rousseau",
+    "Voltaire",
+    "Montesquieu"
+   ],
+   "reponse": 1,
+   "explication": "Il paraît en 1762."
+  },
+  {
+   "id": "cg-0739",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a dirigé l'« Encyclopédie » avec d'Alembert ?",
+   "choix": [
+    "Denis Diderot",
+    "Voltaire",
+    "Montesquieu",
+    "Rousseau"
+   ],
+   "reponse": 0,
+   "explication": "Elle paraît de 1751 à 1772."
+  },
+  {
+   "id": "cg-0740",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Les Aventures de Tom Sawyer » ?",
+   "choix": [
+    "John Steinbeck",
+    "Herman Melville",
+    "Jack London",
+    "Mark Twain"
+   ],
+   "reponse": 3,
+   "explication": "Le livre paraît en 1876."
+  },
+  {
+   "id": "cg-0741",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Moby Dick » ?",
+   "choix": [
+    "Herman Melville",
+    "Edgar Allan Poe",
+    "Jack London",
+    "Ernest Hemingway"
+   ],
+   "reponse": 0,
+   "explication": "Le capitaine Achab chasse une baleine blanche."
+  },
+  {
+   "id": "cg-0742",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Croc-Blanc » ?",
+   "choix": [
+    "Mark Twain",
+    "James Fenimore Cooper",
+    "Jack London",
+    "Rudyard Kipling"
+   ],
+   "reponse": 2,
+   "explication": "L'histoire se passe dans le Grand Nord canadien."
+  },
+  {
+   "id": "cg-0743",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Le Livre de la jungle » ?",
+   "choix": [
+    "Lewis Carroll",
+    "Robert Louis Stevenson",
+    "Jack London",
+    "Rudyard Kipling"
+   ],
+   "reponse": 3,
+   "explication": "Mowgli est élevé par des loups."
+  },
+  {
+   "id": "cg-0744",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Alice au pays des merveilles » ?",
+   "choix": [
+    "Lewis Carroll",
+    "J. M. Barrie",
+    "C. S. Lewis",
+    "Roald Dahl"
+   ],
+   "reponse": 0,
+   "explication": "Il paraît en 1865."
+  },
+  {
+   "id": "cg-0745",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Charlie et la Chocolaterie » ?",
+   "choix": [
+    "J. K. Rowling",
+    "Lewis Carroll",
+    "Enid Blyton",
+    "Roald Dahl"
+   ],
+   "reponse": 3,
+   "explication": "Il paraît en 1964."
+  },
+  {
+   "id": "cg-0746",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « L'Île au trésor » ?",
+   "choix": [
+    "Jules Verne",
+    "Jonathan Swift",
+    "Daniel Defoe",
+    "Robert Louis Stevenson"
+   ],
+   "reponse": 3,
+   "explication": "On y croise le pirate Long John Silver."
+  },
+  {
+   "id": "cg-0747",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Robinson Crusoé » ?",
+   "choix": [
+    "Robert Louis Stevenson",
+    "Walter Scott",
+    "Jonathan Swift",
+    "Daniel Defoe"
+   ],
+   "reponse": 3,
+   "explication": "Il paraît en 1719."
+  },
+  {
+   "id": "cg-0748",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Le Meilleur des mondes » ?",
+   "choix": [
+    "Ray Bradbury",
+    "George Orwell",
+    "Aldous Huxley",
+    "H. G. Wells"
+   ],
+   "reponse": 2,
+   "explication": "Roman d'anticipation de 1932."
+  },
+  {
+   "id": "cg-0749",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « La Ferme des animaux » ?",
+   "choix": [
+    "George Orwell",
+    "Aldous Huxley",
+    "William Golding",
+    "Jonathan Swift"
+   ],
+   "reponse": 0,
+   "explication": "Une fable sur le totalitarisme, 1945."
+  },
+  {
+   "id": "cg-0750",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Fahrenheit 451 » ?",
+   "choix": [
+    "Ray Bradbury",
+    "Isaac Asimov",
+    "Arthur C. Clarke",
+    "Philip K. Dick"
+   ],
+   "reponse": 0,
+   "explication": "451 °F est la température à laquelle le papier brûle."
+  },
+  {
+   "id": "cg-0751",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « La Divine Comédie » ?",
+   "choix": [
+    "Machiavel",
+    "Pétrarque",
+    "Dante",
+    "Boccace"
+   ],
+   "reponse": 2,
+   "explication": "Elle comprend l'Enfer, le Purgatoire et le Paradis."
+  },
+  {
+   "id": "cg-0752",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a écrit « Le Prince », traité politique de 1532 ?",
+   "choix": [
+    "Machiavel",
+    "Dante",
+    "Thomas More",
+    "Érasme"
+   ],
+   "reponse": 0,
+   "explication": "Le mot « machiavélique » en vient."
+  },
+  {
+   "id": "cg-0753",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a peint « La Naissance de Vénus » ?",
+   "choix": [
+    "Titien",
+    "Léonard de Vinci",
+    "Sandro Botticelli",
+    "Raphaël"
+   ],
+   "reponse": 2,
+   "explication": "Elle est conservée à Florence."
+  },
+  {
+   "id": "cg-0754",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a sculpté le « David » de Florence ?",
+   "choix": [
+    "Donatello",
+    "Michel-Ange",
+    "Le Bernin",
+    "Rodin"
+   ],
+   "reponse": 1,
+   "explication": "La statue de marbre mesure plus de 5 m."
+  },
+  {
+   "id": "cg-0755",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Quel peintre néerlandais a peint « La Ronde de nuit » ?",
+   "choix": [
+    "Rembrandt",
+    "Vermeer",
+    "Bruegel",
+    "Van Gogh"
+   ],
+   "reponse": 0,
+   "explication": "Elle est conservée à Amsterdam."
+  },
+  {
+   "id": "cg-0756",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Quel peintre a peint « Impression, soleil levant » ?",
+   "choix": [
+    "Édouard Manet",
+    "Auguste Renoir",
+    "Camille Pissarro",
+    "Claude Monet"
+   ],
+   "reponse": 3,
+   "explication": "Ce tableau a donné son nom à l'impressionnisme."
+  },
+  {
+   "id": "cg-0757",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Quel peintre a peint « Le Déjeuner sur l'herbe » en 1863 ?",
+   "choix": [
+    "Édouard Manet",
+    "Edgar Degas",
+    "Claude Monet",
+    "Paul Cézanne"
+   ],
+   "reponse": 0,
+   "explication": "Il fait scandale au Salon des refusés."
+  },
+  {
+   "id": "cg-0758",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Quel peintre est célèbre pour ses danseuses ?",
+   "choix": [
+    "Henri Matisse",
+    "Edgar Degas",
+    "Toulouse-Lautrec",
+    "Paul Gauguin"
+   ],
+   "reponse": 1,
+   "explication": "Il peint et sculpte des ballerines de l'Opéra."
+  },
+  {
+   "id": "cg-0759",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Quel peintre est parti peindre à Tahiti ?",
+   "choix": [
+    "Vincent van Gogh",
+    "Henri Rousseau",
+    "Paul Cézanne",
+    "Paul Gauguin"
+   ],
+   "reponse": 3,
+   "explication": "Il y meurt en 1903, aux Marquises."
+  },
+  {
+   "id": "cg-0760",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Quel peintre est célèbre pour ses affiches du Moulin-Rouge ?",
+   "choix": [
+    "Edgar Degas",
+    "Georges Seurat",
+    "Henri de Toulouse-Lautrec",
+    "Alfons Mucha"
+   ],
+   "reponse": 2,
+   "explication": "Il a vécu à Montmartre."
+  },
+  {
+   "id": "cg-0761",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Quelle technique de peinture utilise de petits points de couleur ?",
+   "choix": [
+    "Le fauvisme",
+    "Le cubisme",
+    "Le pointillisme",
+    "L'art déco"
+   ],
+   "reponse": 2,
+   "explication": "Georges Seurat en est le maître."
+  },
+  {
+   "id": "cg-0762",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Quel architecte a construit la pyramide du Louvre ?",
+   "choix": [
+    "Frank Gehry",
+    "Jean Nouvel",
+    "Le Corbusier",
+    "Ieoh Ming Pei"
+   ],
+   "reponse": 3,
+   "explication": "Elle est inaugurée en 1989."
+  },
+  {
+   "id": "cg-0763",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Quel architecte a conçu le musée Guggenheim de Bilbao ?",
+   "choix": [
+    "Frank Gehry",
+    "Zaha Hadid",
+    "Renzo Piano",
+    "Norman Foster"
+   ],
+   "reponse": 0,
+   "explication": "Il est inauguré en 1997."
+  },
+  {
+   "id": "cg-0764",
+   "difficulte": 2,
+   "theme": "Arts et littérature",
+   "question": "Qui a conçu le Centre Pompidou avec Richard Rogers ?",
+   "choix": [
+    "Renzo Piano",
+    "Jean Nouvel",
+    "Christian de Portzamparc",
+    "Le Corbusier"
+   ],
+   "reponse": 0,
+   "explication": "Ses tuyaux colorés sont à l'extérieur."
+  },
+  {
+   "id": "cg-0765",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Qui a réalisé « E.T. l'extra-terrestre » ?",
+   "choix": [
+    "Robert Zemeckis",
+    "Steven Spielberg",
+    "James Cameron",
+    "George Lucas"
+   ],
+   "reponse": 1,
+   "explication": "Sorti en 1982."
+  },
+  {
+   "id": "cg-0766",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Qui a réalisé « Retour vers le futur » ?",
+   "choix": [
+    "Ron Howard",
+    "Steven Spielberg",
+    "John Hughes",
+    "Robert Zemeckis"
+   ],
+   "reponse": 3,
+   "explication": "Marty McFly voyage en DeLorean."
+  },
+  {
+   "id": "cg-0767",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Qui a réalisé « Les Dents de la mer » ?",
+   "choix": [
+    "Wes Craven",
+    "Ridley Scott",
+    "John Carpenter",
+    "Steven Spielberg"
+   ],
+   "reponse": 3,
+   "explication": "Le film de 1975 est souvent cité comme le premier blockbuster."
+  },
+  {
+   "id": "cg-0768",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Qui a réalisé « Alien », en 1979 ?",
+   "choix": [
+    "John Carpenter",
+    "Ridley Scott",
+    "James Cameron",
+    "David Fincher"
+   ],
+   "reponse": 1,
+   "explication": "James Cameron a réalisé la suite, « Aliens »."
+  },
+  {
+   "id": "cg-0769",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Qui a réalisé « Le Seigneur des anneaux » au cinéma ?",
+   "choix": [
+    "Peter Jackson",
+    "Guillermo del Toro",
+    "Chris Columbus",
+    "Sam Raimi"
+   ],
+   "reponse": 0,
+   "explication": "La trilogie est tournée en Nouvelle-Zélande."
+  },
+  {
+   "id": "cg-0770",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Qui a réalisé « Interstellar » ?",
+   "choix": [
+    "Alfonso Cuarón",
+    "Christopher Nolan",
+    "Denis Villeneuve",
+    "Ridley Scott"
+   ],
+   "reponse": 1,
+   "explication": "Sorti en 2014."
+  },
+  {
+   "id": "cg-0771",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Qui a réalisé « Dune » sorti en 2021 ?",
+   "choix": [
+    "Christopher Nolan",
+    "Ridley Scott",
+    "Denis Villeneuve",
+    "David Lynch"
+   ],
+   "reponse": 2,
+   "explication": "David Lynch en avait fait une version en 1984."
+  },
+  {
+   "id": "cg-0772",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Qui a réalisé « Taxi Driver » ?",
+   "choix": [
+    "Brian De Palma",
+    "Sidney Lumet",
+    "Francis Ford Coppola",
+    "Martin Scorsese"
+   ],
+   "reponse": 3,
+   "explication": "Avec Robert De Niro, en 1976."
+  },
+  {
+   "id": "cg-0773",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Qui a réalisé « Le Grand Bleu » ?",
+   "choix": [
+    "Claude Lelouch",
+    "Jean-Pierre Jeunet",
+    "Jean-Jacques Annaud",
+    "Luc Besson"
+   ],
+   "reponse": 3,
+   "explication": "Sorti en 1988."
+  },
+  {
+   "id": "cg-0774",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Qui a réalisé « La Haine » ?",
+   "choix": [
+    "Mathieu Kassovitz",
+    "Jacques Audiard",
+    "Cédric Klapisch",
+    "Luc Besson"
+   ],
+   "reponse": 0,
+   "explication": "Sorti en 1995, en noir et blanc."
+  },
+  {
+   "id": "cg-0775",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Qui a réalisé « Parasite », Palme d'or 2019 ?",
+   "choix": [
+    "Ang Lee",
+    "Park Chan-wook",
+    "Bong Joon-ho",
+    "Hirokazu Kore-eda"
+   ],
+   "reponse": 2,
+   "explication": "Il a aussi gagné l'Oscar du meilleur film."
+  },
+  {
+   "id": "cg-0776",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel acteur joue Iron Man dans les films Marvel ?",
+   "choix": [
+    "Robert Downey Jr.",
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Mark Ruffalo"
+   ],
+   "reponse": 0,
+   "explication": "Il incarne Tony Stark de 2008 à 2019."
+  },
+  {
+   "id": "cg-0777",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel acteur joue le Joker dans « The Dark Knight » de 2008 ?",
+   "choix": [
+    "Jack Nicholson",
+    "Jared Leto",
+    "Heath Ledger",
+    "Joaquin Phoenix"
+   ],
+   "reponse": 2,
+   "explication": "Il reçoit un Oscar à titre posthume."
+  },
+  {
+   "id": "cg-0778",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel acteur incarne James Bond dans « Casino Royale » en 2006 ?",
+   "choix": [
+    "Daniel Craig",
+    "Pierce Brosnan",
+    "Sean Connery",
+    "Roger Moore"
+   ],
+   "reponse": 0,
+   "explication": "Il joue Bond dans cinq films."
+  },
+  {
+   "id": "cg-0779",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quelle actrice joue Hermione dans les films Harry Potter ?",
+   "choix": [
+    "Emma Watson",
+    "Emma Stone",
+    "Keira Knightley",
+    "Natalie Portman"
+   ],
+   "reponse": 0,
+   "explication": "Le premier film sort en 2001."
+  },
+  {
+   "id": "cg-0780",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel personnage de jeu vidéo est un plombier moustachu ?",
+   "choix": [
+    "Luigi seulement",
+    "Mario",
+    "Sonic",
+    "Link"
+   ],
+   "reponse": 1,
+   "explication": "Il apparaît dès 1981 dans Donkey Kong."
+  },
+  {
+   "id": "cg-0781",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel studio japonais a créé « Mon voisin Totoro » ?",
+   "choix": [
+    "Le studio Ghibli",
+    "Toei Animation",
+    "Studio Pierrot",
+    "Bandai"
+   ],
+   "reponse": 0,
+   "explication": "Totoro est la mascotte du studio."
+  },
+  {
+   "id": "cg-0782",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel manga raconte l'histoire de Luffy, un pirate au chapeau de paille ?",
+   "choix": [
+    "Bleach",
+    "Naruto",
+    "One Piece",
+    "Dragon Ball"
+   ],
+   "reponse": 2,
+   "explication": "Créé par Eiichirō Oda en 1997."
+  },
+  {
+   "id": "cg-0783",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel manga raconte l'histoire de Son Goku ?",
+   "choix": [
+    "Dragon Ball",
+    "One Piece",
+    "Saint Seiya",
+    "Naruto"
+   ],
+   "reponse": 0,
+   "explication": "Créé par Akira Toriyama en 1984."
+  },
+  {
+   "id": "cg-0784",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel groupe chantait « Smells Like Teen Spirit » ?",
+   "choix": [
+    "Nirvana",
+    "Foo Fighters",
+    "Green Day",
+    "Pearl Jam"
+   ],
+   "reponse": 0,
+   "explication": "Le titre sort en 1991."
+  },
+  {
+   "id": "cg-0785",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel groupe a sorti l'album « The Dark Side of the Moon » ?",
+   "choix": [
+    "Pink Floyd",
+    "Led Zeppelin",
+    "The Who",
+    "Genesis"
+   ],
+   "reponse": 0,
+   "explication": "Il sort en 1973."
+  },
+  {
+   "id": "cg-0786",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel chanteur a sorti l'album « Thriller » ?",
+   "choix": [
+    "Stevie Wonder",
+    "Prince",
+    "Lionel Richie",
+    "Michael Jackson"
+   ],
+   "reponse": 3,
+   "explication": "C'est l'album le plus vendu de l'histoire."
+  },
+  {
+   "id": "cg-0787",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quelle chanteuse est surnommée « Queen B » ?",
+   "choix": [
+    "Rihanna",
+    "Beyoncé",
+    "Britney Spears",
+    "Madonna"
+   ],
+   "reponse": 1,
+   "explication": "Elle a fait partie des Destiny's Child."
+  },
+  {
+   "id": "cg-0788",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quelle chanteuse française a chanté « Je ne regrette rien » ?",
+   "choix": [
+    "Édith Piaf",
+    "Barbara",
+    "Dalida",
+    "Juliette Gréco"
+   ],
+   "reponse": 0,
+   "explication": "Le titre exact est « Non, je ne regrette rien »."
+  },
+  {
+   "id": "cg-0789",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Qui chante « La Vie en rose » ?",
+   "choix": [
+    "Françoise Hardy",
+    "Sylvie Vartan",
+    "Dalida",
+    "Édith Piaf"
+   ],
+   "reponse": 3,
+   "explication": "La chanson date de 1947."
+  },
+  {
+   "id": "cg-0790",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel chanteur belge a sorti « Alors on danse » en 2009 ?",
+   "choix": [
+    "Jacques Brel",
+    "Stromae",
+    "Arno",
+    "Angèle"
+   ],
+   "reponse": 1,
+   "explication": "De son vrai nom Paul Van Haver."
+  },
+  {
+   "id": "cg-0791",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel compositeur allemand a écrit « La Chevauchée des Walkyries » ?",
+   "choix": [
+    "Richard Wagner",
+    "Robert Schumann",
+    "Felix Mendelssohn",
+    "Johann Sebastian Bach"
+   ],
+   "reponse": 0,
+   "explication": "Extrait de l'opéra « La Walkyrie »."
+  },
+  {
+   "id": "cg-0792",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel compositeur a écrit « Le Lac des cygnes » ?",
+   "choix": [
+    "Nikolaï Rimski-Korsakov",
+    "Igor Stravinsky",
+    "Piotr Tchaïkovski",
+    "Sergueï Prokofiev"
+   ],
+   "reponse": 2,
+   "explication": "Ballet créé en 1877."
+  },
+  {
+   "id": "cg-0793",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel compositeur a écrit le « Boléro » ?",
+   "choix": [
+    "Erik Satie",
+    "Maurice Ravel",
+    "Hector Berlioz",
+    "Claude Debussy"
+   ],
+   "reponse": 1,
+   "explication": "Il est créé en 1928."
+  },
+  {
+   "id": "cg-0794",
+   "difficulte": 2,
+   "theme": "Cinéma et musique",
+   "question": "Quel compositeur a écrit les « Concertos brandebourgeois » ?",
+   "choix": [
+    "Jean-Sébastien Bach",
+    "Haendel",
+    "Vivaldi",
+    "Haydn"
+   ],
+   "reponse": 0,
+   "explication": "Six concertos dédiés au margrave de Brandebourg."
+  },
+  {
+   "id": "cg-0795",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Combien de trous compte un parcours de golf complet ?",
+   "choix": [
+    "12",
+    "21",
+    "18",
+    "9"
+   ],
+   "reponse": 2,
+   "explication": "Un demi-parcours en compte 9."
+  },
+  {
+   "id": "cg-0796",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quel est le nom de la plus célèbre course de voile en solitaire autour du monde sans escale ?",
+   "choix": [
+    "La Route du Rhum",
+    "La Solitaire du Figaro",
+    "Le Vendée Globe",
+    "La Transat Jacques-Vabre"
+   ],
+   "reponse": 2,
+   "explication": "Il part des Sables-d'Olonne tous les quatre ans."
+  },
+  {
+   "id": "cg-0797",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quel pays organise le Tour de France ?",
+   "choix": [
+    "La France",
+    "La Belgique",
+    "L'Italie",
+    "L'Espagne"
+   ],
+   "reponse": 0,
+   "explication": "Il est créé en 1903 ; l'Italie a le Giro, l'Espagne la Vuelta."
+  },
+  {
+   "id": "cg-0798",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quel club de football joue au Parc des Princes ?",
+   "choix": [
+    "Le Paris Saint-Germain",
+    "Les Girondins de Bordeaux",
+    "L'Olympique de Marseille",
+    "L'Olympique lyonnais"
+   ],
+   "reponse": 0,
+   "explication": "Le PSG a été fondé en 1970."
+  },
+  {
+   "id": "cg-0799",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quel club de football joue au stade Vélodrome ?",
+   "choix": [
+    "Le PSG",
+    "L'AS Monaco",
+    "Le LOSC",
+    "L'Olympique de Marseille"
+   ],
+   "reponse": 3,
+   "explication": "C'est le seul club français vainqueur de la Ligue des champions, en 1993."
+  },
+  {
+   "id": "cg-0800",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quel joueur argentin a remporté la Coupe du monde 2022 ?",
+   "choix": [
+    "Diego Maradona",
+    "Sergio Agüero",
+    "Ángel Di María seulement",
+    "Lionel Messi"
+   ],
+   "reponse": 3,
+   "explication": "L'Argentine bat la France en finale aux tirs au but."
+  },
+  {
+   "id": "cg-0801",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quel footballeur français a gagné le Ballon d'or en 1998 ?",
+   "choix": [
+    "Michel Platini",
+    "Didier Deschamps",
+    "Thierry Henry",
+    "Zinédine Zidane"
+   ],
+   "reponse": 3,
+   "explication": "Il marque deux buts en finale de la Coupe du monde 1998."
+  },
+  {
+   "id": "cg-0802",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Combien de points vaut une transformation au rugby à XV ?",
+   "choix": [
+    "2",
+    "3",
+    "1",
+    "5"
+   ],
+   "reponse": 0,
+   "explication": "Elle suit un essai."
+  },
+  {
+   "id": "cg-0803",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Combien de points vaut une pénalité réussie au rugby à XV ?",
+   "choix": [
+    "3",
+    "1",
+    "2",
+    "5"
+   ],
+   "reponse": 0,
+   "explication": "Le drop vaut aussi 3 points."
+  },
+  {
+   "id": "cg-0804",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quel sport se joue avec un ballon ovale et des équipes de 13 joueurs ?",
+   "choix": [
+    "Le rugby à 7",
+    "Le rugby à XIII",
+    "Le rugby à XV",
+    "Le football américain"
+   ],
+   "reponse": 1,
+   "explication": "Il est très populaire dans le sud-ouest de la France."
+  },
+  {
+   "id": "cg-0805",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quel sport américain se joue avec une batte et un gant ?",
+   "choix": [
+    "Le hockey",
+    "Le baseball",
+    "Le cricket",
+    "Le football américain"
+   ],
+   "reponse": 1,
+   "explication": "Les World Series désignent le champion de MLB."
+  },
+  {
+   "id": "cg-0806",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quel sport se joue avec une batte sur un terrain avec des guichets ?",
+   "choix": [
+    "Le cricket",
+    "Le baseball",
+    "Le polo",
+    "Le croquet"
+   ],
+   "reponse": 0,
+   "explication": "Très populaire en Inde, en Angleterre et en Australie."
+  },
+  {
+   "id": "cg-0807",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quel sport se pratique à cheval avec un maillet ?",
+   "choix": [
+    "Le polo",
+    "Le croquet",
+    "Le horse-ball",
+    "Le dressage"
+   ],
+   "reponse": 0,
+   "explication": "Il se joue en équipes de quatre cavaliers."
+  },
+  {
+   "id": "cg-0808",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Combien de temps dure un quart-temps en NBA ?",
+   "choix": [
+    "10 minutes",
+    "12 minutes",
+    "20 minutes",
+    "15 minutes"
+   ],
+   "reponse": 1,
+   "explication": "En règles FIBA, il dure 10 minutes."
+  },
+  {
+   "id": "cg-0809",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quelle joueuse de tennis française a gagné Wimbledon en 2013 ?",
+   "choix": [
+    "Caroline Garcia",
+    "Mary Pierce",
+    "Amélie Mauresmo",
+    "Marion Bartoli"
+   ],
+   "reponse": 3,
+   "explication": "Mauresmo avait gagné Wimbledon en 2006."
+  },
+  {
+   "id": "cg-0810",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quel joueur de basket français a été choisi en premier à la draft NBA 2023 ?",
+   "choix": [
+    "Victor Wembanyama",
+    "Tony Parker",
+    "Rudy Gobert",
+    "Nicolas Batum"
+   ],
+   "reponse": 0,
+   "explication": "Il joue aux San Antonio Spurs."
+  },
+  {
+   "id": "cg-0811",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quel nageur français a gagné quatre médailles d'or aux JO de Paris 2024 ?",
+   "choix": [
+    "Yannick Agnel",
+    "Léon Marchand",
+    "Alain Bernard",
+    "Florent Manaudou"
+   ],
+   "reponse": 1,
+   "explication": "Il a gagné le 200 m papillon, le 200 m brasse, le 200 m et le 400 m 4 nages."
+  },
+  {
+   "id": "cg-0812",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quelle est la distance du semi-marathon ?",
+   "choix": [
+    "30 km",
+    "25 km",
+    "10 km",
+    "21,1 km"
+   ],
+   "reponse": 3,
+   "explication": "C'est la moitié des 42,195 km du marathon."
+  },
+  {
+   "id": "cg-0813",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Quel est le nom du coup au tennis qui ouvre chaque point ?",
+   "choix": [
+    "La volée",
+    "Le revers",
+    "Le service",
+    "Le lob"
+   ],
+   "reponse": 2,
+   "explication": "Le joueur a deux essais."
+  },
+  {
+   "id": "cg-0814",
+   "difficulte": 2,
+   "theme": "Sport",
+   "question": "Que veut dire « K.-O. » en boxe ?",
+   "choix": [
+    "Knock-out, adversaire hors de combat",
+    "Kick-off",
+    "Gagné aux points",
+    "Match nul"
+   ],
+   "reponse": 0,
+   "explication": "Le compte de l'arbitre va jusqu'à 10."
+  },
+  {
+   "id": "cg-0815",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Quel est le pluriel de « travail » (au sens d'ouvrage) ?",
+   "choix": [
+    "Travauxs",
+    "Travails",
+    "Travailles",
+    "Travaux"
+   ],
+   "reponse": 3,
+   "explication": "Comme bail, corail, émail, soupirail, vantail et vitrail."
+  },
+  {
+   "id": "cg-0816",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Quel est le pluriel de « ciel » au sens habituel ?",
+   "choix": [
+    "Cieux",
+    "Ciels",
+    "Cieus",
+    "Ciells"
+   ],
+   "reponse": 0,
+   "explication": "On dit « ciels » pour les ciels de lit ou de peinture."
+  },
+  {
+   "id": "cg-0817",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Comment s'écrit correctement la phrase ?",
+   "choix": [
+    "Ils s'ont lavé les mains",
+    "Ils se sont lavées les mains",
+    "Ils se sont lavés les mains",
+    "Ils se sont lavé les mains"
+   ],
+   "reponse": 3,
+   "explication": "Le complément d'objet direct « les mains » est placé après le verbe."
+  },
+  {
+   "id": "cg-0818",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Quelle orthographe est correcte ?",
+   "choix": [
+    "Néanmoin",
+    "Néamoin",
+    "Néamoins",
+    "Néanmoins"
+   ],
+   "reponse": 3,
+   "explication": "Il signifie « cependant »."
+  },
+  {
+   "id": "cg-0819",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Quelle orthographe est correcte ?",
+   "choix": [
+    "Développement",
+    "Dévelopement",
+    "Développemment",
+    "Dévellopement"
+   ],
+   "reponse": 0,
+   "explication": "Un seul l, deux p."
+  },
+  {
+   "id": "cg-0820",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Quelle orthographe est correcte ?",
+   "choix": [
+    "Aceuillir",
+    "Accueillir",
+    "Acceuillir",
+    "Accueuillir"
+   ],
+   "reponse": 1,
+   "explication": "Après c, on écrit « ueil » pour garder le son."
+  },
+  {
+   "id": "cg-0821",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Quelle orthographe est correcte ?",
+   "choix": [
+    "Rénumération",
+    "Rémunération",
+    "Rémunérassion",
+    "Rémunnération"
+   ],
+   "reponse": 1,
+   "explication": "Le mot vient du latin munus, « cadeau »."
+  },
+  {
+   "id": "cg-0822",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Quelle orthographe est correcte ?",
+   "choix": [
+    "Parmie",
+    "Parmit",
+    "Parmis",
+    "Parmi"
+   ],
+   "reponse": 3,
+   "explication": "Parmi ne prend jamais de s."
+  },
+  {
+   "id": "cg-0823",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Que signifie « ostentatoire » ?",
+   "choix": [
+    "Qui est très ancien",
+    "Qui est caché",
+    "Qui se montre avec excès",
+    "Qui est utile"
+   ],
+   "reponse": 2,
+   "explication": "« Un luxe ostentatoire »."
+  },
+  {
+   "id": "cg-0824",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Que signifie « pérenne » ?",
+   "choix": [
+    "Qui coûte cher",
+    "Qui est provisoire",
+    "Qui dure longtemps",
+    "Qui est fragile"
+   ],
+   "reponse": 2,
+   "explication": "« Une solution pérenne »."
+  },
+  {
+   "id": "cg-0825",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Que signifie « fortuit » ?",
+   "choix": [
+    "Qui est prévu",
+    "Qui est violent",
+    "Qui arrive par hasard",
+    "Qui rapporte de l'argent"
+   ],
+   "reponse": 2,
+   "explication": "« Une rencontre fortuite »."
+  },
+  {
+   "id": "cg-0826",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Que signifie « véhément » ?",
+   "choix": [
+    "Très lent",
+    "Discret",
+    "Plein de force, d'emportement",
+    "Calme et posé"
+   ],
+   "reponse": 2,
+   "explication": "« Un discours véhément »."
+  },
+  {
+   "id": "cg-0827",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Que signifie « exhaustif » ?",
+   "choix": [
+    "Approximatif",
+    "Très court",
+    "Fatigué",
+    "Complet, qui traite de tout"
+   ],
+   "reponse": 3,
+   "explication": "« Une liste exhaustive »."
+  },
+  {
+   "id": "cg-0828",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Que signifie « avoir du pain sur la planche » ?",
+   "choix": [
+    "Être riche",
+    "Être en retard",
+    "Avoir faim",
+    "Avoir beaucoup de travail"
+   ],
+   "reponse": 3,
+   "explication": "L'expression parle de réserves de travail à faire."
+  },
+  {
+   "id": "cg-0829",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Que signifie « tomber dans les pommes » ?",
+   "choix": [
+    "Tomber amoureux",
+    "S'évanouir",
+    "Se tromper",
+    "Avoir de la chance"
+   ],
+   "reponse": 1,
+   "explication": "L'origine viendrait de « tomber dans les pâmes » (pâmoison)."
+  },
+  {
+   "id": "cg-0830",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Que signifie « avoir un poil dans la main » ?",
+   "choix": [
+    "Être paresseux",
+    "Être très habile",
+    "Être nerveux",
+    "Être malade"
+   ],
+   "reponse": 0,
+   "explication": "Celui qui ne travaille jamais de ses mains…"
+  },
+  {
+   "id": "cg-0831",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Que signifie « chercher midi à quatorze heures » ?",
+   "choix": [
+    "Chercher un emploi",
+    "Avoir faim",
+    "Compliquer les choses inutilement",
+    "Être en retard"
+   ],
+   "reponse": 2,
+   "explication": "On cherche un problème là où il n'y en a pas."
+  },
+  {
+   "id": "cg-0832",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Que signifie « faire la grasse matinée » ?",
+   "choix": [
+    "Faire du sport le matin",
+    "Travailler tôt",
+    "Manger beaucoup le matin",
+    "Dormir tard le matin"
+   ],
+   "reponse": 3,
+   "explication": "On dit aussi « faire la grasse mat »."
+  },
+  {
+   "id": "cg-0833",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Quel mot est un synonyme de « bienveillant » ?",
+   "choix": [
+    "Méfiant",
+    "Hostile",
+    "Sévère",
+    "Indulgent"
+   ],
+   "reponse": 3,
+   "explication": "Qui veut du bien aux autres."
+  },
+  {
+   "id": "cg-0834",
+   "difficulte": 2,
+   "theme": "Langue française",
+   "question": "Quel est le contraire de « éphémère » ?",
+   "choix": [
+    "Passager",
+    "Bref",
+    "Fragile",
+    "Durable"
+   ],
+   "reponse": 3,
+   "explication": "Éphémère veut dire qui dure peu."
+  },
+  {
+   "id": "cg-0835",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Combien de temps dure la gestation d'une femme ?",
+   "choix": [
+    "Environ 12 mois",
+    "Environ 9 mois",
+    "Environ 7 mois",
+    "Environ 6 mois"
+   ],
+   "reponse": 1,
+   "explication": "Soit environ 40 semaines d'aménorrhée."
+  },
+  {
+   "id": "cg-0836",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Combien de temps dure environ la gestation d'une chatte ?",
+   "choix": [
+    "1 mois",
+    "2 mois",
+    "4 mois",
+    "6 mois"
+   ],
+   "reponse": 1,
+   "explication": "Environ 63 à 65 jours."
+  },
+  {
+   "id": "cg-0837",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quel animal est connu pour construire des barrages ?",
+   "choix": [
+    "Le castor",
+    "Le rat musqué",
+    "La loutre",
+    "Le ragondin"
+   ],
+   "reponse": 0,
+   "explication": "Il coupe des arbres avec ses dents."
+  },
+  {
+   "id": "cg-0838",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quel animal se nourrit principalement d'eucalyptus ?",
+   "choix": [
+    "Le paresseux",
+    "Le panda",
+    "Le kangourou",
+    "Le koala"
+   ],
+   "reponse": 3,
+   "explication": "Il dort jusqu'à 20 heures par jour."
+  },
+  {
+   "id": "cg-0839",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quel est l'animal le plus lent du monde, parmi ces mammifères ?",
+   "choix": [
+    "Le koala",
+    "L'escargot",
+    "La tortue",
+    "Le paresseux"
+   ],
+   "reponse": 3,
+   "explication": "Il se déplace d'environ 2 m par minute."
+  },
+  {
+   "id": "cg-0840",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quel oiseau peut voler en arrière ?",
+   "choix": [
+    "Le moineau",
+    "L'aigle",
+    "Le colibri",
+    "La mouette"
+   ],
+   "reponse": 2,
+   "explication": "Ses ailes battent jusqu'à 80 fois par seconde."
+  },
+  {
+   "id": "cg-0841",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quel oiseau est le plus rapide en piqué ?",
+   "choix": [
+    "L'albatros",
+    "Le martinet",
+    "Le faucon pèlerin",
+    "L'aigle royal"
+   ],
+   "reponse": 2,
+   "explication": "Il dépasse 300 km/h en piqué."
+  },
+  {
+   "id": "cg-0842",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quel animal a la meilleure vue la nuit, parmi ceux-ci ?",
+   "choix": [
+    "Le cheval",
+    "Le lapin",
+    "Le chien",
+    "La chouette"
+   ],
+   "reponse": 3,
+   "explication": "Ses grands yeux captent très peu de lumière."
+  },
+  {
+   "id": "cg-0843",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Combien de bras a une étoile de mer, le plus souvent ?",
+   "choix": [
+    "4",
+    "8",
+    "6",
+    "5"
+   ],
+   "reponse": 3,
+   "explication": "Certaines espèces en ont beaucoup plus."
+  },
+  {
+   "id": "cg-0844",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quel animal marin a huit bras ?",
+   "choix": [
+    "La méduse",
+    "Le calmar",
+    "La seiche",
+    "La pieuvre"
+   ],
+   "reponse": 3,
+   "explication": "Le calmar et la seiche ont dix bras."
+  },
+  {
+   "id": "cg-0845",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Combien de temps vit une tortue géante des Galápagos ?",
+   "choix": [
+    "20 ans",
+    "Plus de 100 ans",
+    "40 ans",
+    "60 ans au maximum"
+   ],
+   "reponse": 1,
+   "explication": "Certaines dépassent 150 ans."
+  },
+  {
+   "id": "cg-0846",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quel animal est le meilleur ami de l'homme, selon l'expression ?",
+   "choix": [
+    "Le dauphin",
+    "Le chien",
+    "Le chat",
+    "Le cheval"
+   ],
+   "reponse": 1,
+   "explication": "Le chien est domestiqué depuis plus de 15 000 ans."
+  },
+  {
+   "id": "cg-0847",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quel insecte vit en colonie autour d'une reine et construit des fourmilières ?",
+   "choix": [
+    "La guêpe",
+    "La termite seulement",
+    "L'abeille",
+    "La fourmi"
+   ],
+   "reponse": 3,
+   "explication": "Les abeilles ont aussi une reine, mais dans une ruche."
+  },
+  {
+   "id": "cg-0848",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Comment s'appelle la femelle du sanglier ?",
+   "choix": [
+    "La hase",
+    "La truie",
+    "La biche",
+    "La laie"
+   ],
+   "reponse": 3,
+   "explication": "La hase est la femelle du lièvre."
+  },
+  {
+   "id": "cg-0849",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Comment s'appelle la femelle du cerf ?",
+   "choix": [
+    "La génisse",
+    "La chevrette",
+    "La laie",
+    "La biche"
+   ],
+   "reponse": 3,
+   "explication": "La génisse est une jeune vache."
+  },
+  {
+   "id": "cg-0850",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quelle est la plus haute espèce d'arbre au monde ?",
+   "choix": [
+    "Le chêne",
+    "Le baobab",
+    "Le séquoia à feuilles d'if",
+    "Le cèdre"
+   ],
+   "reponse": 2,
+   "explication": "Le plus haut connu, Hyperion, mesure environ 116 m."
+  },
+  {
+   "id": "cg-0851",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quel arbre a un tronc énorme et est emblématique de Madagascar et de l'Afrique ?",
+   "choix": [
+    "Le cèdre",
+    "Le baobab",
+    "Le palmier",
+    "Le teck"
+   ],
+   "reponse": 1,
+   "explication": "Il peut stocker des milliers de litres d'eau."
+  },
+  {
+   "id": "cg-0852",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quelle plante carnivore referme ses feuilles sur les insectes ?",
+   "choix": [
+    "Le nénuphar",
+    "La fougère",
+    "Le cactus",
+    "La dionée (attrape-mouche)"
+   ],
+   "reponse": 3,
+   "explication": "Elle vit à l'état sauvage en Caroline du Nord."
+  },
+  {
+   "id": "cg-0853",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quelle fleur suit la course du soleil quand elle est jeune ?",
+   "choix": [
+    "Le tournesol",
+    "La tulipe",
+    "La rose",
+    "La marguerite"
+   ],
+   "reponse": 0,
+   "explication": "Les fleurs adultes restent tournées vers l'est."
+  },
+  {
+   "id": "cg-0854",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quel champignon mortel ressemble parfois à un champignon comestible ?",
+   "choix": [
+    "L'amanite phalloïde",
+    "Le champignon de Paris",
+    "Le cèpe",
+    "La girolle"
+   ],
+   "reponse": 0,
+   "explication": "Il est responsable de la plupart des intoxications mortelles."
+  },
+  {
+   "id": "cg-0855",
+   "difficulte": 2,
+   "theme": "Nature et animaux",
+   "question": "Quel animal est le plus venimeux parmi ces serpents ?",
+   "choix": [
+    "Le python",
+    "Le taïpan du désert",
+    "La couleuvre",
+    "Le boa"
+   ],
+   "reponse": 1,
+   "explication": "Son venin est le plus puissant de tous les serpents terrestres."
+  },
+  {
+   "id": "cg-0856",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Combien de semaines de congés payés a un salarié à temps plein en France ?",
+   "choix": [
+    "3",
+    "6",
+    "4",
+    "5"
+   ],
+   "reponse": 3,
+   "explication": "Soit 2,5 jours ouvrables par mois travaillé."
+  },
+  {
+   "id": "cg-0857",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Qu'est-ce qu'une période d'essai ?",
+   "choix": [
+    "Un examen médical",
+    "Un contrat de 1 mois",
+    "Un stage non payé",
+    "Une période au début d'un contrat où chacun peut y mettre fin facilement"
+   ],
+   "reponse": 3,
+   "explication": "Sa durée dépend du contrat et du poste."
+  },
+  {
+   "id": "cg-0858",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Que signifie « BTP » ?",
+   "choix": [
+    "Bureau des transports publics",
+    "Bâtiment et travaux publics",
+    "Bureau technique professionnel",
+    "Banque de travaux privés"
+   ],
+   "reponse": 1,
+   "explication": "Le secteur emploie plus d'un million de personnes en France."
+  },
+  {
+   "id": "cg-0859",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Que signifie « TPE » ?",
+   "choix": [
+    "Travail partiel encadré",
+    "Taxe pour entreprises",
+    "Titre professionnel d'État",
+    "Très petite entreprise"
+   ],
+   "reponse": 3,
+   "explication": "Moins de 10 salariés."
+  },
+  {
+   "id": "cg-0860",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Que signifie « PME » ?",
+   "choix": [
+    "Pôle métiers et emploi",
+    "Petite et moyenne entreprise",
+    "Plan de modernisation d'entreprise",
+    "Prêt aux micro-entreprises"
+   ],
+   "reponse": 1,
+   "explication": "Moins de 250 salariés."
+  },
+  {
+   "id": "cg-0861",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Qu'est-ce qu'une alternance ?",
+   "choix": [
+    "Un contrat de 1 jour",
+    "Un poste de nuit",
+    "Une formation qui alterne cours et entreprise",
+    "Un changement de métier"
+   ],
+   "reponse": 2,
+   "explication": "Elle peut se faire en apprentissage ou en contrat de professionnalisation."
+  },
+  {
+   "id": "cg-0862",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Quel document résume le parcours d'un candidat à un emploi ?",
+   "choix": [
+    "Le contrat",
+    "Le CV",
+    "Le bulletin de paie",
+    "La lettre de mission"
+   ],
+   "reponse": 1,
+   "explication": "CV signifie curriculum vitae, « déroulement de la vie »."
+  },
+  {
+   "id": "cg-0863",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Qu'est-ce qu'un « bulletin de paie » ?",
+   "choix": [
+    "Un avis d'imposition",
+    "Un contrat de travail",
+    "Une facture",
+    "Le document qui détaille le salaire versé"
+   ],
+   "reponse": 3,
+   "explication": "Il faut le conserver sans limite de durée."
+  },
+  {
+   "id": "cg-0864",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Que signifie « CNIL » ?",
+   "choix": [
+    "Conseil numérique international",
+    "Commission nationale de l'informatique et des libertés",
+    "Centre national d'Internet et du logiciel",
+    "Comité national des inventions et logiciels"
+   ],
+   "reponse": 1,
+   "explication": "Elle protège les données personnelles en France."
+  },
+  {
+   "id": "cg-0865",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Que signifie « RGPD » ?",
+   "choix": [
+    "Règlement général sur la protection des données",
+    "Réseau global de partage des données",
+    "Règlement de gestion des projets digitaux",
+    "Registre général des personnes déclarées"
+   ],
+   "reponse": 0,
+   "explication": "Il s'applique dans l'Union européenne depuis 2018."
+  },
+  {
+   "id": "cg-0866",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Quelle est la plus grande entreprise de BTP française par le chiffre d'affaires ?",
+   "choix": [
+    "Eiffage",
+    "Bouygues",
+    "Colas",
+    "Vinci"
+   ],
+   "reponse": 3,
+   "explication": "Vinci gère aussi des autoroutes et des aéroports."
+  },
+  {
+   "id": "cg-0867",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Qu'est-ce qu'une action en Bourse ?",
+   "choix": [
+    "Une part du capital d'une entreprise",
+    "Un prêt à l'État",
+    "Un compte d'épargne",
+    "Une assurance"
+   ],
+   "reponse": 0,
+   "explication": "Une obligation, elle, est un prêt."
+  },
+  {
+   "id": "cg-0868",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Qu'est-ce qu'un livret A ?",
+   "choix": [
+    "Une assurance vie",
+    "Un compte courant",
+    "Un compte d'épargne réglementé",
+    "Un crédit immobilier"
+   ],
+   "reponse": 2,
+   "explication": "Ses intérêts ne sont pas imposés."
+  },
+  {
+   "id": "cg-0869",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Combien d'habitants compte la France environ en 2024 ?",
+   "choix": [
+    "80 millions",
+    "60 millions",
+    "50 millions",
+    "68 millions"
+   ],
+   "reponse": 3,
+   "explication": "Y compris l'outre-mer."
+  },
+  {
+   "id": "cg-0870",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Quel pays est le plus peuplé de l'Union européenne ?",
+   "choix": [
+    "L'Italie",
+    "La France",
+    "L'Allemagne",
+    "L'Espagne"
+   ],
+   "reponse": 2,
+   "explication": "Environ 84 millions d'habitants."
+  },
+  {
+   "id": "cg-0871",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Dans quelle ville siège la Cour européenne des droits de l'homme ?",
+   "choix": [
+    "Luxembourg",
+    "La Haye",
+    "Bruxelles",
+    "Strasbourg"
+   ],
+   "reponse": 3,
+   "explication": "Elle dépend du Conseil de l'Europe, pas de l'Union européenne."
+  },
+  {
+   "id": "cg-0872",
+   "difficulte": 2,
+   "theme": "Économie et société",
+   "question": "Dans quelle ville siège la Banque centrale européenne ?",
+   "choix": [
+    "Luxembourg",
+    "Francfort",
+    "Bruxelles",
+    "Paris"
+   ],
+   "reponse": 1,
+   "explication": "Elle a été créée en 1998."
+  },
+  {
+   "id": "cg-0873",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Que signifie « HTTP » ?",
+   "choix": [
+    "HyperText Transfer Protocol",
+    "Home Text Transfer Protocol",
+    "High Transfer Text Protocol",
+    "Hyper Terminal Transport Program"
+   ],
+   "reponse": 0,
+   "explication": "Le S de HTTPS signifie « Secure »."
+  },
+  {
+   "id": "cg-0874",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Que signifie « HTML » ?",
+   "choix": [
+    "HyperText Markup Language",
+    "High Tech Modern Language",
+    "Hyper Transfer Markup Link",
+    "Home Tool Markup Language"
+   ],
+   "reponse": 0,
+   "explication": "Il décrit la structure d'une page web."
+  },
+  {
+   "id": "cg-0875",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Que signifie « CSS » ?",
+   "choix": [
+    "Colored Style Syntax",
+    "Creative Style Sheets",
+    "Computer Style System",
+    "Cascading Style Sheets"
+   ],
+   "reponse": 3,
+   "explication": "Il gère l'apparence des pages web."
+  },
+  {
+   "id": "cg-0876",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Que signifie « SQL » ?",
+   "choix": [
+    "Standard Queue List",
+    "System Query Logic",
+    "Simple Question Language",
+    "Structured Query Language"
+   ],
+   "reponse": 3,
+   "explication": "Il sert à interroger des bases de données."
+  },
+  {
+   "id": "cg-0877",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Que signifie « URL » ?",
+   "choix": [
+    "Universal Remote Link",
+    "Uniform Resource Locator",
+    "Unique Reference List",
+    "User Routing Line"
+   ],
+   "reponse": 1,
+   "explication": "C'est l'adresse d'une ressource sur le web."
+  },
+  {
+   "id": "cg-0878",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Que signifie « DNS » ?",
+   "choix": [
+    "Direct Network Search",
+    "Digital Name Server",
+    "Domain Name System",
+    "Data Network Service"
+   ],
+   "reponse": 2,
+   "explication": "Il traduit les noms de domaine en adresses IP."
+  },
+  {
+   "id": "cg-0879",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Que signifie « IP » dans « adresse IP » ?",
+   "choix": [
+    "Information Path",
+    "Internet Provider",
+    "Internal Port",
+    "Internet Protocol"
+   ],
+   "reponse": 3,
+   "explication": "Une adresse IPv4 a 4 nombres de 0 à 255."
+  },
+  {
+   "id": "cg-0880",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Combien de nombres compte une adresse IPv4 ?",
+   "choix": [
+    "2",
+    "6",
+    "4",
+    "8"
+   ],
+   "reponse": 2,
+   "explication": "Par exemple 192.168.1.1."
+  },
+  {
+   "id": "cg-0881",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Qui a fondé Tesla en tant qu'entreprise, avant l'arrivée d'Elon Musk ?",
+   "choix": [
+    "Martin Eberhard et Marc Tarpenning",
+    "Larry Page",
+    "Jeff Bezos",
+    "Elon Musk seul"
+   ],
+   "reponse": 0,
+   "explication": "Musk arrive comme principal investisseur en 2004."
+  },
+  {
+   "id": "cg-0882",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Quel réseau social a été racheté en 2022 par Elon Musk ?",
+   "choix": [
+    "Facebook",
+    "Snapchat",
+    "Twitter",
+    "Instagram"
+   ],
+   "reponse": 2,
+   "explication": "Il est renommé X en 2023."
+  },
+  {
+   "id": "cg-0883",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Quelle entreprise a créé ChatGPT ?",
+   "choix": [
+    "Microsoft",
+    "Meta",
+    "Google",
+    "OpenAI"
+   ],
+   "reponse": 3,
+   "explication": "Il est lancé en novembre 2022."
+  },
+  {
+   "id": "cg-0884",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Quelle entreprise a créé l'assistant Claude ?",
+   "choix": [
+    "Mistral AI",
+    "Google",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "reponse": 3,
+   "explication": "Anthropic est fondée en 2021."
+  },
+  {
+   "id": "cg-0885",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Quelle entreprise française développe des modèles d'IA comme « Le Chat » ?",
+   "choix": [
+    "Dassault Systèmes",
+    "Mistral AI",
+    "Capgemini",
+    "Ubisoft"
+   ],
+   "reponse": 1,
+   "explication": "Elle est fondée à Paris en 2023."
+  },
+  {
+   "id": "cg-0886",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Quel français a fondé le jeu vidéo Ubisoft avec ses frères ?",
+   "choix": [
+    "Frédérick Raynal",
+    "Yves Guillemot",
+    "Michel Ancel",
+    "Éric Chahi"
+   ],
+   "reponse": 1,
+   "explication": "Ubisoft est fondé en 1986 en Bretagne."
+  },
+  {
+   "id": "cg-0887",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Quelle console de Nintendo est sortie en 2017 et se joue en portable ou sur TV ?",
+   "choix": [
+    "La Switch",
+    "La Wii U",
+    "La 3DS",
+    "La GameCube"
+   ],
+   "reponse": 0,
+   "explication": "Elle se vend à plus de 140 millions d'exemplaires."
+  },
+  {
+   "id": "cg-0888",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Quel logiciel libre est le système d'exploitation de la plupart des serveurs web ?",
+   "choix": [
+    "MS-DOS",
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "reponse": 3,
+   "explication": "Android repose aussi sur le noyau Linux."
+  },
+  {
+   "id": "cg-0889",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Qui a inventé la machine à calculer mécanique « Pascaline » ?",
+   "choix": [
+    "Leibniz",
+    "Charles Babbage",
+    "Blaise Pascal",
+    "René Descartes"
+   ],
+   "reponse": 2,
+   "explication": "Il la conçoit vers 1642 pour aider son père."
+  },
+  {
+   "id": "cg-0890",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Qui a conçu la « machine analytique », ancêtre de l'ordinateur, au XIXe siècle ?",
+   "choix": [
+    "Alan Turing",
+    "Charles Babbage",
+    "John von Neumann",
+    "Ada Lovelace"
+   ],
+   "reponse": 1,
+   "explication": "Ada Lovelace a écrit le premier programme pour cette machine."
+  },
+  {
+   "id": "cg-0891",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Qui a inventé le stéthoscope ?",
+   "choix": [
+    "René Laennec",
+    "Louis Pasteur",
+    "Ambroise Paré",
+    "Claude Bernard"
+   ],
+   "reponse": 0,
+   "explication": "En 1816, à Paris."
+  },
+  {
+   "id": "cg-0892",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Quelle invention de 1876 permet de se parler à distance par fil ?",
+   "choix": [
+    "La radio",
+    "Le télégraphe",
+    "Le fax",
+    "Le téléphone"
+   ],
+   "reponse": 3,
+   "explication": "Le télégraphe transmettait des signaux, pas la voix."
+  },
+  {
+   "id": "cg-0893",
+   "difficulte": 2,
+   "theme": "Tech et inventions",
+   "question": "Qui est considéré comme l'inventeur de la radio, prix Nobel en 1909 ?",
+   "choix": [
+    "Guglielmo Marconi",
+    "Thomas Edison",
+    "Nikola Tesla",
+    "Heinrich Hertz"
+   ],
+   "reponse": 0,
+   "explication": "Tesla a aussi revendiqué l'invention."
+  },
+  {
+   "id": "cg-0894",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "De quelle région vient le kouign-amann ?",
+   "choix": [
+    "La Bretagne",
+    "La Normandie",
+    "Le Pays basque",
+    "L'Alsace"
+   ],
+   "reponse": 0,
+   "explication": "Son nom veut dire « gâteau au beurre » en breton."
+  },
+  {
+   "id": "cg-0895",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "De quelle région vient le gâteau basque ?",
+   "choix": [
+    "Le Pays basque",
+    "La Bretagne",
+    "La Provence",
+    "La Savoie"
+   ],
+   "reponse": 0,
+   "explication": "Il est fourré de crème pâtissière ou de cerises noires."
+  },
+  {
+   "id": "cg-0896",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "De quelle région vient la fondue savoyarde ?",
+   "choix": [
+    "Le Jura seulement",
+    "L'Alsace",
+    "L'Auvergne",
+    "La Savoie"
+   ],
+   "reponse": 3,
+   "explication": "On y trempe du pain dans du fromage fondu."
+  },
+  {
+   "id": "cg-0897",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "De quelle région vient l'aligot ?",
+   "choix": [
+    "L'Aubrac, en Occitanie et Auvergne",
+    "La Normandie",
+    "La Bretagne",
+    "La Provence"
+   ],
+   "reponse": 0,
+   "explication": "Purée de pommes de terre mêlée de tome fraîche."
+  },
+  {
+   "id": "cg-0898",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "Quel fromage normand a une croûte fleurie et une forme ronde ?",
+   "choix": [
+    "Le camembert",
+    "Le reblochon",
+    "Le comté",
+    "Le cantal"
+   ],
+   "reponse": 0,
+   "explication": "L'AOP s'appelle « Camembert de Normandie »."
+  },
+  {
+   "id": "cg-0899",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "Quel fromage est une pâte pressée cuite du Jura ?",
+   "choix": [
+    "Le brie",
+    "Le camembert",
+    "Le comté",
+    "Le roquefort"
+   ],
+   "reponse": 2,
+   "explication": "Il faut environ 400 litres de lait pour une meule."
+  },
+  {
+   "id": "cg-0900",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "Quel ingrédient donne sa couleur verte au pesto ?",
+   "choix": [
+    "Le basilic",
+    "La menthe",
+    "Les épinards",
+    "Le persil"
+   ],
+   "reponse": 0,
+   "explication": "Le pesto genovese contient aussi des pignons et du parmesan."
+  },
+  {
+   "id": "cg-0901",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "Quelle pâte italienne a la forme de petits nœuds papillon ?",
+   "choix": [
+    "Les tagliatelle",
+    "Les farfalle",
+    "Les penne",
+    "Les fusilli"
+   ],
+   "reponse": 1,
+   "explication": "« Farfalle » veut dire papillons."
+  },
+  {
+   "id": "cg-0902",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "Quel plat japonais est un bouillon de nouilles ?",
+   "choix": [
+    "Les sushis",
+    "Les gyozas",
+    "Les ramen",
+    "Le tempura"
+   ],
+   "reponse": 2,
+   "explication": "Le bouillon peut être au miso, au soja ou au porc."
+  },
+  {
+   "id": "cg-0903",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "Quel plat espagnol est une soupe froide de tomates ?",
+   "choix": [
+    "Le gaspacho",
+    "Les churros",
+    "La paella",
+    "La tortilla"
+   ],
+   "reponse": 0,
+   "explication": "Il vient d'Andalousie."
+  },
+  {
+   "id": "cg-0904",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "Quel plat mexicain est une galette de maïs garnie ?",
+   "choix": [
+    "Le chili",
+    "Les nachos",
+    "Le taco",
+    "Le burrito seulement"
+   ],
+   "reponse": 2,
+   "explication": "La tortilla de maïs est la base."
+  },
+  {
+   "id": "cg-0905",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "Quel plat libanais est une salade de boulgour et de persil ?",
+   "choix": [
+    "Le falafel",
+    "Le houmous",
+    "Le baba ghanouj",
+    "Le taboulé"
+   ],
+   "reponse": 3,
+   "explication": "La version libanaise contient surtout du persil."
+  },
+  {
+   "id": "cg-0906",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "Quelle boisson anglaise est servie traditionnellement à 17 heures ?",
+   "choix": [
+    "Le thé",
+    "Le cidre",
+    "La bière",
+    "Le café"
+   ],
+   "reponse": 0,
+   "explication": "Le « five o'clock tea »."
+  },
+  {
+   "id": "cg-0907",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "Quel alcool est fabriqué à partir de canne à sucre ?",
+   "choix": [
+    "Le rhum",
+    "La vodka",
+    "Le whisky",
+    "Le gin"
+   ],
+   "reponse": 0,
+   "explication": "Il est emblématique des Antilles."
+  },
+  {
+   "id": "cg-0908",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "Quel fruit sec entre dans la composition du nougat de Montélimar ?",
+   "choix": [
+    "La noisette seulement",
+    "La pistache seulement",
+    "L'amande",
+    "La noix"
+   ],
+   "reponse": 2,
+   "explication": "Il contient au moins 28 % d'amandes."
+  },
+  {
+   "id": "cg-0909",
+   "difficulte": 2,
+   "theme": "Gastronomie",
+   "question": "Quel plat bordelais se prépare avec une sauce au vin rouge et à la moelle ?",
+   "choix": [
+    "Le pot-au-feu",
+    "La blanquette",
+    "Le bœuf bourguignon",
+    "L'entrecôte à la bordelaise"
+   ],
+   "reponse": 3,
+   "explication": "La sauce bordelaise utilise des échalotes et du vin de Bordeaux."
+  },
+  {
+   "id": "cg-0910",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quelle déesse grecque est la femme de Zeus ?",
+   "choix": [
+    "Déméter",
+    "Athéna",
+    "Aphrodite",
+    "Héra"
+   ],
+   "reponse": 3,
+   "explication": "Elle est la déesse du mariage."
+  },
+  {
+   "id": "cg-0911",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quel dieu grec est le dieu du vin et de la fête ?",
+   "choix": [
+    "Arès",
+    "Dionysos",
+    "Apollon",
+    "Hermès"
+   ],
+   "reponse": 1,
+   "explication": "Bacchus est son équivalent romain."
+  },
+  {
+   "id": "cg-0912",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quel dieu grec forge les armes des dieux ?",
+   "choix": [
+    "Héphaïstos",
+    "Arès",
+    "Hermès",
+    "Poséidon"
+   ],
+   "reponse": 0,
+   "explication": "Vulcain est son équivalent romain."
+  },
+  {
+   "id": "cg-0913",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quel dieu grec est le dieu de la lumière et des arts ?",
+   "choix": [
+    "Zeus",
+    "Hélios",
+    "Apollon",
+    "Dionysos"
+   ],
+   "reponse": 2,
+   "explication": "Il est le frère jumeau d'Artémis."
+  },
+  {
+   "id": "cg-0914",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quelle déesse grecque est celle de la chasse ?",
+   "choix": [
+    "Athéna",
+    "Artémis",
+    "Héra",
+    "Hestia"
+   ],
+   "reponse": 1,
+   "explication": "Diane est son équivalent romain."
+  },
+  {
+   "id": "cg-0915",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quel héros grec a tué la Méduse ?",
+   "choix": [
+    "Héraclès",
+    "Thésée",
+    "Jason",
+    "Persée"
+   ],
+   "reponse": 3,
+   "explication": "Il utilise un bouclier poli comme un miroir."
+  },
+  {
+   "id": "cg-0916",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quel héros grec est parti chercher la Toison d'or ?",
+   "choix": [
+    "Persée",
+    "Achille",
+    "Ulysse",
+    "Jason"
+   ],
+   "reponse": 3,
+   "explication": "Il voyage à bord de l'Argo avec les Argonautes."
+  },
+  {
+   "id": "cg-0917",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quel personnage a volé trop près du soleil avec des ailes de cire ?",
+   "choix": [
+    "Orphée",
+    "Icare",
+    "Dédale",
+    "Phaéton"
+   ],
+   "reponse": 1,
+   "explication": "Son père Dédale avait fabriqué les ailes."
+  },
+  {
+   "id": "cg-0918",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quel personnage tombe amoureux de son propre reflet ?",
+   "choix": [
+    "Orphée",
+    "Adonis",
+    "Narcisse",
+    "Écho"
+   ],
+   "reponse": 2,
+   "explication": "Le mot « narcissisme » en vient."
+  },
+  {
+   "id": "cg-0919",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quel musicien est descendu aux Enfers chercher Eurydice ?",
+   "choix": [
+    "Orphée",
+    "Ulysse",
+    "Apollon",
+    "Hermès"
+   ],
+   "reponse": 0,
+   "explication": "Il se retourne trop tôt et la perd."
+  },
+  {
+   "id": "cg-0920",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quelles créatures attiraient les marins par leur chant dans l'Odyssée ?",
+   "choix": [
+    "Les nymphes",
+    "Les sirènes",
+    "Les gorgones",
+    "Les harpies"
+   ],
+   "reponse": 1,
+   "explication": "Ulysse se fait attacher au mât pour les écouter."
+  },
+  {
+   "id": "cg-0921",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quel géant à un œil Ulysse aveugle-t-il ?",
+   "choix": [
+    "Atlas",
+    "Typhon",
+    "Polyphème, un cyclope",
+    "Goliath"
+   ],
+   "reponse": 2,
+   "explication": "Ulysse lui dit s'appeler « Personne »."
+  },
+  {
+   "id": "cg-0922",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quel roi grec changeait tout ce qu'il touchait en or ?",
+   "choix": [
+    "Agamemnon",
+    "Minos",
+    "Crésus",
+    "Midas"
+   ],
+   "reponse": 3,
+   "explication": "Même sa nourriture devenait de l'or."
+  },
+  {
+   "id": "cg-0923",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Qui est le dieu principal de la mythologie nordique ?",
+   "choix": [
+    "Odin",
+    "Thor",
+    "Baldr",
+    "Loki"
+   ],
+   "reponse": 0,
+   "explication": "Il a sacrifié un œil pour la sagesse."
+  },
+  {
+   "id": "cg-0924",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Comment s'appelle le paradis des guerriers dans la mythologie nordique ?",
+   "choix": [
+    "Le Walhall de Wagner seulement",
+    "Asgard seulement",
+    "L'Olympe",
+    "Le Valhalla"
+   ],
+   "reponse": 3,
+   "explication": "Les valkyries y conduisent les guerriers morts au combat."
+  },
+  {
+   "id": "cg-0925",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quelle fête juive célèbre la lumière pendant huit jours ?",
+   "choix": [
+    "Yom Kippour",
+    "Pourim",
+    "Hanoucca",
+    "Pessah"
+   ],
+   "reponse": 2,
+   "explication": "On allume une bougie de plus chaque soir."
+  },
+  {
+   "id": "cg-0926",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quelle ville est sainte pour le judaïsme, le christianisme et l'islam ?",
+   "choix": [
+    "Bethléem",
+    "Rome",
+    "Jérusalem",
+    "La Mecque"
+   ],
+   "reponse": 2,
+   "explication": "On y trouve le mur des Lamentations, le Saint-Sépulcre et le Dôme du Rocher."
+  },
+  {
+   "id": "cg-0927",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quelle est la ville sainte principale de l'islam ?",
+   "choix": [
+    "Médine",
+    "Istanbul",
+    "La Mecque",
+    "Jérusalem"
+   ],
+   "reponse": 2,
+   "explication": "Le pèlerinage s'appelle le hajj."
+  },
+  {
+   "id": "cg-0928",
+   "difficulte": 2,
+   "theme": "Mythologie et religions",
+   "question": "Quel dieu hindou a une tête d'éléphant ?",
+   "choix": [
+    "Ganesh",
+    "Shiva",
+    "Vishnou",
+    "Krishna"
+   ],
+   "reponse": 0,
+   "explication": "Il lève les obstacles."
+  }
+ ]
+}

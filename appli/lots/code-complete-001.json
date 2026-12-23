@@ -1,0 +1,939 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "code-complete",
+ "id": "code-complete-001",
+ "titre": "Complète le code, lot 1",
+ "elements": [
+  {
+   "id": "co-0001",
+   "difficulte": 1,
+   "langage": "js",
+   "consigne": "Déclarer une variable qu'on ne réaffectera pas.",
+   "code": "___ PI = 3.14159;",
+   "choix": [
+    "var",
+    "const",
+    "static",
+    "let"
+   ],
+   "explication": "const empêche la réaffectation.",
+   "reponse": 1
+  },
+  {
+   "id": "co-0002",
+   "difficulte": 1,
+   "langage": "js",
+   "consigne": "Afficher un message dans la console.",
+   "code": "console.___(\"Bonjour\");",
+   "choix": [
+    "write",
+    "print",
+    "log",
+    "echo"
+   ],
+   "explication": "console.log affiche dans la console du navigateur ou de Node.",
+   "reponse": 2
+  },
+  {
+   "id": "co-0003",
+   "difficulte": 1,
+   "langage": "js",
+   "consigne": "Ajouter un élément à la fin du tableau.",
+   "code": "const t = [1, 2];\nt.___(3);",
+   "choix": [
+    "insert",
+    "append",
+    "add",
+    "push"
+   ],
+   "explication": "push ajoute à la fin ; unshift ajoute au début.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0004",
+   "difficulte": 2,
+   "langage": "js",
+   "consigne": "Garder seulement les nombres positifs.",
+   "code": "const positifs = nombres.___(n => n > 0);",
+   "choix": [
+    "reduce",
+    "find",
+    "map",
+    "filter"
+   ],
+   "explication": "filter garde les éléments pour lesquels la fonction renvoie true.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0005",
+   "difficulte": 2,
+   "langage": "js",
+   "consigne": "Transformer chaque prix en prix TTC.",
+   "code": "const ttc = prix.___(p => p * 1.2);",
+   "choix": [
+    "forEach",
+    "map",
+    "filter",
+    "some"
+   ],
+   "explication": "map renvoie un nouveau tableau avec le résultat de la fonction.",
+   "reponse": 1
+  },
+  {
+   "id": "co-0006",
+   "difficulte": 2,
+   "langage": "js",
+   "consigne": "Trouver le premier utilisateur majeur.",
+   "code": "const u = users.___(u => u.age >= 18);",
+   "choix": [
+    "some",
+    "filter",
+    "every",
+    "find"
+   ],
+   "explication": "find renvoie le premier élément qui correspond (ou undefined).",
+   "reponse": 3
+  },
+  {
+   "id": "co-0007",
+   "difficulte": 2,
+   "langage": "js",
+   "consigne": "Attendre la réponse du serveur.",
+   "code": "const rep = ___ fetch(\"/api\");",
+   "choix": [
+    "then",
+    "await",
+    "yield",
+    "async"
+   ],
+   "explication": "await attend la fin d'une promesse, dans une fonction async.",
+   "reponse": 1
+  },
+  {
+   "id": "co-0008",
+   "difficulte": 2,
+   "langage": "js",
+   "consigne": "Écouter le clic sur le bouton.",
+   "code": "bouton.___(\"click\", () => ouvrir());",
+   "choix": [
+    "addEventListener",
+    "on",
+    "listen",
+    "bind"
+   ],
+   "explication": "addEventListener attache une fonction à un événement.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0009",
+   "difficulte": 2,
+   "langage": "js",
+   "consigne": "Récupérer l'élément d'id « titre ».",
+   "code": "const h = document.___(\"#titre\");",
+   "choix": [
+    "getElement",
+    "querySelector",
+    "find",
+    "select"
+   ],
+   "explication": "querySelector prend un sélecteur CSS.",
+   "reponse": 1
+  },
+  {
+   "id": "co-0010",
+   "difficulte": 2,
+   "langage": "js",
+   "consigne": "Convertir un objet en texte JSON.",
+   "code": "const texte = JSON.___(objet);",
+   "choix": [
+    "parse",
+    "encode",
+    "toString",
+    "stringify"
+   ],
+   "explication": "stringify va de l'objet vers le texte, parse fait l'inverse.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0011",
+   "difficulte": 3,
+   "langage": "js",
+   "consigne": "Insérer une variable dans une chaîne.",
+   "code": "const msg = `Bonjour ___`;",
+   "choix": [
+    "${nom}",
+    "%nom%",
+    "{nom}",
+    "#{nom}"
+   ],
+   "explication": "Dans un gabarit entre accents graves, ${…} insère une expression.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0012",
+   "difficulte": 3,
+   "langage": "js",
+   "consigne": "Copier l'objet en changeant l'âge.",
+   "code": "const v2 = { ___, age: 21 };",
+   "choix": [
+    "*v1",
+    "&v1",
+    "v1",
+    "...v1"
+   ],
+   "explication": "La décomposition ... copie toutes les propriétés.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0013",
+   "difficulte": 2,
+   "langage": "js",
+   "consigne": "Vérifier qu'au moins une note est sous la moyenne.",
+   "code": "const alerte = notes.___(n => n < 10);",
+   "choix": [
+    "every",
+    "includes",
+    "some",
+    "find"
+   ],
+   "explication": "some renvoie true si au moins un élément correspond.",
+   "reponse": 2
+  },
+  {
+   "id": "co-0014",
+   "difficulte": 1,
+   "langage": "python",
+   "consigne": "Afficher chaque élément de la liste.",
+   "code": "fruits = [\"pomme\", \"kiwi\"]\n___ f in fruits:\n    print(f)",
+   "choix": [
+    "loop",
+    "for",
+    "each",
+    "while"
+   ],
+   "explication": "En Python, on parcourt une liste avec « for élément in liste ».",
+   "reponse": 1
+  },
+  {
+   "id": "co-0015",
+   "difficulte": 1,
+   "langage": "python",
+   "consigne": "Définir une fonction.",
+   "code": "___ saluer(nom):\n    print(\"Salut\", nom)",
+   "choix": [
+    "function",
+    "def",
+    "fn",
+    "func"
+   ],
+   "explication": "Une fonction Python commence par def.",
+   "reponse": 1
+  },
+  {
+   "id": "co-0016",
+   "difficulte": 1,
+   "langage": "python",
+   "consigne": "Ajouter un élément à la liste.",
+   "code": "notes = [12]\nnotes.___(15)",
+   "choix": [
+    "push",
+    "insert",
+    "add",
+    "append"
+   ],
+   "explication": "append ajoute à la fin de la liste.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0017",
+   "difficulte": 1,
+   "langage": "python",
+   "consigne": "Tester un autre cas.",
+   "code": "if n > 0:\n    print(\"positif\")\n___ n < 0:\n    print(\"négatif\")",
+   "choix": [
+    "or if",
+    "elseif",
+    "else if",
+    "elif"
+   ],
+   "explication": "Python écrit elif.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0018",
+   "difficulte": 2,
+   "langage": "python",
+   "consigne": "Ouvrir un fichier et le fermer automatiquement.",
+   "code": "___ open(\"notes.txt\") as f:\n    texte = f.read()",
+   "choix": [
+    "try",
+    "using",
+    "with",
+    "open"
+   ],
+   "explication": "with ferme le fichier à la sortie du bloc, même en cas d'erreur.",
+   "reponse": 2
+  },
+  {
+   "id": "co-0019",
+   "difficulte": 2,
+   "langage": "python",
+   "consigne": "Parcourir avec l'indice et la valeur.",
+   "code": "for i, mot in ___(mots):\n    print(i, mot)",
+   "choix": [
+    "range",
+    "zip",
+    "index",
+    "enumerate"
+   ],
+   "explication": "enumerate donne des paires (indice, valeur).",
+   "reponse": 3
+  },
+  {
+   "id": "co-0020",
+   "difficulte": 2,
+   "langage": "python",
+   "consigne": "Parcourir les clés et les valeurs du dictionnaire.",
+   "code": "for cle, val in d.___():\n    print(cle, val)",
+   "choix": [
+    "keys",
+    "items",
+    "values",
+    "pairs"
+   ],
+   "explication": "items donne des paires (clé, valeur).",
+   "reponse": 1
+  },
+  {
+   "id": "co-0021",
+   "difficulte": 2,
+   "langage": "python",
+   "consigne": "Gérer l'erreur si la saisie n'est pas un nombre.",
+   "code": "try:\n    n = int(texte)\n___ ValueError:\n    n = 0",
+   "choix": [
+    "except",
+    "catch",
+    "error",
+    "finally"
+   ],
+   "explication": "Python utilise try / except.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0022",
+   "difficulte": 2,
+   "langage": "python",
+   "consigne": "Construire la liste des carrés.",
+   "code": "carres = [x * x ___ x in range(5)]",
+   "choix": [
+    "for",
+    "in",
+    "of",
+    "each"
+   ],
+   "explication": "Une compréhension de liste : [expression for x in itérable].",
+   "reponse": 0
+  },
+  {
+   "id": "co-0023",
+   "difficulte": 2,
+   "langage": "python",
+   "consigne": "Découper la phrase en mots.",
+   "code": "mots = phrase.___(\" \")",
+   "choix": [
+    "split",
+    "divide",
+    "explode",
+    "cut"
+   ],
+   "explication": "split découpe selon un séparateur.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0024",
+   "difficulte": 3,
+   "langage": "python",
+   "consigne": "Créer une classe avec un constructeur.",
+   "code": "class Chien:\n    def ___(self, nom):\n        self.nom = nom",
+   "choix": [
+    "__init__",
+    "init",
+    "constructor",
+    "__new__"
+   ],
+   "explication": "__init__ initialise l'objet après sa création.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0025",
+   "difficulte": 3,
+   "langage": "python",
+   "consigne": "Renvoyer les valeurs une par une, sans créer de liste.",
+   "code": "def compter(n):\n    for i in range(n):\n        ___ i",
+   "choix": [
+    "yield",
+    "return",
+    "give",
+    "emit"
+   ],
+   "explication": "yield fait de la fonction un générateur.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0026",
+   "difficulte": 2,
+   "langage": "python",
+   "consigne": "Tester si la clé existe dans le dictionnaire.",
+   "code": "if \"ville\" ___ profil:\n    print(profil[\"ville\"])",
+   "choix": [
+    "contains",
+    "exists",
+    "has",
+    "in"
+   ],
+   "explication": "L'opérateur in teste la présence d'une clé.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0027",
+   "difficulte": 1,
+   "langage": "python",
+   "consigne": "Lire une saisie au clavier.",
+   "code": "nom = ___(\"Ton nom ? \")",
+   "choix": [
+    "ask",
+    "input",
+    "scan",
+    "read"
+   ],
+   "explication": "input affiche le message et renvoie le texte saisi.",
+   "reponse": 1
+  },
+  {
+   "id": "co-0028",
+   "difficulte": 1,
+   "langage": "java",
+   "consigne": "Point d'entrée du programme.",
+   "code": "public static void ___(String[] args) {\n  System.out.println(\"Hello\");\n}",
+   "choix": [
+    "init",
+    "run",
+    "start",
+    "main"
+   ],
+   "explication": "La JVM cherche la méthode main.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0029",
+   "difficulte": 1,
+   "langage": "java",
+   "consigne": "Déclarer un nombre entier.",
+   "code": "___ age = 20;",
+   "choix": [
+    "num",
+    "int",
+    "integer",
+    "number"
+   ],
+   "explication": "int est le type primitif des entiers.",
+   "reponse": 1
+  },
+  {
+   "id": "co-0030",
+   "difficulte": 1,
+   "langage": "java",
+   "consigne": "Afficher avec un retour à la ligne.",
+   "code": "System.out.___(\"Bonjour\");",
+   "choix": [
+    "write",
+    "printf",
+    "print",
+    "println"
+   ],
+   "explication": "println ajoute un retour à la ligne, print non.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0031",
+   "difficulte": 2,
+   "langage": "java",
+   "consigne": "Hériter de la classe Animal.",
+   "code": "public class Chien ___ Animal {\n}",
+   "choix": [
+    "extends",
+    "implements",
+    ":",
+    "inherits"
+   ],
+   "explication": "extends pour une classe, implements pour une interface.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0032",
+   "difficulte": 2,
+   "langage": "java",
+   "consigne": "Implémenter une interface.",
+   "code": "public class Rond ___ Forme {\n}",
+   "choix": [
+    "with",
+    "uses",
+    "implements",
+    "extends"
+   ],
+   "explication": "Une classe implémente une ou plusieurs interfaces.",
+   "reponse": 2
+  },
+  {
+   "id": "co-0033",
+   "difficulte": 2,
+   "langage": "java",
+   "consigne": "Créer un objet.",
+   "code": "Personne p = ___ Personne(\"Léa\");",
+   "choix": [
+    "new",
+    "create",
+    "init",
+    "make"
+   ],
+   "explication": "new appelle le constructeur.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0034",
+   "difficulte": 2,
+   "langage": "java",
+   "consigne": "Rendre l'attribut invisible hors de la classe.",
+   "code": "___ String motDePasse;",
+   "choix": [
+    "hidden",
+    "private",
+    "public",
+    "protected"
+   ],
+   "explication": "private réserve l'accès à la classe elle-même (encapsulation).",
+   "reponse": 1
+  },
+  {
+   "id": "co-0035",
+   "difficulte": 2,
+   "langage": "java",
+   "consigne": "Ajouter un élément à la liste.",
+   "code": "List<String> l = new ArrayList<>();\nl.___(\"a\");",
+   "choix": [
+    "append",
+    "push",
+    "put",
+    "add"
+   ],
+   "explication": "Les collections Java utilisent add.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0036",
+   "difficulte": 2,
+   "langage": "java",
+   "consigne": "Associer une clé à une valeur.",
+   "code": "Map<String, Integer> ages = new HashMap<>();\nages.___(\"Léa\", 20);",
+   "choix": [
+    "insert",
+    "put",
+    "add",
+    "set"
+   ],
+   "explication": "Une Map utilise put(clé, valeur).",
+   "reponse": 1
+  },
+  {
+   "id": "co-0037",
+   "difficulte": 2,
+   "langage": "java",
+   "consigne": "Récupérer la taille de la liste.",
+   "code": "int n = liste.___();",
+   "choix": [
+    "length",
+    "count",
+    "length()",
+    "size"
+   ],
+   "explication": "size() pour les collections, length pour les tableaux, length() pour les String.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0038",
+   "difficulte": 3,
+   "langage": "java",
+   "consigne": "Déclarer une méthode partagée par la classe, sans objet.",
+   "code": "public ___ int carre(int x) {\n  return x * x;\n}",
+   "choix": [
+    "final",
+    "static",
+    "const",
+    "shared"
+   ],
+   "explication": "Une méthode static s'appelle sur la classe : Outils.carre(3).",
+   "reponse": 1
+  },
+  {
+   "id": "co-0039",
+   "difficulte": 3,
+   "langage": "java",
+   "consigne": "Capturer une erreur.",
+   "code": "try {\n  lire();\n} ___ (IOException e) {\n  e.printStackTrace();\n}",
+   "choix": [
+    "handle",
+    "catch",
+    "except",
+    "error"
+   ],
+   "explication": "Java utilise try / catch.",
+   "reponse": 1
+  },
+  {
+   "id": "co-0040",
+   "difficulte": 3,
+   "langage": "java",
+   "consigne": "Redéfinir la méthode du parent.",
+   "code": "___\npublic String toString() {\n  return nom;\n}",
+   "choix": [
+    "@Override",
+    "@Parent",
+    "@Redefine",
+    "@Super"
+   ],
+   "explication": "@Override demande au compilateur de vérifier la redéfinition.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0041",
+   "difficulte": 1,
+   "langage": "c",
+   "consigne": "Inclure la bibliothèque d'entrées-sorties.",
+   "code": "#include <___>",
+   "choix": [
+    "stdio.h",
+    "stdlib.h",
+    "string.h",
+    "io.h"
+   ],
+   "explication": "printf et scanf sont dans stdio.h.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0042",
+   "difficulte": 1,
+   "langage": "c",
+   "consigne": "Afficher un entier.",
+   "code": "printf(\"___\\n\", n);",
+   "choix": [
+    "%d",
+    "%s",
+    "%f",
+    "%c"
+   ],
+   "explication": "%d pour un int, %f pour un double, %s pour une chaîne.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0043",
+   "difficulte": 2,
+   "langage": "c",
+   "consigne": "Récupérer l'adresse de la variable.",
+   "code": "int x = 4;\nint *p = ___x;",
+   "choix": [
+    "&",
+    "*",
+    "#",
+    "@"
+   ],
+   "explication": "& donne l'adresse, * la déréférence.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0044",
+   "difficulte": 2,
+   "langage": "c",
+   "consigne": "Allouer un tableau de 10 entiers.",
+   "code": "int *t = ___(10 * sizeof(int));",
+   "choix": [
+    "new",
+    "malloc",
+    "alloc",
+    "calloc(10)"
+   ],
+   "explication": "malloc réserve une zone mémoire ; à libérer avec free.",
+   "reponse": 1
+  },
+  {
+   "id": "co-0045",
+   "difficulte": 2,
+   "langage": "c",
+   "consigne": "Libérer la mémoire allouée.",
+   "code": "___(t);",
+   "choix": [
+    "release",
+    "delete",
+    "free",
+    "dispose"
+   ],
+   "explication": "Chaque malloc a son free.",
+   "reponse": 2
+  },
+  {
+   "id": "co-0046",
+   "difficulte": 2,
+   "langage": "c",
+   "consigne": "Calculer la longueur d'une chaîne.",
+   "code": "#include <string.h>\nsize_t n = ___(mot);",
+   "choix": [
+    "strlen",
+    "strsize",
+    "length",
+    "sizeof"
+   ],
+   "explication": "strlen compte les caractères avant le \\0.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0047",
+   "difficulte": 2,
+   "langage": "c",
+   "consigne": "Comparer deux chaînes.",
+   "code": "if (___(a, b) == 0) {\n  printf(\"égales\\n\");\n}",
+   "choix": [
+    "strcmp",
+    "compare",
+    "strcpy",
+    "equals"
+   ],
+   "explication": "strcmp renvoie 0 si les chaînes sont identiques.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0048",
+   "difficulte": 3,
+   "langage": "c",
+   "consigne": "Définir un type structuré.",
+   "code": "typedef ___ {\n  char nom[20];\n  int age;\n} Personne;",
+   "choix": [
+    "struct",
+    "class",
+    "record",
+    "object"
+   ],
+   "explication": "struct regroupe plusieurs champs.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0049",
+   "difficulte": 3,
+   "langage": "c",
+   "consigne": "Accéder au champ via un pointeur.",
+   "code": "Personne *p = &moi;\nprintf(\"%d\\n\", p___age);",
+   "choix": [
+    "=>",
+    "::",
+    ".",
+    "->"
+   ],
+   "explication": "p->age équivaut à (*p).age.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0050",
+   "difficulte": 2,
+   "langage": "c",
+   "consigne": "Lire un entier au clavier.",
+   "code": "int n;\nscanf(\"%d\", ___);",
+   "choix": [
+    "*n",
+    "n",
+    "&n",
+    "#n"
+   ],
+   "explication": "scanf a besoin de l'adresse de la variable.",
+   "reponse": 2
+  },
+  {
+   "id": "co-0051",
+   "difficulte": 1,
+   "langage": "sql",
+   "consigne": "Récupérer toutes les colonnes.",
+   "code": "SELECT ___ FROM films;",
+   "choix": [
+    "*",
+    "ALL",
+    "COLUMNS",
+    "%"
+   ],
+   "explication": "L'étoile sélectionne toutes les colonnes.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0052",
+   "difficulte": 1,
+   "langage": "sql",
+   "consigne": "Filtrer les lignes.",
+   "code": "SELECT nom FROM clients ___ ville = 'Lyon';",
+   "choix": [
+    "FILTER",
+    "WHEN",
+    "IF",
+    "WHERE"
+   ],
+   "explication": "WHERE filtre les lignes.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0053",
+   "difficulte": 1,
+   "langage": "sql",
+   "consigne": "Trier par nom.",
+   "code": "SELECT nom FROM clients ___ nom;",
+   "choix": [
+    "ARRANGE",
+    "GROUP BY",
+    "SORT BY",
+    "ORDER BY"
+   ],
+   "explication": "ORDER BY trie, ASC par défaut.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0054",
+   "difficulte": 2,
+   "langage": "sql",
+   "consigne": "Compter par catégorie.",
+   "code": "SELECT categorie, COUNT(*)\nFROM produits\n___ categorie;",
+   "choix": [
+    "GROUP BY",
+    "ORDER BY",
+    "PARTITION",
+    "SPLIT BY"
+   ],
+   "explication": "GROUP BY crée un groupe par valeur.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0055",
+   "difficulte": 2,
+   "langage": "sql",
+   "consigne": "Supprimer les doublons.",
+   "code": "SELECT ___ ville FROM clients;",
+   "choix": [
+    "DISTINCT",
+    "UNIQUE",
+    "SINGLE",
+    "ONLY"
+   ],
+   "explication": "DISTINCT retire les lignes identiques.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0056",
+   "difficulte": 2,
+   "langage": "sql",
+   "consigne": "Chercher les noms commençant par M.",
+   "code": "SELECT nom FROM clients WHERE nom ___ 'M%';",
+   "choix": [
+    "MATCH",
+    "IN",
+    "=",
+    "LIKE"
+   ],
+   "explication": "LIKE avec % pour n'importe quelle suite.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0057",
+   "difficulte": 2,
+   "langage": "sql",
+   "consigne": "Garder seulement les 5 premières lignes (SQLite, MySQL, PostgreSQL).",
+   "code": "SELECT titre FROM films ORDER BY note DESC ___ 5;",
+   "choix": [
+    "FIRST",
+    "MAX",
+    "TOP",
+    "LIMIT"
+   ],
+   "explication": "LIMIT ; SQL Server utilise TOP.",
+   "reponse": 3
+  },
+  {
+   "id": "co-0058",
+   "difficulte": 3,
+   "langage": "sql",
+   "consigne": "Filtrer les groupes.",
+   "code": "SELECT genre FROM films\nGROUP BY genre\n___ COUNT(*) > 2;",
+   "choix": [
+    "HAVING",
+    "AND",
+    "WHERE",
+    "FILTER"
+   ],
+   "explication": "HAVING filtre après le regroupement.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0059",
+   "difficulte": 3,
+   "langage": "sql",
+   "consigne": "Garder aussi les clients sans commande.",
+   "code": "SELECT cl.nom, co.id\nFROM clients cl\n___ JOIN commandes co ON co.client_id = cl.id;",
+   "choix": [
+    "LEFT",
+    "INNER",
+    "CROSS",
+    "NATURAL"
+   ],
+   "explication": "LEFT JOIN garde toutes les lignes de la table de gauche.",
+   "reponse": 0
+  },
+  {
+   "id": "co-0060",
+   "difficulte": 2,
+   "langage": "sql",
+   "consigne": "Ajouter une ligne.",
+   "code": "___ INTO clients (nom, ville) VALUES ('Zoé', 'Nantes');",
+   "choix": [
+    "INSERT",
+    "ADD",
+    "CREATE",
+    "PUT"
+   ],
+   "explication": "INSERT INTO … VALUES ….",
+   "reponse": 0
+  },
+  {
+   "id": "co-0061",
+   "difficulte": 2,
+   "langage": "sql",
+   "consigne": "Tester une valeur manquante.",
+   "code": "SELECT nom FROM salaries WHERE chef_id IS ___;",
+   "choix": [
+    "NONE",
+    "0",
+    "NULL",
+    "EMPTY"
+   ],
+   "explication": "On teste l'absence de valeur avec IS NULL.",
+   "reponse": 2
+  },
+  {
+   "id": "co-0062",
+   "difficulte": 3,
+   "langage": "sql",
+   "consigne": "Créer la clé étrangère.",
+   "code": "CREATE TABLE commandes (\n  id INTEGER PRIMARY KEY,\n  client_id INTEGER ___ clients(id)\n);",
+   "choix": [
+    "POINTS TO",
+    "LINKS",
+    "FOREIGN",
+    "REFERENCES"
+   ],
+   "explication": "REFERENCES table(colonne) déclare la clé étrangère.",
+   "reponse": 3
+  }
+ ]
+}

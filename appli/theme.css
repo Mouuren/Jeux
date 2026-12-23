@@ -1,0 +1,46 @@
+/* theme.css : finitions de l'identité de Jeux (piste « Quiz » : jaune vif, Fredoka, coins arrondis).
+   Uniquement des variables. Le jaune sert de fond aux boutons ; en clair, le texte « accent » est un or
+   plus foncé pour rester lisible sur fond blanc. --j1/--j2/--j3 : dégradé du logo. */
+:root {
+  --j1: #ffe27a; --j2: #ffc21a; --j3: #ff9d0a;
+  --degrade: linear-gradient(135deg, var(--j1), var(--j2) 55%, var(--j3));
+  --accent: #a87400;
+  --accent-texte: #2a1d00;
+  --accent-doux: color-mix(in srgb, #ffc21a 22%, transparent);
+  --btn-fond: #ffc21a;
+  --btn-texte: #2a1d00;
+  --btn-survol: #ffcd3d;
+  --btn-relief: 0 4px 14px rgba(255, 170, 0, .28);
+  --onglet-actif-fond: color-mix(in srgb, #ffc21a 26%, transparent);
+  --onglet-actif-texte: #8a5f00;
+  --tag-actif-fond: color-mix(in srgb, #ffc21a 26%, transparent);
+  --tag-actif-texte: #6b4a00;
+  --carte-contour: transparent;
+  --carte-ombre: 0 1px 2px rgba(40, 30, 0, .04), 0 8px 24px rgba(40, 30, 0, .06);
+  --fond-base: #f6f5f1;
+  --police-code: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --code-fond: #f6f5f0;
+  --c-mot: #b3367f; --c-texte: #1f7a45; --c-fonction: #2563c9; --c-nombre: #b55d00; --c-commentaire: #8a8d99;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="clair"]) {
+    --accent: #ffc21a; --accent-fort: #ffd45a;
+    --onglet-actif-texte: #ffc21a; --tag-actif-texte: #ffd45a;
+    --fond-base: #0d0b07; --carte-base: #17140d; --carte-2-base: #221d12; --bord: #30291a;
+    --carte-contour: rgba(255, 255, 255, .05);
+    --verre: rgba(23, 20, 13, .84);
+    --btn-relief: none;
+    --code-fond: #0f0d08;
+    --c-mot: #ff7ac6; --c-texte: #7ee2a0; --c-fonction: #7fb2ff; --c-nombre: #ffb46a; --c-commentaire: #8b8676;
+  }
+}
+:root[data-theme="sombre"] {
+  --accent: #ffc21a; --accent-fort: #ffd45a;
+  --onglet-actif-texte: #ffc21a; --tag-actif-texte: #ffd45a;
+  --fond-base: #0d0b07; --carte-base: #17140d; --carte-2-base: #221d12; --bord: #30291a;
+  --carte-contour: rgba(255, 255, 255, .05);
+  --verre: rgba(23, 20, 13, .84);
+  --btn-relief: none;
+  --code-fond: #0f0d08;
+  --c-mot: #ff7ac6; --c-texte: #7ee2a0; --c-fonction: #7fb2ff; --c-nombre: #ffb46a; --c-commentaire: #8b8676;
+}

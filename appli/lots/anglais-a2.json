@@ -1,0 +1,2781 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "anglais",
+ "id": "anglais-a2",
+ "titre": "Anglais A2",
+ "elements": [
+  {
+   "id": "en-a2-0001",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "alarm clock",
+   "fr": "réveil"
+  },
+  {
+   "id": "en-a2-0002",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "appointment",
+   "fr": "rendez-vous"
+  },
+  {
+   "id": "en-a2-0003",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "bill",
+   "fr": "facture / addition"
+  },
+  {
+   "id": "en-a2-0004",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "change",
+   "fr": "monnaie"
+  },
+  {
+   "id": "en-a2-0005",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "coin",
+   "fr": "pièce (de monnaie)"
+  },
+  {
+   "id": "en-a2-0006",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "cash",
+   "fr": "espèces / liquide"
+  },
+  {
+   "id": "en-a2-0007",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "receipt",
+   "fr": "ticket de caisse / reçu"
+  },
+  {
+   "id": "en-a2-0008",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "queue",
+   "fr": "file d'attente"
+  },
+  {
+   "id": "en-a2-0009",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "price",
+   "fr": "prix"
+  },
+  {
+   "id": "en-a2-0010",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "discount",
+   "fr": "réduction / remise"
+  },
+  {
+   "id": "en-a2-0011",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "sale",
+   "fr": "soldes / vente"
+  },
+  {
+   "id": "en-a2-0012",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "supermarket",
+   "fr": "supermarché"
+  },
+  {
+   "id": "en-a2-0013",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "bakery",
+   "fr": "boulangerie"
+  },
+  {
+   "id": "en-a2-0014",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "butcher",
+   "fr": "boucher / boucherie"
+  },
+  {
+   "id": "en-a2-0015",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "pharmacy",
+   "fr": "pharmacie"
+  },
+  {
+   "id": "en-a2-0016",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "post office",
+   "fr": "bureau de poste"
+  },
+  {
+   "id": "en-a2-0017",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "library",
+   "fr": "bibliothèque"
+  },
+  {
+   "id": "en-a2-0018",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "bookshop",
+   "fr": "librairie"
+  },
+  {
+   "id": "en-a2-0019",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "cinema",
+   "fr": "cinéma"
+  },
+  {
+   "id": "en-a2-0020",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "museum",
+   "fr": "musée"
+  },
+  {
+   "id": "en-a2-0021",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "swimming pool",
+   "fr": "piscine"
+  },
+  {
+   "id": "en-a2-0022",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "gym",
+   "fr": "salle de sport"
+  },
+  {
+   "id": "en-a2-0023",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "neighbourhood",
+   "fr": "quartier"
+  },
+  {
+   "id": "en-a2-0024",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "flat",
+   "fr": "appartement"
+  },
+  {
+   "id": "en-a2-0025",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "rent",
+   "fr": "loyer"
+  },
+  {
+   "id": "en-a2-0026",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "landlord",
+   "fr": "propriétaire (bailleur)"
+  },
+  {
+   "id": "en-a2-0027",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "furniture",
+   "fr": "meubles"
+  },
+  {
+   "id": "en-a2-0028",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "washing machine",
+   "fr": "machine à laver"
+  },
+  {
+   "id": "en-a2-0029",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "dishwasher",
+   "fr": "lave-vaisselle"
+  },
+  {
+   "id": "en-a2-0030",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "oven",
+   "fr": "four"
+  },
+  {
+   "id": "en-a2-0031",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "heating",
+   "fr": "chauffage"
+  },
+  {
+   "id": "en-a2-0032",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "rubbish",
+   "fr": "déchets / ordures"
+  },
+  {
+   "id": "en-a2-0033",
+   "niveau": "A2",
+   "theme": "Vie quotidienne",
+   "en": "bin",
+   "fr": "poubelle"
+  },
+  {
+   "id": "en-a2-0034",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "vegetable",
+   "fr": "légume"
+  },
+  {
+   "id": "en-a2-0035",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "fruit",
+   "fr": "fruit"
+  },
+  {
+   "id": "en-a2-0036",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "carrot",
+   "fr": "carotte"
+  },
+  {
+   "id": "en-a2-0037",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "onion",
+   "fr": "oignon"
+  },
+  {
+   "id": "en-a2-0038",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "garlic",
+   "fr": "ail"
+  },
+  {
+   "id": "en-a2-0039",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "mushroom",
+   "fr": "champignon"
+  },
+  {
+   "id": "en-a2-0040",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "pepper",
+   "fr": "poivre / poivron"
+  },
+  {
+   "id": "en-a2-0041",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "lemon",
+   "fr": "citron"
+  },
+  {
+   "id": "en-a2-0042",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "strawberry",
+   "fr": "fraise"
+  },
+  {
+   "id": "en-a2-0043",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "grape",
+   "fr": "raisin"
+  },
+  {
+   "id": "en-a2-0044",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "pear",
+   "fr": "poire"
+  },
+  {
+   "id": "en-a2-0045",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "peach",
+   "fr": "pêche"
+  },
+  {
+   "id": "en-a2-0046",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "beef",
+   "fr": "bœuf"
+  },
+  {
+   "id": "en-a2-0047",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "pork",
+   "fr": "porc"
+  },
+  {
+   "id": "en-a2-0048",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "lamb",
+   "fr": "agneau"
+  },
+  {
+   "id": "en-a2-0049",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "ham",
+   "fr": "jambon"
+  },
+  {
+   "id": "en-a2-0050",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "sausage",
+   "fr": "saucisse"
+  },
+  {
+   "id": "en-a2-0051",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "flour",
+   "fr": "farine"
+  },
+  {
+   "id": "en-a2-0052",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "oil",
+   "fr": "huile"
+  },
+  {
+   "id": "en-a2-0053",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "honey",
+   "fr": "miel"
+  },
+  {
+   "id": "en-a2-0054",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "jam",
+   "fr": "confiture"
+  },
+  {
+   "id": "en-a2-0055",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "biscuit",
+   "fr": "biscuit"
+  },
+  {
+   "id": "en-a2-0056",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "sandwich",
+   "fr": "sandwich"
+  },
+  {
+   "id": "en-a2-0057",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "snack",
+   "fr": "en-cas / goûter"
+  },
+  {
+   "id": "en-a2-0058",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "dessert",
+   "fr": "dessert"
+  },
+  {
+   "id": "en-a2-0059",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "recipe",
+   "fr": "recette"
+  },
+  {
+   "id": "en-a2-0060",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "meal",
+   "fr": "repas"
+  },
+  {
+   "id": "en-a2-0061",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "menu",
+   "fr": "carte / menu"
+  },
+  {
+   "id": "en-a2-0062",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "waiter",
+   "fr": "serveur"
+  },
+  {
+   "id": "en-a2-0063",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "to boil",
+   "fr": "faire bouillir"
+  },
+  {
+   "id": "en-a2-0064",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "to fry",
+   "fr": "faire frire"
+  },
+  {
+   "id": "en-a2-0065",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "to bake",
+   "fr": "cuire au four"
+  },
+  {
+   "id": "en-a2-0066",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "to cut",
+   "fr": "couper"
+  },
+  {
+   "id": "en-a2-0067",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "to taste",
+   "fr": "goûter"
+  },
+  {
+   "id": "en-a2-0068",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "delicious",
+   "fr": "délicieux"
+  },
+  {
+   "id": "en-a2-0069",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "sweet",
+   "fr": "sucré / doux"
+  },
+  {
+   "id": "en-a2-0070",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "salty",
+   "fr": "salé"
+  },
+  {
+   "id": "en-a2-0071",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "spicy",
+   "fr": "épicé"
+  },
+  {
+   "id": "en-a2-0072",
+   "niveau": "A2",
+   "theme": "Nourriture et cuisine",
+   "en": "fresh",
+   "fr": "frais"
+  },
+  {
+   "id": "en-a2-0073",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "headache",
+   "fr": "mal de tête"
+  },
+  {
+   "id": "en-a2-0074",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "stomach",
+   "fr": "estomac / ventre"
+  },
+  {
+   "id": "en-a2-0075",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "throat",
+   "fr": "gorge"
+  },
+  {
+   "id": "en-a2-0076",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "skin",
+   "fr": "peau"
+  },
+  {
+   "id": "en-a2-0077",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "blood",
+   "fr": "sang"
+  },
+  {
+   "id": "en-a2-0078",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "bone",
+   "fr": "os"
+  },
+  {
+   "id": "en-a2-0079",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "knee",
+   "fr": "genou"
+  },
+  {
+   "id": "en-a2-0080",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "shoulder",
+   "fr": "épaule"
+  },
+  {
+   "id": "en-a2-0081",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "fever",
+   "fr": "fièvre"
+  },
+  {
+   "id": "en-a2-0082",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "a cold",
+   "fr": "rhume"
+  },
+  {
+   "id": "en-a2-0083",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "cough",
+   "fr": "toux"
+  },
+  {
+   "id": "en-a2-0084",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "medicine",
+   "fr": "médicament"
+  },
+  {
+   "id": "en-a2-0085",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "pill",
+   "fr": "comprimé / pilule"
+  },
+  {
+   "id": "en-a2-0086",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "nurse",
+   "fr": "infirmier / infirmière"
+  },
+  {
+   "id": "en-a2-0087",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "dentist",
+   "fr": "dentiste"
+  },
+  {
+   "id": "en-a2-0088",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "pain",
+   "fr": "douleur"
+  },
+  {
+   "id": "en-a2-0089",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "to hurt",
+   "fr": "faire mal / blesser"
+  },
+  {
+   "id": "en-a2-0090",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "injury",
+   "fr": "blessure"
+  },
+  {
+   "id": "en-a2-0091",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "healthy",
+   "fr": "en bonne santé / sain"
+  },
+  {
+   "id": "en-a2-0092",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "exercise",
+   "fr": "exercice"
+  },
+  {
+   "id": "en-a2-0093",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "team",
+   "fr": "équipe"
+  },
+  {
+   "id": "en-a2-0094",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "match",
+   "fr": "match"
+  },
+  {
+   "id": "en-a2-0095",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "goal",
+   "fr": "but"
+  },
+  {
+   "id": "en-a2-0096",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "to win",
+   "fr": "gagner"
+  },
+  {
+   "id": "en-a2-0097",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "to train",
+   "fr": "s'entraîner"
+  },
+  {
+   "id": "en-a2-0098",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "to climb",
+   "fr": "grimper / escalader"
+  },
+  {
+   "id": "en-a2-0099",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "to ride",
+   "fr": "monter (à vélo, à cheval)"
+  },
+  {
+   "id": "en-a2-0100",
+   "niveau": "A2",
+   "theme": "Corps, santé et sport",
+   "en": "to jump",
+   "fr": "sauter"
+  },
+  {
+   "id": "en-a2-0101",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "journey",
+   "fr": "voyage / trajet"
+  },
+  {
+   "id": "en-a2-0102",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "trip",
+   "fr": "voyage / excursion"
+  },
+  {
+   "id": "en-a2-0103",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "luggage",
+   "fr": "bagages"
+  },
+  {
+   "id": "en-a2-0104",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "suitcase",
+   "fr": "valise"
+  },
+  {
+   "id": "en-a2-0105",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "passport",
+   "fr": "passeport"
+  },
+  {
+   "id": "en-a2-0106",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "flight",
+   "fr": "vol"
+  },
+  {
+   "id": "en-a2-0107",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "seat",
+   "fr": "siège / place"
+  },
+  {
+   "id": "en-a2-0108",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "platform",
+   "fr": "quai"
+  },
+  {
+   "id": "en-a2-0109",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "timetable",
+   "fr": "horaires"
+  },
+  {
+   "id": "en-a2-0110",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "delay",
+   "fr": "retard"
+  },
+  {
+   "id": "en-a2-0111",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "to miss",
+   "fr": "rater / manquer"
+  },
+  {
+   "id": "en-a2-0112",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "to book",
+   "fr": "réserver"
+  },
+  {
+   "id": "en-a2-0113",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "booking",
+   "fr": "réservation"
+  },
+  {
+   "id": "en-a2-0114",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "abroad",
+   "fr": "à l'étranger"
+  },
+  {
+   "id": "en-a2-0115",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "foreign",
+   "fr": "étranger"
+  },
+  {
+   "id": "en-a2-0116",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "country",
+   "fr": "pays"
+  },
+  {
+   "id": "en-a2-0117",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "border",
+   "fr": "frontière"
+  },
+  {
+   "id": "en-a2-0118",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "tourist",
+   "fr": "touriste"
+  },
+  {
+   "id": "en-a2-0119",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "guide",
+   "fr": "guide"
+  },
+  {
+   "id": "en-a2-0120",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "sightseeing",
+   "fr": "tourisme / visite des sites"
+  },
+  {
+   "id": "en-a2-0121",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "souvenir",
+   "fr": "souvenir (objet)"
+  },
+  {
+   "id": "en-a2-0122",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "coast",
+   "fr": "côte"
+  },
+  {
+   "id": "en-a2-0123",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "island",
+   "fr": "île"
+  },
+  {
+   "id": "en-a2-0124",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "lake",
+   "fr": "lac"
+  },
+  {
+   "id": "en-a2-0125",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "forest",
+   "fr": "forêt"
+  },
+  {
+   "id": "en-a2-0126",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "field",
+   "fr": "champ"
+  },
+  {
+   "id": "en-a2-0127",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "village",
+   "fr": "village"
+  },
+  {
+   "id": "en-a2-0128",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "countryside",
+   "fr": "campagne"
+  },
+  {
+   "id": "en-a2-0129",
+   "niveau": "A2",
+   "theme": "Voyage",
+   "en": "view",
+   "fr": "vue"
+  },
+  {
+   "id": "en-a2-0130",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "work",
+   "fr": "travail"
+  },
+  {
+   "id": "en-a2-0131",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "company",
+   "fr": "entreprise"
+  },
+  {
+   "id": "en-a2-0132",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "boss",
+   "fr": "patron / chef"
+  },
+  {
+   "id": "en-a2-0133",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "colleague",
+   "fr": "collègue"
+  },
+  {
+   "id": "en-a2-0134",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "meeting",
+   "fr": "réunion"
+  },
+  {
+   "id": "en-a2-0135",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "manager",
+   "fr": "responsable / manager"
+  },
+  {
+   "id": "en-a2-0136",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "customer",
+   "fr": "client"
+  },
+  {
+   "id": "en-a2-0137",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "salary",
+   "fr": "salaire"
+  },
+  {
+   "id": "en-a2-0138",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "interview",
+   "fr": "entretien"
+  },
+  {
+   "id": "en-a2-0139",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "to apply",
+   "fr": "postuler / candidater"
+  },
+  {
+   "id": "en-a2-0140",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "CV",
+   "fr": "CV"
+  },
+  {
+   "id": "en-a2-0141",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "skill",
+   "fr": "compétence"
+  },
+  {
+   "id": "en-a2-0142",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "experience",
+   "fr": "expérience"
+  },
+  {
+   "id": "en-a2-0143",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "training",
+   "fr": "formation"
+  },
+  {
+   "id": "en-a2-0144",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "internship",
+   "fr": "stage"
+  },
+  {
+   "id": "en-a2-0145",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "degree",
+   "fr": "diplôme (universitaire)"
+  },
+  {
+   "id": "en-a2-0146",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "university",
+   "fr": "université"
+  },
+  {
+   "id": "en-a2-0147",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "subject",
+   "fr": "matière / sujet"
+  },
+  {
+   "id": "en-a2-0148",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "mark",
+   "fr": "note"
+  },
+  {
+   "id": "en-a2-0149",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "to fail",
+   "fr": "échouer / rater"
+  },
+  {
+   "id": "en-a2-0150",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "to pass",
+   "fr": "réussir (un examen)"
+  },
+  {
+   "id": "en-a2-0151",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "to revise",
+   "fr": "réviser"
+  },
+  {
+   "id": "en-a2-0152",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "notebook",
+   "fr": "cahier / carnet"
+  },
+  {
+   "id": "en-a2-0153",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "dictionary",
+   "fr": "dictionnaire"
+  },
+  {
+   "id": "en-a2-0154",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "mistake",
+   "fr": "erreur"
+  },
+  {
+   "id": "en-a2-0155",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "example",
+   "fr": "exemple"
+  },
+  {
+   "id": "en-a2-0156",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "idea",
+   "fr": "idée"
+  },
+  {
+   "id": "en-a2-0157",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "project",
+   "fr": "projet"
+  },
+  {
+   "id": "en-a2-0158",
+   "niveau": "A2",
+   "theme": "Travail et études",
+   "en": "deadline",
+   "fr": "date limite / échéance"
+  },
+  {
+   "id": "en-a2-0159",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "screen",
+   "fr": "écran"
+  },
+  {
+   "id": "en-a2-0160",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "keyboard",
+   "fr": "clavier"
+  },
+  {
+   "id": "en-a2-0161",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "mouse",
+   "fr": "souris"
+  },
+  {
+   "id": "en-a2-0162",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "laptop",
+   "fr": "ordinateur portable"
+  },
+  {
+   "id": "en-a2-0163",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "password",
+   "fr": "mot de passe"
+  },
+  {
+   "id": "en-a2-0164",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "website",
+   "fr": "site web"
+  },
+  {
+   "id": "en-a2-0165",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "app",
+   "fr": "application / appli"
+  },
+  {
+   "id": "en-a2-0166",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "message",
+   "fr": "message"
+  },
+  {
+   "id": "en-a2-0167",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "to send",
+   "fr": "envoyer"
+  },
+  {
+   "id": "en-a2-0168",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "to receive",
+   "fr": "recevoir"
+  },
+  {
+   "id": "en-a2-0169",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "to download",
+   "fr": "télécharger"
+  },
+  {
+   "id": "en-a2-0170",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "to upload",
+   "fr": "mettre en ligne / téléverser"
+  },
+  {
+   "id": "en-a2-0171",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "to click",
+   "fr": "cliquer"
+  },
+  {
+   "id": "en-a2-0172",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "to save",
+   "fr": "enregistrer / sauvegarder"
+  },
+  {
+   "id": "en-a2-0173",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "to delete",
+   "fr": "supprimer"
+  },
+  {
+   "id": "en-a2-0174",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "to print",
+   "fr": "imprimer"
+  },
+  {
+   "id": "en-a2-0175",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "battery",
+   "fr": "batterie"
+  },
+  {
+   "id": "en-a2-0176",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "charger",
+   "fr": "chargeur"
+  },
+  {
+   "id": "en-a2-0177",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "camera",
+   "fr": "appareil photo / caméra"
+  },
+  {
+   "id": "en-a2-0178",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "video",
+   "fr": "vidéo"
+  },
+  {
+   "id": "en-a2-0179",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "online",
+   "fr": "en ligne"
+  },
+  {
+   "id": "en-a2-0180",
+   "niveau": "A2",
+   "theme": "Technologie",
+   "en": "internet",
+   "fr": "internet"
+  },
+  {
+   "id": "en-a2-0181",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "angry",
+   "fr": "en colère"
+  },
+  {
+   "id": "en-a2-0182",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "afraid",
+   "fr": "effrayé / avoir peur"
+  },
+  {
+   "id": "en-a2-0183",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "scared",
+   "fr": "effrayé"
+  },
+  {
+   "id": "en-a2-0184",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "worried",
+   "fr": "inquiet"
+  },
+  {
+   "id": "en-a2-0185",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "bored",
+   "fr": "qui s'ennuie"
+  },
+  {
+   "id": "en-a2-0186",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "boring",
+   "fr": "ennuyeux"
+  },
+  {
+   "id": "en-a2-0187",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "interesting",
+   "fr": "intéressant"
+  },
+  {
+   "id": "en-a2-0188",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "excited",
+   "fr": "enthousiaste / impatient"
+  },
+  {
+   "id": "en-a2-0189",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "surprised",
+   "fr": "surpris"
+  },
+  {
+   "id": "en-a2-0190",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "proud",
+   "fr": "fier"
+  },
+  {
+   "id": "en-a2-0191",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "shy",
+   "fr": "timide"
+  },
+  {
+   "id": "en-a2-0192",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "kind",
+   "fr": "gentil"
+  },
+  {
+   "id": "en-a2-0193",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "funny",
+   "fr": "drôle"
+  },
+  {
+   "id": "en-a2-0194",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "friendly",
+   "fr": "sympathique / amical"
+  },
+  {
+   "id": "en-a2-0195",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "lazy",
+   "fr": "paresseux"
+  },
+  {
+   "id": "en-a2-0196",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "polite",
+   "fr": "poli"
+  },
+  {
+   "id": "en-a2-0197",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "rude",
+   "fr": "impoli / grossier"
+  },
+  {
+   "id": "en-a2-0198",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "quiet",
+   "fr": "calme / silencieux"
+  },
+  {
+   "id": "en-a2-0199",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "noisy",
+   "fr": "bruyant"
+  },
+  {
+   "id": "en-a2-0200",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "calm",
+   "fr": "calme"
+  },
+  {
+   "id": "en-a2-0201",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "nervous",
+   "fr": "nerveux"
+  },
+  {
+   "id": "en-a2-0202",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "lonely",
+   "fr": "seul / solitaire"
+  },
+  {
+   "id": "en-a2-0203",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "lucky",
+   "fr": "chanceux"
+  },
+  {
+   "id": "en-a2-0204",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "careful",
+   "fr": "prudent / attentif"
+  },
+  {
+   "id": "en-a2-0205",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "honest",
+   "fr": "honnête"
+  },
+  {
+   "id": "en-a2-0206",
+   "niveau": "A2",
+   "theme": "Sentiments et caractère",
+   "en": "clever",
+   "fr": "intelligent / malin"
+  },
+  {
+   "id": "en-a2-0207",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to become",
+   "fr": "devenir"
+  },
+  {
+   "id": "en-a2-0208",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to begin",
+   "fr": "commencer"
+  },
+  {
+   "id": "en-a2-0209",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to bring",
+   "fr": "apporter"
+  },
+  {
+   "id": "en-a2-0210",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to build",
+   "fr": "construire"
+  },
+  {
+   "id": "en-a2-0211",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to carry",
+   "fr": "porter"
+  },
+  {
+   "id": "en-a2-0212",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to catch",
+   "fr": "attraper"
+  },
+  {
+   "id": "en-a2-0213",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to choose",
+   "fr": "choisir"
+  },
+  {
+   "id": "en-a2-0214",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to cry",
+   "fr": "pleurer"
+  },
+  {
+   "id": "en-a2-0215",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to decide",
+   "fr": "décider"
+  },
+  {
+   "id": "en-a2-0216",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to describe",
+   "fr": "décrire"
+  },
+  {
+   "id": "en-a2-0217",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to explain",
+   "fr": "expliquer"
+  },
+  {
+   "id": "en-a2-0218",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to fall",
+   "fr": "tomber"
+  },
+  {
+   "id": "en-a2-0219",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to feel",
+   "fr": "ressentir / se sentir"
+  },
+  {
+   "id": "en-a2-0220",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to fly",
+   "fr": "voler (en l'air) / prendre l'avion"
+  },
+  {
+   "id": "en-a2-0221",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to forget",
+   "fr": "oublier"
+  },
+  {
+   "id": "en-a2-0222",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to remember",
+   "fr": "se souvenir"
+  },
+  {
+   "id": "en-a2-0223",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to grow",
+   "fr": "grandir / pousser"
+  },
+  {
+   "id": "en-a2-0224",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to hope",
+   "fr": "espérer"
+  },
+  {
+   "id": "en-a2-0225",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to invite",
+   "fr": "inviter"
+  },
+  {
+   "id": "en-a2-0226",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to keep",
+   "fr": "garder"
+  },
+  {
+   "id": "en-a2-0227",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to laugh",
+   "fr": "rire"
+  },
+  {
+   "id": "en-a2-0228",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to smile",
+   "fr": "sourire"
+  },
+  {
+   "id": "en-a2-0229",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to lend",
+   "fr": "prêter"
+  },
+  {
+   "id": "en-a2-0230",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to borrow",
+   "fr": "emprunter"
+  },
+  {
+   "id": "en-a2-0231",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to meet",
+   "fr": "rencontrer"
+  },
+  {
+   "id": "en-a2-0232",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to move",
+   "fr": "bouger / déménager"
+  },
+  {
+   "id": "en-a2-0233",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to offer",
+   "fr": "offrir / proposer"
+  },
+  {
+   "id": "en-a2-0234",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to plan",
+   "fr": "prévoir / planifier"
+  },
+  {
+   "id": "en-a2-0235",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to prefer",
+   "fr": "préférer"
+  },
+  {
+   "id": "en-a2-0236",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to prepare",
+   "fr": "préparer"
+  },
+  {
+   "id": "en-a2-0237",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to promise",
+   "fr": "promettre"
+  },
+  {
+   "id": "en-a2-0238",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to repeat",
+   "fr": "répéter"
+  },
+  {
+   "id": "en-a2-0239",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to return",
+   "fr": "revenir / rendre"
+  },
+  {
+   "id": "en-a2-0240",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to send back",
+   "fr": "renvoyer"
+  },
+  {
+   "id": "en-a2-0241",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to share",
+   "fr": "partager"
+  },
+  {
+   "id": "en-a2-0242",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to show",
+   "fr": "montrer"
+  },
+  {
+   "id": "en-a2-0243",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to spend",
+   "fr": "dépenser / passer (du temps)"
+  },
+  {
+   "id": "en-a2-0244",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to teach",
+   "fr": "enseigner"
+  },
+  {
+   "id": "en-a2-0245",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to tell",
+   "fr": "dire / raconter"
+  },
+  {
+   "id": "en-a2-0246",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to throw",
+   "fr": "lancer / jeter"
+  },
+  {
+   "id": "en-a2-0247",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to try",
+   "fr": "essayer"
+  },
+  {
+   "id": "en-a2-0248",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to turn",
+   "fr": "tourner"
+  },
+  {
+   "id": "en-a2-0249",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to use",
+   "fr": "utiliser"
+  },
+  {
+   "id": "en-a2-0250",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to wear",
+   "fr": "porter (un vêtement)"
+  },
+  {
+   "id": "en-a2-0251",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to worry",
+   "fr": "s'inquiéter"
+  },
+  {
+   "id": "en-a2-0252",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to agree",
+   "fr": "être d'accord"
+  },
+  {
+   "id": "en-a2-0253",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to believe",
+   "fr": "croire"
+  },
+  {
+   "id": "en-a2-0254",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to change",
+   "fr": "changer"
+  },
+  {
+   "id": "en-a2-0255",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to check",
+   "fr": "vérifier"
+  },
+  {
+   "id": "en-a2-0256",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to clean",
+   "fr": "nettoyer"
+  },
+  {
+   "id": "en-a2-0257",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to count",
+   "fr": "compter"
+  },
+  {
+   "id": "en-a2-0258",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to cross",
+   "fr": "traverser"
+  },
+  {
+   "id": "en-a2-0259",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to enjoy",
+   "fr": "apprécier / aimer"
+  },
+  {
+   "id": "en-a2-0260",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to fix",
+   "fr": "réparer"
+  },
+  {
+   "id": "en-a2-0261",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to follow",
+   "fr": "suivre"
+  },
+  {
+   "id": "en-a2-0262",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to happen",
+   "fr": "arriver / se passer"
+  },
+  {
+   "id": "en-a2-0263",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to hate",
+   "fr": "détester"
+  },
+  {
+   "id": "en-a2-0264",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to hide",
+   "fr": "cacher"
+  },
+  {
+   "id": "en-a2-0265",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to imagine",
+   "fr": "imaginer"
+  },
+  {
+   "id": "en-a2-0266",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to join",
+   "fr": "rejoindre"
+  },
+  {
+   "id": "en-a2-0267",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to kill",
+   "fr": "tuer"
+  },
+  {
+   "id": "en-a2-0268",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to mean",
+   "fr": "signifier / vouloir dire"
+  },
+  {
+   "id": "en-a2-0269",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to order",
+   "fr": "commander"
+  },
+  {
+   "id": "en-a2-0270",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to pick up",
+   "fr": "ramasser / aller chercher"
+  },
+  {
+   "id": "en-a2-0271",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to push",
+   "fr": "pousser"
+  },
+  {
+   "id": "en-a2-0272",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to pull",
+   "fr": "tirer"
+  },
+  {
+   "id": "en-a2-0273",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to rest",
+   "fr": "se reposer"
+  },
+  {
+   "id": "en-a2-0274",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to shout",
+   "fr": "crier"
+  },
+  {
+   "id": "en-a2-0275",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to steal",
+   "fr": "voler (dérober)"
+  },
+  {
+   "id": "en-a2-0276",
+   "niveau": "A2",
+   "theme": "Verbes utiles",
+   "en": "to break",
+   "fr": "casser"
+  },
+  {
+   "id": "en-a2-0277",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "dangerous",
+   "fr": "dangereux"
+  },
+  {
+   "id": "en-a2-0278",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "safe",
+   "fr": "sûr / en sécurité"
+  },
+  {
+   "id": "en-a2-0279",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "famous",
+   "fr": "célèbre"
+  },
+  {
+   "id": "en-a2-0280",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "modern",
+   "fr": "moderne"
+  },
+  {
+   "id": "en-a2-0281",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "traditional",
+   "fr": "traditionnel"
+  },
+  {
+   "id": "en-a2-0282",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "popular",
+   "fr": "populaire"
+  },
+  {
+   "id": "en-a2-0283",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "possible",
+   "fr": "possible"
+  },
+  {
+   "id": "en-a2-0284",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "impossible",
+   "fr": "impossible"
+  },
+  {
+   "id": "en-a2-0285",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "necessary",
+   "fr": "nécessaire"
+  },
+  {
+   "id": "en-a2-0286",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "strange",
+   "fr": "étrange / bizarre"
+  },
+  {
+   "id": "en-a2-0287",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "normal",
+   "fr": "normal"
+  },
+  {
+   "id": "en-a2-0288",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "real",
+   "fr": "réel / vrai"
+  },
+  {
+   "id": "en-a2-0289",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "simple",
+   "fr": "simple"
+  },
+  {
+   "id": "en-a2-0290",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "whole",
+   "fr": "entier"
+  },
+  {
+   "id": "en-a2-0291",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "wide",
+   "fr": "large"
+  },
+  {
+   "id": "en-a2-0292",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "narrow",
+   "fr": "étroit"
+  },
+  {
+   "id": "en-a2-0293",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "deep",
+   "fr": "profond"
+  },
+  {
+   "id": "en-a2-0294",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "high",
+   "fr": "haut / élevé"
+  },
+  {
+   "id": "en-a2-0295",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "low",
+   "fr": "bas"
+  },
+  {
+   "id": "en-a2-0296",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "heavy",
+   "fr": "lourd"
+  },
+  {
+   "id": "en-a2-0297",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "light",
+   "fr": "léger / clair"
+  },
+  {
+   "id": "en-a2-0298",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "dark",
+   "fr": "sombre / foncé"
+  },
+  {
+   "id": "en-a2-0299",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "soft",
+   "fr": "doux / mou"
+  },
+  {
+   "id": "en-a2-0300",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "hard",
+   "fr": "dur / difficile"
+  },
+  {
+   "id": "en-a2-0301",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "quick",
+   "fr": "rapide"
+  },
+  {
+   "id": "en-a2-0302",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "loud",
+   "fr": "fort (son)"
+  },
+  {
+   "id": "en-a2-0303",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "strong",
+   "fr": "fort / puissant"
+  },
+  {
+   "id": "en-a2-0304",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "weak",
+   "fr": "faible"
+  },
+  {
+   "id": "en-a2-0305",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "rich",
+   "fr": "riche"
+  },
+  {
+   "id": "en-a2-0306",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "poor",
+   "fr": "pauvre"
+  },
+  {
+   "id": "en-a2-0307",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "wet",
+   "fr": "mouillé"
+  },
+  {
+   "id": "en-a2-0308",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "dry",
+   "fr": "sec"
+  },
+  {
+   "id": "en-a2-0309",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "already",
+   "fr": "déjà"
+  },
+  {
+   "id": "en-a2-0310",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "still",
+   "fr": "encore / toujours"
+  },
+  {
+   "id": "en-a2-0311",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "yet",
+   "fr": "encore (pas encore) / déjà (question)"
+  },
+  {
+   "id": "en-a2-0312",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "soon",
+   "fr": "bientôt"
+  },
+  {
+   "id": "en-a2-0313",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "recently",
+   "fr": "récemment"
+  },
+  {
+   "id": "en-a2-0314",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "almost",
+   "fr": "presque"
+  },
+  {
+   "id": "en-a2-0315",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "enough",
+   "fr": "assez"
+  },
+  {
+   "id": "en-a2-0316",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "quite",
+   "fr": "assez / plutôt"
+  },
+  {
+   "id": "en-a2-0317",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "really",
+   "fr": "vraiment"
+  },
+  {
+   "id": "en-a2-0318",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "probably",
+   "fr": "probablement"
+  },
+  {
+   "id": "en-a2-0319",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "maybe",
+   "fr": "peut-être"
+  },
+  {
+   "id": "en-a2-0320",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "perhaps",
+   "fr": "peut-être"
+  },
+  {
+   "id": "en-a2-0321",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "suddenly",
+   "fr": "soudain"
+  },
+  {
+   "id": "en-a2-0322",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "finally",
+   "fr": "finalement / enfin"
+  },
+  {
+   "id": "en-a2-0323",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "usually",
+   "fr": "d'habitude"
+  },
+  {
+   "id": "en-a2-0324",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "everywhere",
+   "fr": "partout"
+  },
+  {
+   "id": "en-a2-0325",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "somewhere",
+   "fr": "quelque part"
+  },
+  {
+   "id": "en-a2-0326",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "nowhere",
+   "fr": "nulle part"
+  },
+  {
+   "id": "en-a2-0327",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "inside",
+   "fr": "dedans / à l'intérieur"
+  },
+  {
+   "id": "en-a2-0328",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "outside",
+   "fr": "dehors / à l'extérieur"
+  },
+  {
+   "id": "en-a2-0329",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "upstairs",
+   "fr": "en haut / à l'étage"
+  },
+  {
+   "id": "en-a2-0330",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "downstairs",
+   "fr": "en bas"
+  },
+  {
+   "id": "en-a2-0331",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "behind",
+   "fr": "derrière"
+  },
+  {
+   "id": "en-a2-0332",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "in front of",
+   "fr": "devant"
+  },
+  {
+   "id": "en-a2-0333",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "between",
+   "fr": "entre"
+  },
+  {
+   "id": "en-a2-0334",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "above",
+   "fr": "au-dessus"
+  },
+  {
+   "id": "en-a2-0335",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "below",
+   "fr": "en dessous"
+  },
+  {
+   "id": "en-a2-0336",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "during",
+   "fr": "pendant"
+  },
+  {
+   "id": "en-a2-0337",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "until",
+   "fr": "jusqu'à"
+  },
+  {
+   "id": "en-a2-0338",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "since",
+   "fr": "depuis"
+  },
+  {
+   "id": "en-a2-0339",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "against",
+   "fr": "contre"
+  },
+  {
+   "id": "en-a2-0340",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "through",
+   "fr": "à travers"
+  },
+  {
+   "id": "en-a2-0341",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "around",
+   "fr": "autour"
+  },
+  {
+   "id": "en-a2-0342",
+   "niveau": "A2",
+   "theme": "Adjectifs et adverbes",
+   "en": "across",
+   "fr": "de l'autre côté / à travers"
+  },
+  {
+   "id": "en-a2-0343",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "advice",
+   "fr": "conseil(s)"
+  },
+  {
+   "id": "en-a2-0344",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "information",
+   "fr": "informations"
+  },
+  {
+   "id": "en-a2-0345",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "news",
+   "fr": "nouvelles / actualités"
+  },
+  {
+   "id": "en-a2-0346",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "problem",
+   "fr": "problème"
+  },
+  {
+   "id": "en-a2-0347",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "reason",
+   "fr": "raison"
+  },
+  {
+   "id": "en-a2-0348",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "way",
+   "fr": "chemin / façon"
+  },
+  {
+   "id": "en-a2-0349",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "thing",
+   "fr": "chose"
+  },
+  {
+   "id": "en-a2-0350",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "place",
+   "fr": "endroit / lieu"
+  },
+  {
+   "id": "en-a2-0351",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "part",
+   "fr": "partie"
+  },
+  {
+   "id": "en-a2-0352",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "side",
+   "fr": "côté"
+  },
+  {
+   "id": "en-a2-0353",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "end",
+   "fr": "fin"
+  },
+  {
+   "id": "en-a2-0354",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "middle",
+   "fr": "milieu"
+  },
+  {
+   "id": "en-a2-0355",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "top",
+   "fr": "haut / sommet"
+  },
+  {
+   "id": "en-a2-0356",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "bottom",
+   "fr": "bas / fond"
+  },
+  {
+   "id": "en-a2-0357",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "piece",
+   "fr": "morceau / pièce"
+  },
+  {
+   "id": "en-a2-0358",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "size",
+   "fr": "taille"
+  },
+  {
+   "id": "en-a2-0359",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "number",
+   "fr": "nombre / numéro"
+  },
+  {
+   "id": "en-a2-0360",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "list",
+   "fr": "liste"
+  },
+  {
+   "id": "en-a2-0361",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "group",
+   "fr": "groupe"
+  },
+  {
+   "id": "en-a2-0362",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "kind of",
+   "fr": "sorte de / genre de"
+  },
+  {
+   "id": "en-a2-0363",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "present",
+   "fr": "cadeau / présent"
+  },
+  {
+   "id": "en-a2-0364",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "party",
+   "fr": "fête"
+  },
+  {
+   "id": "en-a2-0365",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "wedding",
+   "fr": "mariage"
+  },
+  {
+   "id": "en-a2-0366",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "dream",
+   "fr": "rêve"
+  },
+  {
+   "id": "en-a2-0367",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "story",
+   "fr": "histoire"
+  },
+  {
+   "id": "en-a2-0368",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "joke",
+   "fr": "blague"
+  },
+  {
+   "id": "en-a2-0369",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "noise",
+   "fr": "bruit"
+  },
+  {
+   "id": "en-a2-0370",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "smell",
+   "fr": "odeur"
+  },
+  {
+   "id": "en-a2-0371",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "voice",
+   "fr": "voix"
+  },
+  {
+   "id": "en-a2-0372",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "language",
+   "fr": "langue"
+  },
+  {
+   "id": "en-a2-0373",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "culture",
+   "fr": "culture"
+  },
+  {
+   "id": "en-a2-0374",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "history",
+   "fr": "histoire (passé)"
+  },
+  {
+   "id": "en-a2-0375",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "art",
+   "fr": "art"
+  },
+  {
+   "id": "en-a2-0376",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "sport",
+   "fr": "sport"
+  },
+  {
+   "id": "en-a2-0377",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "hobby",
+   "fr": "loisir / passe-temps"
+  },
+  {
+   "id": "en-a2-0378",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "newspaper",
+   "fr": "journal"
+  },
+  {
+   "id": "en-a2-0379",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "magazine",
+   "fr": "magazine"
+  },
+  {
+   "id": "en-a2-0380",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "television",
+   "fr": "télévision"
+  },
+  {
+   "id": "en-a2-0381",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "radio",
+   "fr": "radio"
+  },
+  {
+   "id": "en-a2-0382",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "song",
+   "fr": "chanson"
+  },
+  {
+   "id": "en-a2-0383",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "singer",
+   "fr": "chanteur / chanteuse"
+  },
+  {
+   "id": "en-a2-0384",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "actor",
+   "fr": "acteur"
+  },
+  {
+   "id": "en-a2-0385",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "writer",
+   "fr": "écrivain / auteur"
+  },
+  {
+   "id": "en-a2-0386",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "artist",
+   "fr": "artiste"
+  },
+  {
+   "id": "en-a2-0387",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "police",
+   "fr": "police"
+  },
+  {
+   "id": "en-a2-0388",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "police officer",
+   "fr": "policier / policière"
+  },
+  {
+   "id": "en-a2-0389",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "firefighter",
+   "fr": "pompier"
+  },
+  {
+   "id": "en-a2-0390",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "farmer",
+   "fr": "agriculteur / fermier"
+  },
+  {
+   "id": "en-a2-0391",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "lawyer",
+   "fr": "avocat / avocate"
+  },
+  {
+   "id": "en-a2-0392",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "engineer",
+   "fr": "ingénieur"
+  },
+  {
+   "id": "en-a2-0393",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "driver",
+   "fr": "conducteur / chauffeur"
+  },
+  {
+   "id": "en-a2-0394",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "pilot",
+   "fr": "pilote"
+  },
+  {
+   "id": "en-a2-0395",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "cook",
+   "fr": "cuisinier"
+  },
+  {
+   "id": "en-a2-0396",
+   "niveau": "A2",
+   "theme": "Mots utiles",
+   "en": "cleaner",
+   "fr": "agent d'entretien"
+  }
+ ]
+}

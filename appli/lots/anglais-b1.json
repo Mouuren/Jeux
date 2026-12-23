@@ -1,0 +1,2788 @@
+{
+ "format": "jeux-lot",
+ "version": 1,
+ "mode": "anglais",
+ "id": "anglais-b1",
+ "titre": "Anglais B1",
+ "elements": [
+  {
+   "id": "en-b1-0001",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "employee",
+   "fr": "salarié / employé"
+  },
+  {
+   "id": "en-b1-0002",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "employer",
+   "fr": "employeur"
+  },
+  {
+   "id": "en-b1-0003",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "staff",
+   "fr": "personnel"
+  },
+  {
+   "id": "en-b1-0004",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "department",
+   "fr": "service / département"
+  },
+  {
+   "id": "en-b1-0005",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "head office",
+   "fr": "siège social"
+  },
+  {
+   "id": "en-b1-0006",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "branch",
+   "fr": "agence / succursale"
+  },
+  {
+   "id": "en-b1-0007",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "contract",
+   "fr": "contrat"
+  },
+  {
+   "id": "en-b1-0008",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "full-time",
+   "fr": "à temps plein"
+  },
+  {
+   "id": "en-b1-0009",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "part-time",
+   "fr": "à temps partiel"
+  },
+  {
+   "id": "en-b1-0010",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "shift",
+   "fr": "poste / équipe (horaire)"
+  },
+  {
+   "id": "en-b1-0011",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "overtime",
+   "fr": "heures supplémentaires"
+  },
+  {
+   "id": "en-b1-0012",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "wage",
+   "fr": "salaire (horaire)"
+  },
+  {
+   "id": "en-b1-0013",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "pay rise",
+   "fr": "augmentation de salaire"
+  },
+  {
+   "id": "en-b1-0014",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "promotion",
+   "fr": "promotion"
+  },
+  {
+   "id": "en-b1-0015",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to hire",
+   "fr": "embaucher"
+  },
+  {
+   "id": "en-b1-0016",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to fire",
+   "fr": "licencier / virer"
+  },
+  {
+   "id": "en-b1-0017",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to resign",
+   "fr": "démissionner"
+  },
+  {
+   "id": "en-b1-0018",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to retire",
+   "fr": "prendre sa retraite"
+  },
+  {
+   "id": "en-b1-0019",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "unemployed",
+   "fr": "au chômage"
+  },
+  {
+   "id": "en-b1-0020",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "applicant",
+   "fr": "candidat / candidate"
+  },
+  {
+   "id": "en-b1-0021",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "job offer",
+   "fr": "offre d'emploi"
+  },
+  {
+   "id": "en-b1-0022",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "cover letter",
+   "fr": "lettre de motivation"
+  },
+  {
+   "id": "en-b1-0023",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "reference",
+   "fr": "recommandation / référence"
+  },
+  {
+   "id": "en-b1-0024",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "qualification",
+   "fr": "qualification / diplôme"
+  },
+  {
+   "id": "en-b1-0025",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "career",
+   "fr": "carrière"
+  },
+  {
+   "id": "en-b1-0026",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "task",
+   "fr": "tâche"
+  },
+  {
+   "id": "en-b1-0027",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "duty",
+   "fr": "devoir / fonction"
+  },
+  {
+   "id": "en-b1-0028",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "responsibility",
+   "fr": "responsabilité"
+  },
+  {
+   "id": "en-b1-0029",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "schedule",
+   "fr": "planning / emploi du temps"
+  },
+  {
+   "id": "en-b1-0030",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "agenda",
+   "fr": "ordre du jour"
+  },
+  {
+   "id": "en-b1-0031",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "report",
+   "fr": "rapport / compte rendu"
+  },
+  {
+   "id": "en-b1-0032",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "presentation",
+   "fr": "présentation"
+  },
+  {
+   "id": "en-b1-0033",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "feedback",
+   "fr": "retour / avis"
+  },
+  {
+   "id": "en-b1-0034",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to manage",
+   "fr": "gérer / réussir à"
+  },
+  {
+   "id": "en-b1-0035",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to organise",
+   "fr": "organiser"
+  },
+  {
+   "id": "en-b1-0036",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to deal with",
+   "fr": "s'occuper de / traiter"
+  },
+  {
+   "id": "en-b1-0037",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to handle",
+   "fr": "gérer / traiter"
+  },
+  {
+   "id": "en-b1-0038",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to improve",
+   "fr": "améliorer"
+  },
+  {
+   "id": "en-b1-0039",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to achieve",
+   "fr": "atteindre / accomplir"
+  },
+  {
+   "id": "en-b1-0040",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to provide",
+   "fr": "fournir"
+  },
+  {
+   "id": "en-b1-0041",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to require",
+   "fr": "exiger / nécessiter"
+  },
+  {
+   "id": "en-b1-0042",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to attend",
+   "fr": "assister à"
+  },
+  {
+   "id": "en-b1-0043",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to remind",
+   "fr": "rappeler (à quelqu'un)"
+  },
+  {
+   "id": "en-b1-0044",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to arrange",
+   "fr": "organiser / fixer"
+  },
+  {
+   "id": "en-b1-0045",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to cancel",
+   "fr": "annuler"
+  },
+  {
+   "id": "en-b1-0046",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to postpone",
+   "fr": "reporter"
+  },
+  {
+   "id": "en-b1-0047",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to confirm",
+   "fr": "confirmer"
+  },
+  {
+   "id": "en-b1-0048",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to suggest",
+   "fr": "suggérer / proposer"
+  },
+  {
+   "id": "en-b1-0049",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "to complain",
+   "fr": "se plaindre"
+  },
+  {
+   "id": "en-b1-0050",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "supplier",
+   "fr": "fournisseur"
+  },
+  {
+   "id": "en-b1-0051",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "client",
+   "fr": "client"
+  },
+  {
+   "id": "en-b1-0052",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "budget",
+   "fr": "budget"
+  },
+  {
+   "id": "en-b1-0053",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "profit",
+   "fr": "bénéfice"
+  },
+  {
+   "id": "en-b1-0054",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "loss",
+   "fr": "perte"
+  },
+  {
+   "id": "en-b1-0055",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "cost",
+   "fr": "coût"
+  },
+  {
+   "id": "en-b1-0056",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "invoice",
+   "fr": "facture"
+  },
+  {
+   "id": "en-b1-0057",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "tax",
+   "fr": "impôt / taxe"
+  },
+  {
+   "id": "en-b1-0058",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "product",
+   "fr": "produit"
+  },
+  {
+   "id": "en-b1-0059",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "service",
+   "fr": "service"
+  },
+  {
+   "id": "en-b1-0060",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "quality",
+   "fr": "qualité"
+  },
+  {
+   "id": "en-b1-0061",
+   "niveau": "B1",
+   "theme": "Travail et entreprise",
+   "en": "quantity",
+   "fr": "quantité"
+  },
+  {
+   "id": "en-b1-0062",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "building site",
+   "fr": "chantier"
+  },
+  {
+   "id": "en-b1-0063",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "construction",
+   "fr": "construction"
+  },
+  {
+   "id": "en-b1-0064",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "architect",
+   "fr": "architecte"
+  },
+  {
+   "id": "en-b1-0065",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "builder",
+   "fr": "maçon / ouvrier du bâtiment"
+  },
+  {
+   "id": "en-b1-0066",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "plumber",
+   "fr": "plombier"
+  },
+  {
+   "id": "en-b1-0067",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "electrician",
+   "fr": "électricien"
+  },
+  {
+   "id": "en-b1-0068",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "carpenter",
+   "fr": "charpentier / menuisier"
+  },
+  {
+   "id": "en-b1-0069",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "tool",
+   "fr": "outil"
+  },
+  {
+   "id": "en-b1-0070",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "hammer",
+   "fr": "marteau"
+  },
+  {
+   "id": "en-b1-0071",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "screw",
+   "fr": "vis"
+  },
+  {
+   "id": "en-b1-0072",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "nail",
+   "fr": "clou"
+  },
+  {
+   "id": "en-b1-0073",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "ladder",
+   "fr": "échelle"
+  },
+  {
+   "id": "en-b1-0074",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "brick",
+   "fr": "brique"
+  },
+  {
+   "id": "en-b1-0075",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "concrete",
+   "fr": "béton"
+  },
+  {
+   "id": "en-b1-0076",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "steel",
+   "fr": "acier"
+  },
+  {
+   "id": "en-b1-0077",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "wood",
+   "fr": "bois"
+  },
+  {
+   "id": "en-b1-0078",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "roof",
+   "fr": "toit"
+  },
+  {
+   "id": "en-b1-0079",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "ceiling",
+   "fr": "plafond"
+  },
+  {
+   "id": "en-b1-0080",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "pipe",
+   "fr": "tuyau"
+  },
+  {
+   "id": "en-b1-0081",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "wire",
+   "fr": "fil / câble"
+  },
+  {
+   "id": "en-b1-0082",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "safety",
+   "fr": "sécurité"
+  },
+  {
+   "id": "en-b1-0083",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "helmet",
+   "fr": "casque"
+  },
+  {
+   "id": "en-b1-0084",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "accident",
+   "fr": "accident"
+  },
+  {
+   "id": "en-b1-0085",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "to repair",
+   "fr": "réparer"
+  },
+  {
+   "id": "en-b1-0086",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "to install",
+   "fr": "installer"
+  },
+  {
+   "id": "en-b1-0087",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "to measure",
+   "fr": "mesurer"
+  },
+  {
+   "id": "en-b1-0088",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "to paint",
+   "fr": "peindre"
+  },
+  {
+   "id": "en-b1-0089",
+   "niveau": "B1",
+   "theme": "Bâtiment et chantier",
+   "en": "plan",
+   "fr": "plan"
+  },
+  {
+   "id": "en-b1-0090",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "software",
+   "fr": "logiciel"
+  },
+  {
+   "id": "en-b1-0091",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "hardware",
+   "fr": "matériel"
+  },
+  {
+   "id": "en-b1-0092",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "device",
+   "fr": "appareil"
+  },
+  {
+   "id": "en-b1-0093",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "file",
+   "fr": "fichier"
+  },
+  {
+   "id": "en-b1-0094",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "folder",
+   "fr": "dossier"
+  },
+  {
+   "id": "en-b1-0095",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "data",
+   "fr": "données"
+  },
+  {
+   "id": "en-b1-0096",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "network",
+   "fr": "réseau"
+  },
+  {
+   "id": "en-b1-0097",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "server",
+   "fr": "serveur"
+  },
+  {
+   "id": "en-b1-0098",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "user",
+   "fr": "utilisateur"
+  },
+  {
+   "id": "en-b1-0099",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "account",
+   "fr": "compte"
+  },
+  {
+   "id": "en-b1-0100",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "to log in",
+   "fr": "se connecter"
+  },
+  {
+   "id": "en-b1-0101",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "to log out",
+   "fr": "se déconnecter"
+  },
+  {
+   "id": "en-b1-0102",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "to sign up",
+   "fr": "s'inscrire"
+  },
+  {
+   "id": "en-b1-0103",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "username",
+   "fr": "nom d'utilisateur"
+  },
+  {
+   "id": "en-b1-0104",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "settings",
+   "fr": "paramètres / réglages"
+  },
+  {
+   "id": "en-b1-0105",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "update",
+   "fr": "mise à jour"
+  },
+  {
+   "id": "en-b1-0106",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "to search",
+   "fr": "chercher / rechercher"
+  },
+  {
+   "id": "en-b1-0107",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "search engine",
+   "fr": "moteur de recherche"
+  },
+  {
+   "id": "en-b1-0108",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "link",
+   "fr": "lien"
+  },
+  {
+   "id": "en-b1-0109",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "browser",
+   "fr": "navigateur"
+  },
+  {
+   "id": "en-b1-0110",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "tab",
+   "fr": "onglet"
+  },
+  {
+   "id": "en-b1-0111",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "to copy",
+   "fr": "copier"
+  },
+  {
+   "id": "en-b1-0112",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "to paste",
+   "fr": "coller"
+  },
+  {
+   "id": "en-b1-0113",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "to scroll",
+   "fr": "faire défiler"
+  },
+  {
+   "id": "en-b1-0114",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "to type",
+   "fr": "taper (au clavier)"
+  },
+  {
+   "id": "en-b1-0115",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "storage",
+   "fr": "stockage"
+  },
+  {
+   "id": "en-b1-0116",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "memory",
+   "fr": "mémoire"
+  },
+  {
+   "id": "en-b1-0117",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "error",
+   "fr": "erreur"
+  },
+  {
+   "id": "en-b1-0118",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "bug",
+   "fr": "bug / bogue"
+  },
+  {
+   "id": "en-b1-0119",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "virus",
+   "fr": "virus"
+  },
+  {
+   "id": "en-b1-0120",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "backup",
+   "fr": "sauvegarde"
+  },
+  {
+   "id": "en-b1-0121",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "to back up",
+   "fr": "sauvegarder"
+  },
+  {
+   "id": "en-b1-0122",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "wireless",
+   "fr": "sans fil"
+  },
+  {
+   "id": "en-b1-0123",
+   "niveau": "B1",
+   "theme": "Informatique de base",
+   "en": "printer",
+   "fr": "imprimante"
+  },
+  {
+   "id": "en-b1-0124",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "government",
+   "fr": "gouvernement"
+  },
+  {
+   "id": "en-b1-0125",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "election",
+   "fr": "élection"
+  },
+  {
+   "id": "en-b1-0126",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "to vote",
+   "fr": "voter"
+  },
+  {
+   "id": "en-b1-0127",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "law",
+   "fr": "loi"
+  },
+  {
+   "id": "en-b1-0128",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "rule",
+   "fr": "règle"
+  },
+  {
+   "id": "en-b1-0129",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "a right",
+   "fr": "un droit"
+  },
+  {
+   "id": "en-b1-0130",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "citizen",
+   "fr": "citoyen"
+  },
+  {
+   "id": "en-b1-0131",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "society",
+   "fr": "société"
+  },
+  {
+   "id": "en-b1-0132",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "population",
+   "fr": "population"
+  },
+  {
+   "id": "en-b1-0133",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "community",
+   "fr": "communauté"
+  },
+  {
+   "id": "en-b1-0134",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "environment",
+   "fr": "environnement"
+  },
+  {
+   "id": "en-b1-0135",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "pollution",
+   "fr": "pollution"
+  },
+  {
+   "id": "en-b1-0136",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "climate",
+   "fr": "climat"
+  },
+  {
+   "id": "en-b1-0137",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "global warming",
+   "fr": "réchauffement climatique"
+  },
+  {
+   "id": "en-b1-0138",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "waste",
+   "fr": "déchets / gaspillage"
+  },
+  {
+   "id": "en-b1-0139",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "to recycle",
+   "fr": "recycler"
+  },
+  {
+   "id": "en-b1-0140",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "energy",
+   "fr": "énergie"
+  },
+  {
+   "id": "en-b1-0141",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "war",
+   "fr": "guerre"
+  },
+  {
+   "id": "en-b1-0142",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "peace",
+   "fr": "paix"
+  },
+  {
+   "id": "en-b1-0143",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "crime",
+   "fr": "crime / délit"
+  },
+  {
+   "id": "en-b1-0144",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "thief",
+   "fr": "voleur"
+  },
+  {
+   "id": "en-b1-0145",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "prison",
+   "fr": "prison"
+  },
+  {
+   "id": "en-b1-0146",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "court",
+   "fr": "tribunal"
+  },
+  {
+   "id": "en-b1-0147",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "judge",
+   "fr": "juge"
+  },
+  {
+   "id": "en-b1-0148",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "to arrest",
+   "fr": "arrêter (police)"
+  },
+  {
+   "id": "en-b1-0149",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "to protect",
+   "fr": "protéger"
+  },
+  {
+   "id": "en-b1-0150",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "to support",
+   "fr": "soutenir"
+  },
+  {
+   "id": "en-b1-0151",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "to protest",
+   "fr": "manifester / protester"
+  },
+  {
+   "id": "en-b1-0152",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "strike",
+   "fr": "grève"
+  },
+  {
+   "id": "en-b1-0153",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "poverty",
+   "fr": "pauvreté"
+  },
+  {
+   "id": "en-b1-0154",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "charity",
+   "fr": "association caritative"
+  },
+  {
+   "id": "en-b1-0155",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "volunteer",
+   "fr": "bénévole"
+  },
+  {
+   "id": "en-b1-0156",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "religion",
+   "fr": "religion"
+  },
+  {
+   "id": "en-b1-0157",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "event",
+   "fr": "événement"
+  },
+  {
+   "id": "en-b1-0158",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "article",
+   "fr": "article"
+  },
+  {
+   "id": "en-b1-0159",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "headline",
+   "fr": "gros titre"
+  },
+  {
+   "id": "en-b1-0160",
+   "niveau": "B1",
+   "theme": "Société et actualité",
+   "en": "journalist",
+   "fr": "journaliste"
+  },
+  {
+   "id": "en-b1-0161",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "relationship",
+   "fr": "relation"
+  },
+  {
+   "id": "en-b1-0162",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "boyfriend",
+   "fr": "petit ami / copain"
+  },
+  {
+   "id": "en-b1-0163",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "girlfriend",
+   "fr": "petite amie / copine"
+  },
+  {
+   "id": "en-b1-0164",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "couple",
+   "fr": "couple"
+  },
+  {
+   "id": "en-b1-0165",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "partner",
+   "fr": "partenaire / conjoint"
+  },
+  {
+   "id": "en-b1-0166",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "stranger",
+   "fr": "inconnu / inconnue"
+  },
+  {
+   "id": "en-b1-0167",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "guest",
+   "fr": "invité / invitée"
+  },
+  {
+   "id": "en-b1-0168",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "host",
+   "fr": "hôte (qui reçoit)"
+  },
+  {
+   "id": "en-b1-0169",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "adult",
+   "fr": "adulte"
+  },
+  {
+   "id": "en-b1-0170",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "teenager",
+   "fr": "adolescent"
+  },
+  {
+   "id": "en-b1-0171",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "childhood",
+   "fr": "enfance"
+  },
+  {
+   "id": "en-b1-0172",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "generation",
+   "fr": "génération"
+  },
+  {
+   "id": "en-b1-0173",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "to marry",
+   "fr": "épouser / se marier"
+  },
+  {
+   "id": "en-b1-0174",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "to divorce",
+   "fr": "divorcer"
+  },
+  {
+   "id": "en-b1-0175",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "to argue",
+   "fr": "se disputer"
+  },
+  {
+   "id": "en-b1-0176",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "to apologise",
+   "fr": "s'excuser"
+  },
+  {
+   "id": "en-b1-0177",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "to forgive",
+   "fr": "pardonner"
+  },
+  {
+   "id": "en-b1-0178",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "to trust",
+   "fr": "faire confiance"
+  },
+  {
+   "id": "en-b1-0179",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "to respect",
+   "fr": "respecter"
+  },
+  {
+   "id": "en-b1-0180",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "to miss someone",
+   "fr": "manquer (quelqu'un me manque)"
+  },
+  {
+   "id": "en-b1-0181",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "to get on with",
+   "fr": "bien s'entendre avec"
+  },
+  {
+   "id": "en-b1-0182",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "to look after",
+   "fr": "s'occuper de"
+  },
+  {
+   "id": "en-b1-0183",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "to grow up",
+   "fr": "grandir"
+  },
+  {
+   "id": "en-b1-0184",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "to fall in love",
+   "fr": "tomber amoureux"
+  },
+  {
+   "id": "en-b1-0185",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "behaviour",
+   "fr": "comportement"
+  },
+  {
+   "id": "en-b1-0186",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "personality",
+   "fr": "personnalité"
+  },
+  {
+   "id": "en-b1-0187",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "mood",
+   "fr": "humeur"
+  },
+  {
+   "id": "en-b1-0188",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "feeling",
+   "fr": "sentiment"
+  },
+  {
+   "id": "en-b1-0189",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "emotion",
+   "fr": "émotion"
+  },
+  {
+   "id": "en-b1-0190",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "fear",
+   "fr": "peur"
+  },
+  {
+   "id": "en-b1-0191",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "anger",
+   "fr": "colère"
+  },
+  {
+   "id": "en-b1-0192",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "joy",
+   "fr": "joie"
+  },
+  {
+   "id": "en-b1-0193",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "hope",
+   "fr": "espoir"
+  },
+  {
+   "id": "en-b1-0194",
+   "niveau": "B1",
+   "theme": "Personnes et relations",
+   "en": "pride",
+   "fr": "fierté"
+  },
+  {
+   "id": "en-b1-0195",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to accept",
+   "fr": "accepter"
+  },
+  {
+   "id": "en-b1-0196",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to admit",
+   "fr": "admettre / avouer"
+  },
+  {
+   "id": "en-b1-0197",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to affect",
+   "fr": "affecter"
+  },
+  {
+   "id": "en-b1-0198",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to allow",
+   "fr": "permettre / autoriser"
+  },
+  {
+   "id": "en-b1-0199",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to avoid",
+   "fr": "éviter"
+  },
+  {
+   "id": "en-b1-0200",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to compare",
+   "fr": "comparer"
+  },
+  {
+   "id": "en-b1-0201",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to consider",
+   "fr": "considérer / envisager"
+  },
+  {
+   "id": "en-b1-0202",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to contain",
+   "fr": "contenir"
+  },
+  {
+   "id": "en-b1-0203",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to continue",
+   "fr": "continuer"
+  },
+  {
+   "id": "en-b1-0204",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to create",
+   "fr": "créer"
+  },
+  {
+   "id": "en-b1-0205",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to depend on",
+   "fr": "dépendre de"
+  },
+  {
+   "id": "en-b1-0206",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to develop",
+   "fr": "développer"
+  },
+  {
+   "id": "en-b1-0207",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to discover",
+   "fr": "découvrir"
+  },
+  {
+   "id": "en-b1-0208",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to discuss",
+   "fr": "discuter de"
+  },
+  {
+   "id": "en-b1-0209",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to encourage",
+   "fr": "encourager"
+  },
+  {
+   "id": "en-b1-0210",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to expect",
+   "fr": "s'attendre à"
+  },
+  {
+   "id": "en-b1-0211",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to fill in",
+   "fr": "remplir (un formulaire)"
+  },
+  {
+   "id": "en-b1-0212",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to hang",
+   "fr": "accrocher / suspendre"
+  },
+  {
+   "id": "en-b1-0213",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to include",
+   "fr": "inclure / comprendre"
+  },
+  {
+   "id": "en-b1-0214",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to increase",
+   "fr": "augmenter"
+  },
+  {
+   "id": "en-b1-0215",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to reduce",
+   "fr": "réduire"
+  },
+  {
+   "id": "en-b1-0216",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to inform",
+   "fr": "informer"
+  },
+  {
+   "id": "en-b1-0217",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to involve",
+   "fr": "impliquer"
+  },
+  {
+   "id": "en-b1-0218",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to notice",
+   "fr": "remarquer"
+  },
+  {
+   "id": "en-b1-0219",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to own",
+   "fr": "posséder"
+  },
+  {
+   "id": "en-b1-0220",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to prove",
+   "fr": "prouver"
+  },
+  {
+   "id": "en-b1-0221",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to realise",
+   "fr": "se rendre compte"
+  },
+  {
+   "id": "en-b1-0222",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to recognise",
+   "fr": "reconnaître"
+  },
+  {
+   "id": "en-b1-0223",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to refuse",
+   "fr": "refuser"
+  },
+  {
+   "id": "en-b1-0224",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to replace",
+   "fr": "remplacer"
+  },
+  {
+   "id": "en-b1-0225",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to save money",
+   "fr": "économiser"
+  },
+  {
+   "id": "en-b1-0226",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to seem",
+   "fr": "sembler"
+  },
+  {
+   "id": "en-b1-0227",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to solve",
+   "fr": "résoudre"
+  },
+  {
+   "id": "en-b1-0228",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to succeed",
+   "fr": "réussir"
+  },
+  {
+   "id": "en-b1-0229",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to suffer",
+   "fr": "souffrir"
+  },
+  {
+   "id": "en-b1-0230",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to surprise",
+   "fr": "surprendre"
+  },
+  {
+   "id": "en-b1-0231",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to wonder",
+   "fr": "se demander"
+  },
+  {
+   "id": "en-b1-0232",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to warn",
+   "fr": "avertir / prévenir"
+  },
+  {
+   "id": "en-b1-0233",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to wish",
+   "fr": "souhaiter"
+  },
+  {
+   "id": "en-b1-0234",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to mention",
+   "fr": "mentionner"
+  },
+  {
+   "id": "en-b1-0235",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to reach",
+   "fr": "atteindre"
+  },
+  {
+   "id": "en-b1-0236",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to rely on",
+   "fr": "compter sur"
+  },
+  {
+   "id": "en-b1-0237",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to set up",
+   "fr": "mettre en place / créer"
+  },
+  {
+   "id": "en-b1-0238",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to find out",
+   "fr": "découvrir / apprendre"
+  },
+  {
+   "id": "en-b1-0239",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to give up",
+   "fr": "abandonner / arrêter"
+  },
+  {
+   "id": "en-b1-0240",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to look for",
+   "fr": "chercher"
+  },
+  {
+   "id": "en-b1-0241",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to look forward to",
+   "fr": "avoir hâte de"
+  },
+  {
+   "id": "en-b1-0242",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to turn on",
+   "fr": "allumer"
+  },
+  {
+   "id": "en-b1-0243",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to turn off",
+   "fr": "éteindre"
+  },
+  {
+   "id": "en-b1-0244",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to put on",
+   "fr": "mettre (un vêtement)"
+  },
+  {
+   "id": "en-b1-0245",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to take off",
+   "fr": "enlever / décoller"
+  },
+  {
+   "id": "en-b1-0246",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to run out of",
+   "fr": "être à court de"
+  },
+  {
+   "id": "en-b1-0247",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to carry on",
+   "fr": "continuer"
+  },
+  {
+   "id": "en-b1-0248",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to come back",
+   "fr": "revenir"
+  },
+  {
+   "id": "en-b1-0249",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to go out",
+   "fr": "sortir"
+  },
+  {
+   "id": "en-b1-0250",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to get lost",
+   "fr": "se perdre"
+  },
+  {
+   "id": "en-b1-0251",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to get ready",
+   "fr": "se préparer"
+  },
+  {
+   "id": "en-b1-0252",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to make sure",
+   "fr": "s'assurer"
+  },
+  {
+   "id": "en-b1-0253",
+   "niveau": "B1",
+   "theme": "Verbes utiles",
+   "en": "to pay attention",
+   "fr": "faire attention"
+  },
+  {
+   "id": "en-b1-0254",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "available",
+   "fr": "disponible"
+  },
+  {
+   "id": "en-b1-0255",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "comfortable",
+   "fr": "confortable / à l'aise"
+  },
+  {
+   "id": "en-b1-0256",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "convenient",
+   "fr": "pratique / commode"
+  },
+  {
+   "id": "en-b1-0257",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "correct",
+   "fr": "correct"
+  },
+  {
+   "id": "en-b1-0258",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "crowded",
+   "fr": "bondé"
+  },
+  {
+   "id": "en-b1-0259",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "efficient",
+   "fr": "efficace"
+  },
+  {
+   "id": "en-b1-0260",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "essential",
+   "fr": "essentiel"
+  },
+  {
+   "id": "en-b1-0261",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "exact",
+   "fr": "exact"
+  },
+  {
+   "id": "en-b1-0262",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "familiar",
+   "fr": "familier"
+  },
+  {
+   "id": "en-b1-0263",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "fair",
+   "fr": "juste / équitable"
+  },
+  {
+   "id": "en-b1-0264",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "unfair",
+   "fr": "injuste"
+  },
+  {
+   "id": "en-b1-0265",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "fit",
+   "fr": "en forme"
+  },
+  {
+   "id": "en-b1-0266",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "flexible",
+   "fr": "flexible"
+  },
+  {
+   "id": "en-b1-0267",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "generous",
+   "fr": "généreux"
+  },
+  {
+   "id": "en-b1-0268",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "grateful",
+   "fr": "reconnaissant"
+  },
+  {
+   "id": "en-b1-0269",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "guilty",
+   "fr": "coupable"
+  },
+  {
+   "id": "en-b1-0270",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "helpful",
+   "fr": "serviable / utile"
+  },
+  {
+   "id": "en-b1-0271",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "useful",
+   "fr": "utile"
+  },
+  {
+   "id": "en-b1-0272",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "useless",
+   "fr": "inutile"
+  },
+  {
+   "id": "en-b1-0273",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "independent",
+   "fr": "indépendant"
+  },
+  {
+   "id": "en-b1-0274",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "jealous",
+   "fr": "jaloux"
+  },
+  {
+   "id": "en-b1-0275",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "likely",
+   "fr": "probable"
+  },
+  {
+   "id": "en-b1-0276",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "unlikely",
+   "fr": "peu probable"
+  },
+  {
+   "id": "en-b1-0277",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "main",
+   "fr": "principal"
+  },
+  {
+   "id": "en-b1-0278",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "mental",
+   "fr": "mental"
+  },
+  {
+   "id": "en-b1-0279",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "obvious",
+   "fr": "évident"
+  },
+  {
+   "id": "en-b1-0280",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "patient",
+   "fr": "patient"
+  },
+  {
+   "id": "en-b1-0281",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "pleasant",
+   "fr": "agréable"
+  },
+  {
+   "id": "en-b1-0282",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "positive",
+   "fr": "positif"
+  },
+  {
+   "id": "en-b1-0283",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "negative",
+   "fr": "négatif"
+  },
+  {
+   "id": "en-b1-0284",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "previous",
+   "fr": "précédent"
+  },
+  {
+   "id": "en-b1-0285",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "private",
+   "fr": "privé"
+  },
+  {
+   "id": "en-b1-0286",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "public",
+   "fr": "public"
+  },
+  {
+   "id": "en-b1-0287",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "reasonable",
+   "fr": "raisonnable"
+  },
+  {
+   "id": "en-b1-0288",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "relaxed",
+   "fr": "détendu"
+  },
+  {
+   "id": "en-b1-0289",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "reliable",
+   "fr": "fiable"
+  },
+  {
+   "id": "en-b1-0290",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "responsible",
+   "fr": "responsable"
+  },
+  {
+   "id": "en-b1-0291",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "serious",
+   "fr": "sérieux / grave"
+  },
+  {
+   "id": "en-b1-0292",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "similar",
+   "fr": "similaire"
+  },
+  {
+   "id": "en-b1-0293",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "spare",
+   "fr": "libre / de rechange"
+  },
+  {
+   "id": "en-b1-0294",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "specific",
+   "fr": "précis / spécifique"
+  },
+  {
+   "id": "en-b1-0295",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "successful",
+   "fr": "qui réussit / couronné de succès"
+  },
+  {
+   "id": "en-b1-0296",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "suitable",
+   "fr": "adapté / approprié"
+  },
+  {
+   "id": "en-b1-0297",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "terrible",
+   "fr": "terrible / affreux"
+  },
+  {
+   "id": "en-b1-0298",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "typical",
+   "fr": "typique"
+  },
+  {
+   "id": "en-b1-0299",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "unusual",
+   "fr": "inhabituel"
+  },
+  {
+   "id": "en-b1-0300",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "upset",
+   "fr": "contrarié / bouleversé"
+  },
+  {
+   "id": "en-b1-0301",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "valuable",
+   "fr": "précieux / de valeur"
+  },
+  {
+   "id": "en-b1-0302",
+   "niveau": "B1",
+   "theme": "Adjectifs",
+   "en": "various",
+   "fr": "divers"
+  },
+  {
+   "id": "en-b1-0303",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "advantage",
+   "fr": "avantage"
+  },
+  {
+   "id": "en-b1-0304",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "disadvantage",
+   "fr": "inconvénient"
+  },
+  {
+   "id": "en-b1-0305",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "amount",
+   "fr": "quantité / montant"
+  },
+  {
+   "id": "en-b1-0306",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "aim",
+   "fr": "but / objectif"
+  },
+  {
+   "id": "en-b1-0307",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "attempt",
+   "fr": "tentative"
+  },
+  {
+   "id": "en-b1-0308",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "choice",
+   "fr": "choix"
+  },
+  {
+   "id": "en-b1-0309",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "condition",
+   "fr": "condition / état"
+  },
+  {
+   "id": "en-b1-0310",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "decision",
+   "fr": "décision"
+  },
+  {
+   "id": "en-b1-0311",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "detail",
+   "fr": "détail"
+  },
+  {
+   "id": "en-b1-0312",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "difference",
+   "fr": "différence"
+  },
+  {
+   "id": "en-b1-0313",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "effect",
+   "fr": "effet"
+  },
+  {
+   "id": "en-b1-0314",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "effort",
+   "fr": "effort"
+  },
+  {
+   "id": "en-b1-0315",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "fact",
+   "fr": "fait"
+  },
+  {
+   "id": "en-b1-0316",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "force",
+   "fr": "force"
+  },
+  {
+   "id": "en-b1-0317",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "habit",
+   "fr": "habitude"
+  },
+  {
+   "id": "en-b1-0318",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "issue",
+   "fr": "problème / question"
+  },
+  {
+   "id": "en-b1-0319",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "knowledge",
+   "fr": "connaissances"
+  },
+  {
+   "id": "en-b1-0320",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "level",
+   "fr": "niveau"
+  },
+  {
+   "id": "en-b1-0321",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "method",
+   "fr": "méthode"
+  },
+  {
+   "id": "en-b1-0322",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "opinion",
+   "fr": "avis / opinion"
+  },
+  {
+   "id": "en-b1-0323",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "opportunity",
+   "fr": "occasion / opportunité"
+  },
+  {
+   "id": "en-b1-0324",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "purpose",
+   "fr": "but / objectif"
+  },
+  {
+   "id": "en-b1-0325",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "quality time",
+   "fr": "moment de qualité"
+  },
+  {
+   "id": "en-b1-0326",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "range",
+   "fr": "gamme / éventail"
+  },
+  {
+   "id": "en-b1-0327",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "result",
+   "fr": "résultat"
+  },
+  {
+   "id": "en-b1-0328",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "risk",
+   "fr": "risque"
+  },
+  {
+   "id": "en-b1-0329",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "situation",
+   "fr": "situation"
+  },
+  {
+   "id": "en-b1-0330",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "solution",
+   "fr": "solution"
+  },
+  {
+   "id": "en-b1-0331",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "source",
+   "fr": "source"
+  },
+  {
+   "id": "en-b1-0332",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "step",
+   "fr": "étape / pas"
+  },
+  {
+   "id": "en-b1-0333",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "success",
+   "fr": "succès / réussite"
+  },
+  {
+   "id": "en-b1-0334",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "system",
+   "fr": "système"
+  },
+  {
+   "id": "en-b1-0335",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "topic",
+   "fr": "sujet / thème"
+  },
+  {
+   "id": "en-b1-0336",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "trend",
+   "fr": "tendance"
+  },
+  {
+   "id": "en-b1-0337",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "type",
+   "fr": "type / genre"
+  },
+  {
+   "id": "en-b1-0338",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "advertisement",
+   "fr": "publicité"
+  },
+  {
+   "id": "en-b1-0339",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "brand",
+   "fr": "marque"
+  },
+  {
+   "id": "en-b1-0340",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "survey",
+   "fr": "sondage / enquête"
+  },
+  {
+   "id": "en-b1-0341",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "statistics",
+   "fr": "statistiques"
+  },
+  {
+   "id": "en-b1-0342",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "percentage",
+   "fr": "pourcentage"
+  },
+  {
+   "id": "en-b1-0343",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "average",
+   "fr": "moyenne / moyen"
+  },
+  {
+   "id": "en-b1-0344",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "total",
+   "fr": "total"
+  },
+  {
+   "id": "en-b1-0345",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "however",
+   "fr": "cependant"
+  },
+  {
+   "id": "en-b1-0346",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "therefore",
+   "fr": "donc / par conséquent"
+  },
+  {
+   "id": "en-b1-0347",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "although",
+   "fr": "bien que"
+  },
+  {
+   "id": "en-b1-0348",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "unless",
+   "fr": "à moins que / sauf si"
+  },
+  {
+   "id": "en-b1-0349",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "whether",
+   "fr": "si (alternative)"
+  },
+  {
+   "id": "en-b1-0350",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "instead",
+   "fr": "à la place"
+  },
+  {
+   "id": "en-b1-0351",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "especially",
+   "fr": "surtout / en particulier"
+  },
+  {
+   "id": "en-b1-0352",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "actually",
+   "fr": "en fait"
+  },
+  {
+   "id": "en-b1-0353",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "eventually",
+   "fr": "finalement / à la fin"
+  },
+  {
+   "id": "en-b1-0354",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "anyway",
+   "fr": "de toute façon"
+  },
+  {
+   "id": "en-b1-0355",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "otherwise",
+   "fr": "sinon / autrement"
+  },
+  {
+   "id": "en-b1-0356",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "meanwhile",
+   "fr": "pendant ce temps"
+  },
+  {
+   "id": "en-b1-0357",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "nearly",
+   "fr": "presque"
+  },
+  {
+   "id": "en-b1-0358",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "rather",
+   "fr": "plutôt"
+  },
+  {
+   "id": "en-b1-0359",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "apart from",
+   "fr": "à part"
+  },
+  {
+   "id": "en-b1-0360",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "according to",
+   "fr": "selon / d'après"
+  },
+  {
+   "id": "en-b1-0361",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "in order to",
+   "fr": "afin de / pour"
+  },
+  {
+   "id": "en-b1-0362",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "as soon as",
+   "fr": "dès que"
+  },
+  {
+   "id": "en-b1-0363",
+   "niveau": "B1",
+   "theme": "Mots utiles",
+   "en": "as long as",
+   "fr": "tant que / du moment que"
+  },
+  {
+   "id": "en-b1-0364",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "by the way",
+   "fr": "au fait"
+  },
+  {
+   "id": "en-b1-0365",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "in fact",
+   "fr": "en fait"
+  },
+  {
+   "id": "en-b1-0366",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "of course",
+   "fr": "bien sûr"
+  },
+  {
+   "id": "en-b1-0367",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "at least",
+   "fr": "au moins"
+  },
+  {
+   "id": "en-b1-0368",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "at last",
+   "fr": "enfin"
+  },
+  {
+   "id": "en-b1-0369",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "at first",
+   "fr": "au début / d'abord"
+  },
+  {
+   "id": "en-b1-0370",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "on purpose",
+   "fr": "exprès"
+  },
+  {
+   "id": "en-b1-0371",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "by mistake",
+   "fr": "par erreur"
+  },
+  {
+   "id": "en-b1-0372",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "in a hurry",
+   "fr": "pressé / à la hâte"
+  },
+  {
+   "id": "en-b1-0373",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "on time",
+   "fr": "à l'heure"
+  },
+  {
+   "id": "en-b1-0374",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "in time",
+   "fr": "à temps"
+  },
+  {
+   "id": "en-b1-0375",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "for instance",
+   "fr": "par exemple"
+  },
+  {
+   "id": "en-b1-0376",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "in general",
+   "fr": "en général"
+  },
+  {
+   "id": "en-b1-0377",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "so far",
+   "fr": "jusqu'à présent"
+  },
+  {
+   "id": "en-b1-0378",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "no wonder",
+   "fr": "pas étonnant"
+  },
+  {
+   "id": "en-b1-0379",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "it's up to you",
+   "fr": "c'est toi qui vois / à toi de décider"
+  },
+  {
+   "id": "en-b1-0380",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "never mind",
+   "fr": "ce n'est pas grave / laisse tomber"
+  },
+  {
+   "id": "en-b1-0381",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "I don't mind",
+   "fr": "ça m'est égal / ça ne me dérange pas"
+  },
+  {
+   "id": "en-b1-0382",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "it depends",
+   "fr": "ça dépend"
+  },
+  {
+   "id": "en-b1-0383",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "what's the matter?",
+   "fr": "qu'est-ce qui ne va pas ?"
+  },
+  {
+   "id": "en-b1-0384",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "how come?",
+   "fr": "comment ça se fait ?"
+  },
+  {
+   "id": "en-b1-0385",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "to take part in",
+   "fr": "participer à"
+  },
+  {
+   "id": "en-b1-0386",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "to make a decision",
+   "fr": "prendre une décision"
+  },
+  {
+   "id": "en-b1-0387",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "to make progress",
+   "fr": "faire des progrès"
+  },
+  {
+   "id": "en-b1-0388",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "to make friends",
+   "fr": "se faire des amis"
+  },
+  {
+   "id": "en-b1-0389",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "to have fun",
+   "fr": "s'amuser"
+  },
+  {
+   "id": "en-b1-0390",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "to take a break",
+   "fr": "faire une pause"
+  },
+  {
+   "id": "en-b1-0391",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "to take place",
+   "fr": "avoir lieu"
+  },
+  {
+   "id": "en-b1-0392",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "to keep in touch",
+   "fr": "garder le contact"
+  },
+  {
+   "id": "en-b1-0393",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "to change your mind",
+   "fr": "changer d'avis"
+  },
+  {
+   "id": "en-b1-0394",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "to be used to",
+   "fr": "être habitué à"
+  },
+  {
+   "id": "en-b1-0395",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "to be about to",
+   "fr": "être sur le point de"
+  },
+  {
+   "id": "en-b1-0396",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "to be in charge of",
+   "fr": "être responsable de"
+  },
+  {
+   "id": "en-b1-0397",
+   "niveau": "B1",
+   "theme": "Expressions de tous les jours",
+   "en": "to run late",
+   "fr": "être en retard"
+  }
+ ]
+}
